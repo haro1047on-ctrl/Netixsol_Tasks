@@ -1,0 +1,39 @@
+{
+  "doc_id": "CUAD_029",
+  "title": "Strategic Technology Partnership Agreement",
+  "contract_type": "Partnership",
+  "parties": {
+    "party_a": "Acme Global Enterprises Inc.",
+    "party_b": "Apex Solutions LLC"
+  },
+  "effective_date": "2024-01-15",
+  "governing_law": "State of Delaware",
+  "clauses": [
+    {
+      "clause_number": "1.0",
+      "title": "Joint Product Roadmap",
+      "text": "The parties agree that with respect to Joint Product Roadmap, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of Delaware. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "2.0",
+      "title": "Mutual Development Milestones",
+      "text": "The parties agree that with respect to Mutual Development Milestones, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of Delaware. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "3.0",
+      "title": "IP Sharing & Licensing",
+      "text": "The parties agree that with respect to IP Sharing & Licensing, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of Delaware. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "Intellectual Property"
+    },
+    {
+      "clause_number": "4.0",
+      "title": "Commercialization",
+      "text": "The parties agree that with respect to Commercialization, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of Delaware. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    }
+  ],
+  "total_clauses": 4,
+  "matter_id": "KNA-CTR-CUAD_029"
+}

@@ -1,0 +1,45 @@
+{
+  "doc_id": "CUAD_027",
+  "title": "Subcontractor Agreement (Commercial Building)",
+  "contract_type": "Construction",
+  "parties": {
+    "party_a": "Acme Global Enterprises Inc.",
+    "party_b": "Apex Solutions LLC"
+  },
+  "effective_date": "2024-01-15",
+  "governing_law": "State of North Carolina",
+  "clauses": [
+    {
+      "clause_number": "1.0",
+      "title": "Prime Contract Incorporation",
+      "text": "The parties agree that with respect to Prime Contract Incorporation, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of North Carolina. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "2.0",
+      "title": "Scope of Trade Work",
+      "text": "The parties agree that with respect to Scope of Trade Work, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of North Carolina. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "3.0",
+      "title": "Pay-When-Paid Clause",
+      "text": "The parties agree that with respect to Pay-When-Paid Clause, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of North Carolina. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "4.0",
+      "title": "Retainage",
+      "text": "The parties agree that with respect to Retainage, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of North Carolina. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "5.0",
+      "title": "Safety",
+      "text": "The parties agree that with respect to Safety, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of North Carolina. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    }
+  ],
+  "total_clauses": 5,
+  "matter_id": "KNA-CTR-CUAD_027"
+}

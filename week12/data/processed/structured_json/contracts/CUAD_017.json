@@ -1,0 +1,39 @@
+{
+  "doc_id": "CUAD_017",
+  "title": "Data Processing and Protection Agreement",
+  "contract_type": "Privacy",
+  "parties": {
+    "party_a": "Acme Global Enterprises Inc.",
+    "party_b": "Apex Solutions LLC"
+  },
+  "effective_date": "2024-01-15",
+  "governing_law": "European Union / GDPR",
+  "clauses": [
+    {
+      "clause_number": "1.0",
+      "title": "Data Subject Rights",
+      "text": "The parties agree that with respect to Data Subject Rights, all rights, obligations and liabilities shall be strictly interpreted in accordance with European Union / GDPR. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "2.0",
+      "title": "Sub-processor Authorization",
+      "text": "The parties agree that with respect to Sub-processor Authorization, all rights, obligations and liabilities shall be strictly interpreted in accordance with European Union / GDPR. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "3.0",
+      "title": "Technical & Organizational Measures",
+      "text": "The parties agree that with respect to Technical & Organizational Measures, all rights, obligations and liabilities shall be strictly interpreted in accordance with European Union / GDPR. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "4.0",
+      "title": "Data Breach Notification",
+      "text": "The parties agree that with respect to Data Breach Notification, all rights, obligations and liabilities shall be strictly interpreted in accordance with European Union / GDPR. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    }
+  ],
+  "total_clauses": 4,
+  "matter_id": "KNA-CTR-CUAD_017"
+}

@@ -1,0 +1,45 @@
+{
+  "doc_id": "CUAD_016",
+  "title": "Franchise Offering and Operation Agreement",
+  "contract_type": "Franchise",
+  "parties": {
+    "party_a": "Acme Global Enterprises Inc.",
+    "party_b": "Apex Solutions LLC"
+  },
+  "effective_date": "2024-01-15",
+  "governing_law": "State of Florida",
+  "clauses": [
+    {
+      "clause_number": "1.0",
+      "title": "Grant of Franchise",
+      "text": "The parties agree that with respect to Grant of Franchise, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of Florida. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "2.0",
+      "title": "Franchise Fees & Royalties",
+      "text": "The parties agree that with respect to Franchise Fees & Royalties, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of Florida. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "Payment & Commercial Terms"
+    },
+    {
+      "clause_number": "3.0",
+      "title": "Operational Standards",
+      "text": "The parties agree that with respect to Operational Standards, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of Florida. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "Confidentiality"
+    },
+    {
+      "clause_number": "4.0",
+      "title": "Site Selection",
+      "text": "The parties agree that with respect to Site Selection, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of Florida. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "5.0",
+      "title": "Territory",
+      "text": "The parties agree that with respect to Territory, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of Florida. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    }
+  ],
+  "total_clauses": 5,
+  "matter_id": "KNA-CTR-CUAD_016"
+}

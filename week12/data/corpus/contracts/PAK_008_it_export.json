@@ -1,0 +1,33 @@
+{
+  "id": "PAK_008",
+  "title": "Islamabad IT Software Export Agreement (PSEB Compliant)",
+  "contract_type": "IT Export",
+  "parties": {
+    "party_a": "Khan & Associates / Commercial Client Consortium",
+    "party_b": "Counterparty Corporate Entity (Pakistan) Ltd."
+  },
+  "effective_date": "2024-03-01",
+  "governing_law": "Pakistan & UK Cross-Border",
+  "clauses": [
+    {
+      "clause_number": "Clause 1",
+      "title": "Pakistan Software Export Board Regulations",
+      "text": "Under the legal framework of Pakistan & UK Cross-Border, the provisions concerning Pakistan Software Export Board Regulations shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 2",
+      "title": "State Bank Form R Inward Remittances",
+      "text": "Under the legal framework of Pakistan & UK Cross-Border, the provisions concerning State Bank Form R Inward Remittances shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 3",
+      "title": "Offshore IP Ownership",
+      "text": "Under the legal framework of Pakistan & UK Cross-Border, the provisions concerning Offshore IP Ownership shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 4",
+      "title": "Tax Exemption Documentation",
+      "text": "Under the legal framework of Pakistan & UK Cross-Border, the provisions concerning Tax Exemption Documentation shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    }
+  ]
+}

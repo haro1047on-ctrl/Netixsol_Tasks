@@ -1,0 +1,38 @@
+{
+  "id": "PAK_005",
+  "title": "Pakistani Employment Contract (EOBI & PESSI Compliant)",
+  "contract_type": "Employment",
+  "parties": {
+    "party_a": "Khan & Associates / Commercial Client Consortium",
+    "party_b": "Counterparty Corporate Entity (Pakistan) Ltd."
+  },
+  "effective_date": "2024-03-01",
+  "governing_law": "Pakistan (Sindh / Punjab Industrial Relations)",
+  "clauses": [
+    {
+      "clause_number": "Clause 1",
+      "title": "Job Description",
+      "text": "Under the legal framework of Pakistan (Sindh / Punjab Industrial Relations), the provisions concerning Job Description shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 2",
+      "title": "Basic Pay & Allowances",
+      "text": "Under the legal framework of Pakistan (Sindh / Punjab Industrial Relations), the provisions concerning Basic Pay & Allowances shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 3",
+      "title": "EOBI Pension Deductions",
+      "text": "Under the legal framework of Pakistan (Sindh / Punjab Industrial Relations), the provisions concerning EOBI Pension Deductions shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 4",
+      "title": "PESSI Medical Social Security",
+      "text": "Under the legal framework of Pakistan (Sindh / Punjab Industrial Relations), the provisions concerning PESSI Medical Social Security shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 5",
+      "title": "Termination by 30 Days Notice",
+      "text": "Under the legal framework of Pakistan (Sindh / Punjab Industrial Relations), the provisions concerning Termination by 30 Days Notice shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    }
+  ]
+}

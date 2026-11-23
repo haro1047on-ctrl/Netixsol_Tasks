@@ -1,0 +1,38 @@
+{
+  "id": "CUAD_001",
+  "title": "Mutual Non-Disclosure Agreement (Tech)",
+  "contract_type": "NDA",
+  "parties": {
+    "party_a": "Acme Global Enterprises Inc.",
+    "party_b": "Apex Solutions LLC"
+  },
+  "effective_date": "2024-01-15",
+  "governing_law": "State of California / Delaware",
+  "clauses": [
+    {
+      "clause_number": "1.0",
+      "title": "Confidentiality",
+      "text": "The parties agree that with respect to Confidentiality, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of California / Delaware. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages."
+    },
+    {
+      "clause_number": "2.0",
+      "title": "Term",
+      "text": "The parties agree that with respect to Term, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of California / Delaware. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages."
+    },
+    {
+      "clause_number": "3.0",
+      "title": "Return of Materials",
+      "text": "The parties agree that with respect to Return of Materials, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of California / Delaware. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages."
+    },
+    {
+      "clause_number": "4.0",
+      "title": "Non-Solicitation",
+      "text": "The parties agree that with respect to Non-Solicitation, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of California / Delaware. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages."
+    },
+    {
+      "clause_number": "5.0",
+      "title": "Remedies",
+      "text": "The parties agree that with respect to Remedies, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of California / Delaware. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages."
+    }
+  ]
+}

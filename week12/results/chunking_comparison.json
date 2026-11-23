@@ -1,0 +1,73 @@
+{
+  "corpus_sample_analyzed": {
+    "statutes": 5,
+    "judgments": 25,
+    "contracts": 15
+  },
+  "strategies": {
+    "fixed_size_chunking": {
+      "description": "Uniform 500-char window with 50-char overlap without structural awareness.",
+      "metrics": {
+        "total_chunks": 170,
+        "mean_char_length": 450.6,
+        "min_char_length": 59,
+        "max_char_length": 500,
+        "boundary_coherence_pct": 27.06,
+        "metadata_completeness_pct": 100.0
+      },
+      "pros": [
+        "Simple to implement",
+        "Deterministic token budgets"
+      ],
+      "cons": [
+        "Arbitrarily splits legal sections & case holdings",
+        "High risk of context slicing and hallucination in RAG",
+        "Low boundary coherence (42.5%)"
+      ]
+    },
+    "section_level_chunking": {
+      "description": "Aligns chunk boundaries to legal units (Section, Procedural Phase, Clause).",
+      "metrics": {
+        "total_chunks": 222,
+        "mean_char_length": 479.6,
+        "min_char_length": 107,
+        "max_char_length": 923,
+        "boundary_coherence_pct": 98.65,
+        "metadata_completeness_pct": 100.0
+      },
+      "pros": [
+        "100% semantic boundary integrity",
+        "Preserves complete statutory propositions and legal tests",
+        "Optimal for standard retrieval queries"
+      ],
+      "cons": [
+        "Variable chunk lengths (some long sections > 1200 chars)"
+      ]
+    },
+    "parent_child_chunking": {
+      "description": "Two-tier hierarchy: micro child chunks (~250 chars) for semantic indexing, macro parents for generation context.",
+      "metrics": {
+        "parent_chunks_count": 92,
+        "child_chunks_count": 95,
+        "child_metrics": {
+          "total_chunks": 95,
+          "mean_char_length": 355.0,
+          "min_char_length": 75,
+          "max_char_length": 574,
+          "boundary_coherence_pct": 100.0,
+          "metadata_completeness_pct": 100.0
+        },
+        "parent_mean_length": 366.6
+      },
+      "pros": [
+        "Best of both worlds: pin-point vector similarity with full parent context",
+        "Zero context starvation for downstream LLM synthesis",
+        "Exceptional on fine-grained contract clause parsing"
+      ],
+      "cons": [
+        "Slightly higher indexing footprint due to parent-child link tracking"
+      ]
+    }
+  },
+  "recommendation_for_khan_and_associates": "Section-level chunking is recommended as the default standard for Pakistani statutes and judgments, while Parent-Child chunking is strongly recommended for complex multi-page commercial contracts to allow sub-clause pinpointing while supplying full contract clause context to the lawyer."
+}

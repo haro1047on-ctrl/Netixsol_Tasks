@@ -1,0 +1,45 @@
+{
+  "doc_id": "PAK_011",
+  "title": "Pharmaceutical Marketing & Distribution Agreement (DRAP Regulated)",
+  "contract_type": "Pharma",
+  "parties": {
+    "party_a": "Khan & Associates / Commercial Client Consortium",
+    "party_b": "Counterparty Corporate Entity (Pakistan) Ltd."
+  },
+  "effective_date": "2024-03-01",
+  "governing_law": "Pakistan (DRAP Act 2012)",
+  "clauses": [
+    {
+      "clause_number": "Clause 1",
+      "title": "Drug Regulatory Authority Pricing",
+      "text": "Under the legal framework of Pakistan (DRAP Act 2012), the provisions concerning Drug Regulatory Authority Pricing shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "Clause 2",
+      "title": "Cold Chain Logistics Requirements",
+      "text": "Under the legal framework of Pakistan (DRAP Act 2012), the provisions concerning Cold Chain Logistics Requirements shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "Clause 3",
+      "title": "Pharmacovigilance Reporting",
+      "text": "Under the legal framework of Pakistan (DRAP Act 2012), the provisions concerning Pharmacovigilance Reporting shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "Clause 4",
+      "title": "Batch Testing Certification",
+      "text": "Under the legal framework of Pakistan (DRAP Act 2012), the provisions concerning Batch Testing Certification shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "Clause 5",
+      "title": "Territorial Exclusivity",
+      "text": "Under the legal framework of Pakistan (DRAP Act 2012), the provisions concerning Territorial Exclusivity shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "General Covenant"
+    }
+  ],
+  "total_clauses": 5,
+  "matter_id": "KNA-CTR-PAK_011"
+}

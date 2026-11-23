@@ -1,0 +1,45 @@
+{
+  "doc_id": "PAK_020",
+  "title": "Pakistani NGO Grant Funding & Social Welfare Agreement",
+  "contract_type": "Non-Profit",
+  "parties": {
+    "party_a": "Khan & Associates / Commercial Client Consortium",
+    "party_b": "Counterparty Corporate Entity (Pakistan) Ltd."
+  },
+  "effective_date": "2024-03-01",
+  "governing_law": "Pakistan (Economic Affairs Division / PCP)",
+  "clauses": [
+    {
+      "clause_number": "Clause 1",
+      "title": "Economic Affairs Division (EAD) Policy",
+      "text": "Under the legal framework of Pakistan (Economic Affairs Division / PCP), the provisions concerning Economic Affairs Division (EAD) Policy shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "Clause 2",
+      "title": "Pakistan Council of Philanthropy Standards",
+      "text": "Under the legal framework of Pakistan (Economic Affairs Division / PCP), the provisions concerning Pakistan Council of Philanthropy Standards shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "Confidentiality"
+    },
+    {
+      "clause_number": "Clause 3",
+      "title": "Anti-Money Laundering (AML/CFT) Checks",
+      "text": "Under the legal framework of Pakistan (Economic Affairs Division / PCP), the provisions concerning Anti-Money Laundering (AML/CFT) Checks shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "Clause 4",
+      "title": "Budget Line Utilization",
+      "text": "Under the legal framework of Pakistan (Economic Affairs Division / PCP), the provisions concerning Budget Line Utilization shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "Clause 5",
+      "title": "External Audit",
+      "text": "Under the legal framework of Pakistan (Economic Affairs Division / PCP), the provisions concerning External Audit shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "General Covenant"
+    }
+  ],
+  "total_clauses": 5,
+  "matter_id": "KNA-CTR-PAK_020"
+}

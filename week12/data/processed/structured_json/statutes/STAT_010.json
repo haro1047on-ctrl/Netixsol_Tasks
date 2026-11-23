@@ -1,0 +1,27 @@
+{
+  "doc_id": "STAT_010",
+  "act_name": "Limitation Act",
+  "act_number": "Act IX of 1908",
+  "year": 1908,
+  "jurisdiction": "Pakistan (Federal)",
+  "preamble": "An Act to consolidate and amend the law relating to the Limitation of Suits, Appeals and Applications.",
+  "sections": [
+    {
+      "section_number": "3",
+      "title": "Dismissal of suits, etc. instituted, etc., after period of limitation",
+      "text": "Subject to the provisions contained in sections 4 to 25 (inclusive), every suit instituted, appeal preferred, and application made, after the period of limitation prescribed therefor by the first schedule shall be dismissed, although limitation has not been set up as a defence.",
+      "punishment_or_remedy": "Statutory bar of limitation.",
+      "sub_sections": []
+    },
+    {
+      "section_number": "5",
+      "title": "Extension of period in certain cases",
+      "text": "Any appeal or application for a revision or a review of judgment or for leave to appeal or any other application to which this section may be made applicable by or under any enactment for the time being in force may be admitted after the period of limitation prescribed therefor, when the appellant or applicant satisfies the Court that he had sufficient cause for not preferring the appeal or making the application within such period.",
+      "punishment_or_remedy": "Condonation of delay for sufficient cause.",
+      "sub_sections": []
+    }
+  ],
+  "total_sections": 2,
+  "source": "Pakistan Code / Ministry of Law and Justice",
+  "matter_id": null
+}

@@ -1,0 +1,41 @@
+{
+  "id": "STAT_001",
+  "act_name": "Pakistan Penal Code",
+  "act_number": "Act XLV of 1860",
+  "year": 1860,
+  "jurisdiction": "Pakistan (Federal)",
+  "source": "Pakistan Code / Ministry of Law and Justice",
+  "preamble": "Whereas it is expedient to provide a general Penal Code for Pakistan; It is hereby enacted as follows:-",
+  "sections": [
+    {
+      "section_number": "300",
+      "title": "Murder",
+      "text": "Except in the cases hereinafter excepted, culpable homicide is murder, if the act by which the death is caused is done with the intention of causing death, or with the intention of causing such bodily injury as the offender knows to be likely to cause the death of the person to whom the harm is caused.",
+      "punishment": "Subject to the provisions of this Chapter, whoever commits murder shall be punished with death, or imprisonment for life, and shall also be liable to fine or Arsh."
+    },
+    {
+      "section_number": "302",
+      "title": "Punishment of Qatl-i-Amd",
+      "text": "Whoever commits qatl-i-amd shall, subject to the provisions of this Chapter be: (a) punished with death as qisas; (b) punished with death or imprisonment for life as ta'zir having regard to the facts and circumstances of the case, if the proof in either of the forms specified in section 304 is not available; or (c) punished with imprisonment of either description for a term which may extend to twenty-five years, where according to the Injunctions of Islam the punishment of qisas is not applicable.",
+      "punishment": "Death or imprisonment for life or up to 25 years with fine."
+    },
+    {
+      "section_number": "378",
+      "title": "Theft",
+      "text": "Whoever, intending to take dishonestly any moveable property out of the possession of any person without that person's consent, moves that property in order to such taking, is said to commit theft.",
+      "punishment": "Whoever commits theft shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both."
+    },
+    {
+      "section_number": "420",
+      "title": "Cheating and dishonestly inducing delivery of property",
+      "text": "Whoever cheats and thereby dishonestly induces the person deceived to deliver any property to any person, or to make, alter or destroy the whole or any part of a valuable security, or anything which is signed or sealed, and which is capable of being converted into a valuable security, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+      "punishment": "Imprisonment up to 7 years and fine."
+    },
+    {
+      "section_number": "489-F",
+      "title": "Dishonestly issuing a cheque",
+      "text": "Whoever dishonestly issues a cheque towards repayment of a loan or fulfillment of an obligation which is dishonoured on presentation, shall be punished with imprisonment which may extend to three years, or with fine, or with both, unless he can prove, that he had made arrangements with his bank to ensure that the cheque would be honoured and that the bank was at fault in not honouring the cheque.",
+      "punishment": "Imprisonment up to three years or fine or both."
+    }
+  ]
+}

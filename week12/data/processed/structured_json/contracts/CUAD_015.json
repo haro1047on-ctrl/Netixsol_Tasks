@@ -1,0 +1,45 @@
+{
+  "doc_id": "CUAD_015",
+  "title": "Contract Manufacturing and Packaging Agreement",
+  "contract_type": "Manufacturing",
+  "parties": {
+    "party_a": "Acme Global Enterprises Inc.",
+    "party_b": "Apex Solutions LLC"
+  },
+  "effective_date": "2024-01-15",
+  "governing_law": "State of Ohio",
+  "clauses": [
+    {
+      "clause_number": "1.0",
+      "title": "Product Specifications",
+      "text": "The parties agree that with respect to Product Specifications, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of Ohio. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "2.0",
+      "title": "Quality Assurance & cGMP",
+      "text": "The parties agree that with respect to Quality Assurance & cGMP, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of Ohio. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "3.0",
+      "title": "Audit Rights",
+      "text": "The parties agree that with respect to Audit Rights, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of Ohio. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "4.0",
+      "title": "Product Recall",
+      "text": "The parties agree that with respect to Product Recall, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of Ohio. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "5.0",
+      "title": "Indemnity",
+      "text": "The parties agree that with respect to Indemnity, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of Ohio. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "Indemnification"
+    }
+  ],
+  "total_clauses": 5,
+  "matter_id": "KNA-CTR-CUAD_015"
+}

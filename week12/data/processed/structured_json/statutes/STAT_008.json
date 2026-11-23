@@ -1,0 +1,34 @@
+{
+  "doc_id": "STAT_008",
+  "act_name": "Companies Act",
+  "act_number": "Act XIX of 2017",
+  "year": 2017,
+  "jurisdiction": "Pakistan (Federal)",
+  "preamble": "An Act to reform and re-enact the law relating to companies and for matters connected therewith.",
+  "sections": [
+    {
+      "section_number": "16",
+      "title": "Obligation to register certain associations, partnerships etc. as companies",
+      "text": "No association, partnership or company, consisting of more than twenty persons, shall be formed for the purpose of carrying on any business that has for its object the acquisition of gain by the association, partnership or company, or by the individual members thereof, unless it is registered as a company under this Act.",
+      "punishment_or_remedy": "Penalty of level 1 on the standard scale.",
+      "sub_sections": []
+    },
+    {
+      "section_number": "204",
+      "title": "Duties of directors",
+      "text": "A director of a company shall act in good faith in order to promote the objects of the company for the benefit of its members as a whole, and in the best interests of the company, its employees, the shareholders, the community and for the protection of environment. A director shall exercise his duties with due and reasonable care, skill and diligence and shall exercise independent judgment.",
+      "punishment_or_remedy": "Fiduciary liability and disqualification.",
+      "sub_sections": []
+    },
+    {
+      "section_number": "286",
+      "title": "Application to Court in case of oppression or mismanagement",
+      "text": "If any member or members holding not less than ten percent of the issued share capital of a company, or a creditor or creditors having interest equivalent to not less than ten percent of the paid up capital of the company, complain that the affairs of the company are being conducted in an unlawful or fraudulent manner, or in a manner oppressive to any member or members, they may apply to the Court for appropriate relief.",
+      "punishment_or_remedy": "Court intervention against minority oppression.",
+      "sub_sections": []
+    }
+  ],
+  "total_sections": 3,
+  "source": "Securities and Exchange Commission of Pakistan (SECP)",
+  "matter_id": null
+}

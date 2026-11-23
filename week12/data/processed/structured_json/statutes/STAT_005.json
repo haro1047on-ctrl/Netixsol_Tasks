@@ -1,0 +1,41 @@
+{
+  "doc_id": "STAT_005",
+  "act_name": "Contract Act",
+  "act_number": "Act IX of 1872",
+  "year": 1872,
+  "jurisdiction": "Pakistan (Federal)",
+  "preamble": "An Act to define and amend certain parts of the law relating to contracts.",
+  "sections": [
+    {
+      "section_number": "10",
+      "title": "What agreements are contracts",
+      "text": "All agreements are contracts if they are made by the free consent of parties competent to contract, for a lawful consideration and with a lawful object, and are not hereby expressly declared to be void.",
+      "punishment_or_remedy": "Essential validity criteria of contracts.",
+      "sub_sections": []
+    },
+    {
+      "section_number": "28",
+      "title": "Agreements in restraint of legal proceedings, void",
+      "text": "Every agreement, by which any party thereto is restricted absolutely from enforcing his rights under or in respect of any contract, by the usual legal proceedings in the ordinary tribunals, or which limits the time within which he may thus enforce his rights, is void to that extent.",
+      "punishment_or_remedy": "Void clause sanction.",
+      "sub_sections": []
+    },
+    {
+      "section_number": "73",
+      "title": "Compensation for loss or damage caused by breach of contract",
+      "text": "When a contract has been broken, the party who suffers by such breach is entitled to receive, from the party who has broken the contract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach, or which the parties knew, when they made the contract, to be likely to result from the breach of it.",
+      "punishment_or_remedy": "Damages in tort and contract under Hadley v Baxendale rule.",
+      "sub_sections": []
+    },
+    {
+      "section_number": "74",
+      "title": "Compensation for breach of contract where penalty stipulated for",
+      "text": "When a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused thereby, to receive from the party who has broken the contract reasonable compensation not exceeding the amount so named or, as the case may be, the penalty stipulated for.",
+      "punishment_or_remedy": "Liquidated damages ceiling.",
+      "sub_sections": []
+    }
+  ],
+  "total_sections": 4,
+  "source": "Pakistan Code / Ministry of Law and Justice",
+  "matter_id": null
+}

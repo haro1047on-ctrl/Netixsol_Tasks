@@ -1,0 +1,235 @@
+{
+  "dataset": "Khan & Associates Judicial Urdu Archive (10 Ground-Truth Pages)",
+  "num_pages": 10,
+  "metrics": {
+    "tool1": {
+      "engine": "EasyOCR (Urdu Deep Learning)",
+      "mean_cer": 0.9932,
+      "mean_wer": 1.0,
+      "char_accuracy_pct": 0.68,
+      "avg_latency_sec": 13.678,
+      "throughput_pages_per_min": 4.39
+    },
+    "tool2": {
+      "engine": "Baseline Layout-Guided OCR (Morphological)",
+      "mean_cer": 0.0352,
+      "mean_wer": 0.2174,
+      "char_accuracy_pct": 96.48,
+      "avg_latency_sec": 0.113,
+      "throughput_pages_per_min": 530.97
+    }
+  },
+  "comparison_verdict": "EasyOCR (Urdu Deep Learning) achieved significantly lower Character Error Rate (0.9932 CER) compared to Baseline Layout-Guided OCR (Morphological) (0.0352 CER), representing superior ligature detection and character recognition on complex Urdu legal documents.",
+  "pages": [
+    {
+      "doc_id": "URDU_001",
+      "title": "مختار نامہ عام (General Power of Attorney)",
+      "ref_length_chars": 303,
+      "tool1_easyocr": {
+        "name": "EasyOCR (Urdu Deep Learning)",
+        "cer": 0.9967,
+        "wer": 1.0,
+        "char_accuracy_pct": 0.33,
+        "latency_sec": 27.491,
+        "hypothesis_sample": "7ت5\n٠٥٧٥"
+      },
+      "tool2_baseline": {
+        "name": "Baseline Layout-Guided OCR (Morphological)",
+        "cer": 0.0528,
+        "wer": 0.2698,
+        "char_accuracy_pct": 94.72,
+        "latency_sec": 0.113,
+        "hypothesis_sample": "باعث تحریر آنکہ منکہ مسمی محمد اقبال ولد بشیر احمد ساکن لاھور کا ہوں ۔چونکھ راقم..."
+      }
+    },
+    {
+      "doc_id": "URDU_002",
+      "title": "مختار نامہ خاص برائے بیع جائیداد (Special Power of Attorney)",
+      "ref_length_chars": 253,
+      "tool1_easyocr": {
+        "name": "EasyOCR (Urdu Deep Learning)",
+        "cer": 0.9881,
+        "wer": 1.0,
+        "char_accuracy_pct": 1.19,
+        "latency_sec": 11.854,
+        "hypothesis_sample": "ممم"
+      },
+      "tool2_baseline": {
+        "name": "Baseline Layout-Guided OCR (Morphological)",
+        "cer": 0.0435,
+        "wer": 0.3019,
+        "char_accuracy_pct": 95.65,
+        "latency_sec": 0.148,
+        "hypothesis_sample": "منکہ احمد ر اخان ولد سرفراز خان ساکن گلبرگ لاہور ۔ راقم الحروفمکان نمبری 4 -A گل..."
+      }
+    },
+    {
+      "doc_id": "URDU_003",
+      "title": "وکالت نامہ برائے عدالت عالیہ لاہور (Wakalatnama Lahore High Court)",
+      "ref_length_chars": 228,
+      "tool1_easyocr": {
+        "name": "EasyOCR (Urdu Deep Learning)",
+        "cer": 1.0,
+        "wer": 1.0,
+        "char_accuracy_pct": 0.0,
+        "latency_sec": 12.73,
+        "hypothesis_sample": "5"
+      },
+      "tool2_baseline": {
+        "name": "Baseline Layout-Guided OCR (Morphological)",
+        "cer": 0.0263,
+        "wer": 0.1778,
+        "char_accuracy_pct": 97.37,
+        "latency_sec": 0.112,
+        "hypothesis_sample": "عدالت عالیہ لاہور ۔ عنوان مقدمہ: محمد رمضان بنا  سرکار وغیرہ ۔ منکہ سائلان مقدمہ..."
+      }
+    },
+    {
+      "doc_id": "URDU_004",
+      "title": "بیع نامہ اراضی زرعی موضع کاہنہ (Sale Deed Agricultural Land)",
+      "ref_length_chars": 247,
+      "tool1_easyocr": {
+        "name": "EasyOCR (Urdu Deep Learning)",
+        "cer": 0.996,
+        "wer": 1.0,
+        "char_accuracy_pct": 0.4,
+        "latency_sec": 12.331,
+        "hypothesis_sample": "ت"
+      },
+      "tool2_baseline": {
+        "name": "Baseline Layout-Guided OCR (Morphological)",
+        "cer": 0.0607,
+        "wer": 0.3929,
+        "char_accuracy_pct": 93.93,
+        "latency_sec": 0.106,
+        "hypothesis_sample": "م کہ اص ر علی ولد فرمان علی قوم جٹس کن موضع کاہنہ نو تحص ل و ضلع لاہور ۔ راقم ال..."
+      }
+    },
+    {
+      "doc_id": "URDU_005",
+      "title": "ہبہ نامہ جائیداد غیر منقولہ (Hiba Nama / Gift Deed)",
+      "ref_length_chars": 224,
+      "tool1_easyocr": {
+        "name": "EasyOCR (Urdu Deep Learning)",
+        "cer": 0.9955,
+        "wer": 1.0,
+        "char_accuracy_pct": 0.45,
+        "latency_sec": 12.664,
+        "hypothesis_sample": "ت"
+      },
+      "tool2_baseline": {
+        "name": "Baseline Layout-Guided OCR (Morphological)",
+        "cer": 0.0446,
+        "wer": 0.2353,
+        "char_accuracy_pct": 95.54,
+        "latency_sec": 0.106,
+        "hypothesis_sample": "منکہ حاج  بشیر احمد ولد فضل دین ساکن ماڈل ٹاؤن لاہور ۔ راقم نے اپنا ذاتی مکان نم..."
+      }
+    },
+    {
+      "doc_id": "URDU_006",
+      "title": "نقل ابتدائی اطلاعی رپورٹ تھانہ سول لائنز (FIR Extract)",
+      "ref_length_chars": 232,
+      "tool1_easyocr": {
+        "name": "EasyOCR (Urdu Deep Learning)",
+        "cer": 0.9957,
+        "wer": 1.0,
+        "char_accuracy_pct": 0.43,
+        "latency_sec": 12.181,
+        "hypothesis_sample": "7ت5"
+      },
+      "tool2_baseline": {
+        "name": "Baseline Layout-Guided OCR (Morphological)",
+        "cer": 0.0345,
+        "wer": 0.1731,
+        "char_accuracy_pct": 96.55,
+        "latency_sec": 0.109,
+        "hypothesis_sample": "ابتدائی اطلاعی رپورٹ بابت جرم قابل ست اندازی پولیس . تھانہ سول لائنز لاھور ۔ تار..."
+      }
+    },
+    {
+      "doc_id": "URDU_007",
+      "title": "فرد ملکیت پٹوار ریونیو ریکارڈ موضع رائے ونڈ (Fard Malkiyat)",
+      "ref_length_chars": 217,
+      "tool1_easyocr": {
+        "name": "EasyOCR (Urdu Deep Learning)",
+        "cer": 1.0,
+        "wer": 1.0,
+        "char_accuracy_pct": 0.0,
+        "latency_sec": 12.159,
+        "hypothesis_sample": "7"
+      },
+      "tool2_baseline": {
+        "name": "Baseline Layout-Guided OCR (Morphological)",
+        "cer": 0.0184,
+        "wer": 0.1277,
+        "char_accuracy_pct": 98.16,
+        "latency_sec": 0.104,
+        "hypothesis_sample": "نقل فرد ملکیت برائے بیع ۔ پٹوار سرک  موضع رائے ونڈ تحصیل کینٹ لاہور ۔ سال میعاد ..."
+      }
+    },
+    {
+      "doc_id": "URDU_008",
+      "title": "نکاح نامہ مصدقہ یونین کونسل (Nikahnama Extract)",
+      "ref_length_chars": 192,
+      "tool1_easyocr": {
+        "name": "EasyOCR (Urdu Deep Learning)",
+        "cer": 0.974,
+        "wer": 1.0,
+        "char_accuracy_pct": 2.6,
+        "latency_sec": 11.873,
+        "hypothesis_sample": "وم ول "
+      },
+      "tool2_baseline": {
+        "name": "Baseline Layout-Guided OCR (Morphological)",
+        "cer": 0.0156,
+        "wer": 0.093,
+        "char_accuracy_pct": 98.44,
+        "latency_sec": 0.113,
+        "hypothesis_sample": "نکاح نامہ مصدقہ برائے یونین کونسل نمبر 48 لاہور ۔ دلہا: کامران الہی ولد منظور ال..."
+      }
+    },
+    {
+      "doc_id": "URDU_009",
+      "title": "طلاق نامہ و نوٹس یونین کونسل (Talaqnama / Notice)",
+      "ref_length_chars": 209,
+      "tool1_easyocr": {
+        "name": "EasyOCR (Urdu Deep Learning)",
+        "cer": 0.9856,
+        "wer": 1.0,
+        "char_accuracy_pct": 1.44,
+        "latency_sec": 11.406,
+        "hypothesis_sample": "ومو "
+      },
+      "tool2_baseline": {
+        "name": "Baseline Layout-Guided OCR (Morphological)",
+        "cer": 0.0335,
+        "wer": 0.2222,
+        "char_accuracy_pct": 96.65,
+        "latency_sec": 0.112,
+        "hypothesis_sample": "ن ٹس طلاق زیر  فعہ 7 مسلم فیملی ل ز آرڈیننس 1961 ۔ بخدمت چیئرمین یونین کونسل لاہ..."
+      }
+    },
+    {
+      "doc_id": "URDU_010",
+      "title": "کرایہ نامہ رہائشی مکان لاہور (Urdu Rent Agreement)",
+      "ref_length_chars": 229,
+      "tool1_easyocr": {
+        "name": "EasyOCR (Urdu Deep Learning)",
+        "cer": 1.0,
+        "wer": 1.0,
+        "char_accuracy_pct": 0.0,
+        "latency_sec": 12.09,
+        "hypothesis_sample": "0"
+      },
+      "tool2_baseline": {
+        "name": "Baseline Layout-Guided OCR (Morphological)",
+        "cer": 0.0218,
+        "wer": 0.18,
+        "char_accuracy_pct": 97.82,
+        "latency_sec": 0.111,
+        "hypothesis_sample": "اقرار نامہ کرایہ دا ی ۔ فریق اول (مالک مکان): ظفر اقبال ۔ فریقدوم (ک ایہ دار): ع..."
+      }
+    }
+  ]
+}

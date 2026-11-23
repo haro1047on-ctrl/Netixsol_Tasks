@@ -1,0 +1,29 @@
+{
+  "id": "STAT_006",
+  "act_name": "Specific Relief Act",
+  "act_number": "Act I of 1877",
+  "year": 1877,
+  "jurisdiction": "Pakistan (Federal)",
+  "source": "Pakistan Code / Ministry of Law and Justice",
+  "preamble": "An Act to define and amend the law relating to certain kinds of Specific Relief obtainable in civil suits.",
+  "sections": [
+    {
+      "section_number": "12",
+      "title": "Cases in which specific performance enforceable",
+      "text": "Except as otherwise provided in this Chapter, the specific performance of any contract may in the discretion of the Court be enforced: (a) when the act agreed to be done is in the performance, wholly or partly, of a trust; (b) when there exists no standard for ascertaining the actual damage caused by the non-performance of the act agreed to be done; (c) when the act agreed to be done is such that pecuniary compensation for its non-performance would not afford adequate relief; or (d) when it is probable that pecuniary compensation cannot be got for the non-performance of the act agreed to be done.",
+      "punishment": "Equitable decree of specific performance of sale of immovable property."
+    },
+    {
+      "section_number": "42",
+      "title": "Discretion of Court as to declaration of status or right",
+      "text": "Any person entitled to any legal character, or to any right as to any property, may institute a suit against any person denying, or interested to deny, his title to such character or right, and the Court may in its discretion make therein a declaration that he is so entitled, and the plaintiff need not in such suit ask for any further relief: Provided that no Court shall make any such declaration where the plaintiff, being able to seek further relief than a mere declaration of title, omits to do so.",
+      "punishment": "Declaratory decree of title."
+    },
+    {
+      "section_number": "54",
+      "title": "Perpetual injunctions when granted",
+      "text": "Subject to the other provisions contained in, or referred to by, this Chapter, a perpetual injunction may be granted to prevent the breach of an obligation existing in favour of the applicant, whether expressly or by implication.",
+      "punishment": "Permanent preventive injunction."
+    }
+  ]
+}

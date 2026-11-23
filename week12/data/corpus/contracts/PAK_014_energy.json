@@ -1,0 +1,38 @@
+{
+  "id": "PAK_014",
+  "title": "NEPRA Solar Net Metering & Power Purchase Agreement",
+  "contract_type": "Energy",
+  "parties": {
+    "party_a": "Khan & Associates / Commercial Client Consortium",
+    "party_b": "Counterparty Corporate Entity (Pakistan) Ltd."
+  },
+  "effective_date": "2024-03-01",
+  "governing_law": "Pakistan (NEPRA Regulations)",
+  "clauses": [
+    {
+      "clause_number": "Clause 1",
+      "title": "Grid Interconnection Standards",
+      "text": "Under the legal framework of Pakistan (NEPRA Regulations), the provisions concerning Grid Interconnection Standards shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 2",
+      "title": "Tariff per Kilowatt Hour",
+      "text": "Under the legal framework of Pakistan (NEPRA Regulations), the provisions concerning Tariff per Kilowatt Hour shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 3",
+      "title": "Bilateral Metering Testing",
+      "text": "Under the legal framework of Pakistan (NEPRA Regulations), the provisions concerning Bilateral Metering Testing shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 4",
+      "title": "DISCO Billing Adjustments",
+      "text": "Under the legal framework of Pakistan (NEPRA Regulations), the provisions concerning DISCO Billing Adjustments shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 5",
+      "title": "Environmental Compliance",
+      "text": "Under the legal framework of Pakistan (NEPRA Regulations), the provisions concerning Environmental Compliance shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    }
+  ]
+}

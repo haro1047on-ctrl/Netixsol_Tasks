@@ -1,0 +1,38 @@
+{
+  "id": "PAK_012",
+  "title": "All Pakistan Textile Mills (APTMA) Raw Cotton Supply Contract",
+  "contract_type": "Textile",
+  "parties": {
+    "party_a": "Khan & Associates / Commercial Client Consortium",
+    "party_b": "Counterparty Corporate Entity (Pakistan) Ltd."
+  },
+  "effective_date": "2024-03-01",
+  "governing_law": "Pakistan (Karachi Cotton Association Rules)",
+  "clauses": [
+    {
+      "clause_number": "Clause 1",
+      "title": "Cotton Grade & Staple Length",
+      "text": "Under the legal framework of Pakistan (Karachi Cotton Association Rules), the provisions concerning Cotton Grade & Staple Length shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 2",
+      "title": "Moisture Content Limits",
+      "text": "Under the legal framework of Pakistan (Karachi Cotton Association Rules), the provisions concerning Moisture Content Limits shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 3",
+      "title": "Arbitration under KCA Bylaws",
+      "text": "Under the legal framework of Pakistan (Karachi Cotton Association Rules), the provisions concerning Arbitration under KCA Bylaws shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 4",
+      "title": "LC at Sight Payment",
+      "text": "Under the legal framework of Pakistan (Karachi Cotton Association Rules), the provisions concerning LC at Sight Payment shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 5",
+      "title": "Warehouse Delivery Ex-Mills",
+      "text": "Under the legal framework of Pakistan (Karachi Cotton Association Rules), the provisions concerning Warehouse Delivery Ex-Mills shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "PAK_010",
+  "title": "Agricultural Land Lease Agreement under Punjab Tenancy Act",
+  "contract_type": "Agriculture",
+  "parties": {
+    "party_a": "Khan & Associates / Commercial Client Consortium",
+    "party_b": "Counterparty Corporate Entity (Pakistan) Ltd."
+  },
+  "effective_date": "2024-03-01",
+  "governing_law": "Pakistan (District Faisalabad)",
+  "clauses": [
+    {
+      "clause_number": "Clause 1",
+      "title": "Khasra and Khewat Land Description",
+      "text": "Under the legal framework of Pakistan (District Faisalabad), the provisions concerning Khasra and Khewat Land Description shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 2",
+      "title": "Annual Theka (Rent in Cash/Produce)",
+      "text": "Under the legal framework of Pakistan (District Faisalabad), the provisions concerning Annual Theka (Rent in Cash/Produce) shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 3",
+      "title": "Tube-well & Canal Water Rights",
+      "text": "Under the legal framework of Pakistan (District Faisalabad), the provisions concerning Tube-well & Canal Water Rights shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 4",
+      "title": "No Subletting Warranty",
+      "text": "Under the legal framework of Pakistan (District Faisalabad), the provisions concerning No Subletting Warranty shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 5",
+      "title": "Surrender on Harvest",
+      "text": "Under the legal framework of Pakistan (District Faisalabad), the provisions concerning Surrender on Harvest shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "doc_id": "PAK_002",
+  "title": "PEC Standard Form Construction Contract (Civil Works)",
+  "contract_type": "Construction",
+  "parties": {
+    "party_a": "Khan & Associates / Commercial Client Consortium",
+    "party_b": "Counterparty Corporate Entity (Pakistan) Ltd."
+  },
+  "effective_date": "2024-03-01",
+  "governing_law": "Pakistan (Punjab Jurisdiction)",
+  "clauses": [
+    {
+      "clause_number": "Clause 1",
+      "title": "Pakistan Engineering Council Rules",
+      "text": "Under the legal framework of Pakistan (Punjab Jurisdiction), the provisions concerning Pakistan Engineering Council Rules shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "Clause 2",
+      "title": "Engineer's Representative Duties",
+      "text": "Under the legal framework of Pakistan (Punjab Jurisdiction), the provisions concerning Engineer's Representative Duties shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "Clause 3",
+      "title": "Mobilization Advance",
+      "text": "Under the legal framework of Pakistan (Punjab Jurisdiction), the provisions concerning Mobilization Advance shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "Clause 4",
+      "title": "Performance Guarantee Bond",
+      "text": "Under the legal framework of Pakistan (Punjab Jurisdiction), the provisions concerning Performance Guarantee Bond shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "Clause 5",
+      "title": "Defects Liability Period",
+      "text": "Under the legal framework of Pakistan (Punjab Jurisdiction), the provisions concerning Defects Liability Period shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "Limitation of Liability"
+    }
+  ],
+  "total_clauses": 5,
+  "matter_id": "KNA-CTR-PAK_002"
+}

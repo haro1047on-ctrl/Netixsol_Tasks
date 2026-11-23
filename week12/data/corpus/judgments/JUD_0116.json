@@ -1,0 +1,29 @@
+{
+  "id": "JUD_0116",
+  "court": "Supreme Court of Pakistan",
+  "bench": "Justice Qazi Faez Isa and Justice Musarrat Hilali, JJ.",
+  "citation": "2017 SCMR 2378",
+  "case_number": "Writ Petition No. 696 of 2017",
+  "matter_id": "KNA-JUD-2017-0116",
+  "date_of_judgment": "04-07-2017",
+  "parties": {
+    "petitioner": "Orient Electronics Pvt Ltd. [Petitioner #116]",
+    "respondent": "Siemens Pakistan Engineering Co. Ltd."
+  },
+  "advocates": {
+    "for_petitioner": "Barrister Syed Ali Zafar",
+    "for_respondent": "Khawaja Haris Ahmad, Sr. ASC"
+  },
+  "subject": "Commercial Banking - Suit for Recovery under Section 9 FIO 2001",
+  "statutes_cited": [
+    "Financial Institutions (Recovery of Finances) Ordinance 2001 (Section 9 & 10)"
+  ],
+  "headnotes": "(Commercial Banking - Suit for Recovery under Section 9 FIO 2001) - Financial Institutions (Recovery of Finances) Ordinance 2001 (Section 9 & 10) - Scope and application - Provisions of Section 10(4) of Ordinance XLVI of 2001 are mandatory and non-compliance leads to automatic rejection of leave to defend and passing of final decree.",
+  "facts": "The relevant facts leading to the present proceedings are that the petitioner Orient Electronics Pvt Ltd. [Petitioner #116] filed proceedings against respondent Siemens Pakistan Engineering Co. Ltd. before the learned lower court. Aggrieved by the order passed, the matter has been brought before this Court for authoritative determination.",
+  "issues": [
+    "Whether customer filing leave to defend application without providing mandatory statement of accounts under Section 10(4) is entitled to unconditional leave."
+  ],
+  "reasoning": "We have heard the learned counsel for the respective parties at length and perused the record with their able assistance. In view of the established legal precedents governing Commercial Banking - Suit for Recovery under Section 9 FIO 2001, it is settled law that Provisions of Section 10(4) of Ordinance XLVI of 2001 are mandatory and non-compliance leads to automatic rejection of leave to defend and passing of final decree. The impugned findings are scrutinized on the anvil of constitutional guarantees and statutory requirements.",
+  "holding": "Leave to defend rejected. Summary decree passed in favor of plaintiff commercial bank with cost of funds from date of default.",
+  "disposition": "Order accordingly."
+}

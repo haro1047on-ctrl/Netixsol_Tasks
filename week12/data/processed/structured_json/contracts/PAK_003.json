@@ -1,0 +1,45 @@
+{
+  "doc_id": "PAK_003",
+  "title": "Islamic Finance Diminishing Musharakah Agreement",
+  "contract_type": "Islamic Banking",
+  "parties": {
+    "party_a": "Khan & Associates / Commercial Client Consortium",
+    "party_b": "Counterparty Corporate Entity (Pakistan) Ltd."
+  },
+  "effective_date": "2024-03-01",
+  "governing_law": "Pakistan (SBP Shariah Governance)",
+  "clauses": [
+    {
+      "clause_number": "Clause 1",
+      "title": "Meezan Bank Joint Ownership",
+      "text": "Under the legal framework of Pakistan (SBP Shariah Governance), the provisions concerning Meezan Bank Joint Ownership shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "Intellectual Property"
+    },
+    {
+      "clause_number": "Clause 2",
+      "title": "Undivided Share Units",
+      "text": "Under the legal framework of Pakistan (SBP Shariah Governance), the provisions concerning Undivided Share Units shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "Clause 3",
+      "title": "Monthly Rental Payments",
+      "text": "Under the legal framework of Pakistan (SBP Shariah Governance), the provisions concerning Monthly Rental Payments shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "Payment & Commercial Terms"
+    },
+    {
+      "clause_number": "Clause 4",
+      "title": "Purchase of Units",
+      "text": "Under the legal framework of Pakistan (SBP Shariah Governance), the provisions concerning Purchase of Units shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "Clause 5",
+      "title": "Total Loss Takaful",
+      "text": "Under the legal framework of Pakistan (SBP Shariah Governance), the provisions concerning Total Loss Takaful shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "General Covenant"
+    }
+  ],
+  "total_clauses": 5,
+  "matter_id": "KNA-CTR-PAK_003"
+}

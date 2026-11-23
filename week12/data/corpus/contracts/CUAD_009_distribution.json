@@ -1,0 +1,38 @@
+{
+  "id": "CUAD_009",
+  "title": "Supply and Distribution Agreement",
+  "contract_type": "Distribution",
+  "parties": {
+    "party_a": "Acme Global Enterprises Inc.",
+    "party_b": "Apex Solutions LLC"
+  },
+  "effective_date": "2024-01-15",
+  "governing_law": "State of Texas",
+  "clauses": [
+    {
+      "clause_number": "1.0",
+      "title": "Exclusive Territory",
+      "text": "The parties agree that with respect to Exclusive Territory, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of Texas. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages."
+    },
+    {
+      "clause_number": "2.0",
+      "title": "Minimum Purchase Commitments",
+      "text": "The parties agree that with respect to Minimum Purchase Commitments, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of Texas. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages."
+    },
+    {
+      "clause_number": "3.0",
+      "title": "Pricing & Forecasting",
+      "text": "The parties agree that with respect to Pricing & Forecasting, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of Texas. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages."
+    },
+    {
+      "clause_number": "4.0",
+      "title": "Trademarks",
+      "text": "The parties agree that with respect to Trademarks, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of Texas. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages."
+    },
+    {
+      "clause_number": "5.0",
+      "title": "Termination",
+      "text": "The parties agree that with respect to Termination, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of Texas. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages."
+    }
+  ]
+}

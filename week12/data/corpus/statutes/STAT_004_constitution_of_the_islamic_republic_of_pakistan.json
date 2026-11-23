@@ -1,0 +1,35 @@
+{
+  "id": "STAT_004",
+  "act_name": "Constitution of the Islamic Republic of Pakistan",
+  "act_number": "Enacted 1973",
+  "year": 1973,
+  "jurisdiction": "Pakistan (Supreme Law)",
+  "source": "National Assembly of Pakistan / Supreme Court of Pakistan",
+  "preamble": "Whereas sovereignty over the entire Universe belongs to Almighty Allah alone, and the authority to be exercised by the people of Pakistan within the limits prescribed by Him is a sacred trust...",
+  "sections": [
+    {
+      "section_number": "4",
+      "title": "Right of individuals to be dealt with in accordance with law, etc.",
+      "text": "To enjoy the protection of law and to be treated in accordance with law is the inalienable right of every citizen, wherever he may be, and of every other person for the time being within Pakistan. In particular (a) no action detrimental to the life, liberty, body, reputation or property of any person shall be taken except in accordance with law; (b) no person shall be prevented from, or be hindered in doing, that which is not prohibited by law; and (c) no person shall be compelled to do that which the law does not require him to do.",
+      "punishment": "Supreme constitutional protection against arbitrary executive action."
+    },
+    {
+      "section_number": "9",
+      "title": "Security of person",
+      "text": "No person shall be deprived of life or liberty save in accordance with law.",
+      "punishment": "Fundamental right to life, dignity and liberty."
+    },
+    {
+      "section_number": "10-A",
+      "title": "Right to fair trial",
+      "text": "For the determination of his civil rights and obligations or in any criminal charge against him a person shall be entitled to a fair trial and due process.",
+      "punishment": "Constitutional guarantee of procedural and substantive due process."
+    },
+    {
+      "section_number": "199",
+      "title": "Jurisdiction of High Court (Writ Jurisdiction)",
+      "text": "Subject to the Constitution, a High Court may, if it is satisfied that no other adequate remedy is provided by law, make an order directing a person performing, within the territorial jurisdiction of the Court, functions in connection with the affairs of the Federation, a Province or a local authority, to refrain from doing anything he is not permitted by law to do, or to do anything he is required by law to do; or declaring that any act done or proceeding taken within the territorial jurisdiction of the Court by a person performing functions in connection with the affairs of the Federation, a Province or a local authority has been done or taken without lawful authority and is of no legal effect.",
+      "punishment": "Issuance of Writs: Mandamus, Prohibition, Certiorari, Habeas Corpus, Quo Warranto."
+    }
+  ]
+}

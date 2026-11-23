@@ -1,0 +1,45 @@
+{
+  "doc_id": "PAK_007",
+  "title": "Commercial Tenancy Agreement under Punjab Rented Premises Act 2009",
+  "contract_type": "Lease",
+  "parties": {
+    "party_a": "Khan & Associates / Commercial Client Consortium",
+    "party_b": "Counterparty Corporate Entity (Pakistan) Ltd."
+  },
+  "effective_date": "2024-03-01",
+  "governing_law": "Pakistan (Punjab Province)",
+  "clauses": [
+    {
+      "clause_number": "Clause 1",
+      "title": "Mandatory Rent Tribunal Registration",
+      "text": "Under the legal framework of Pakistan (Punjab Province), the provisions concerning Mandatory Rent Tribunal Registration shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "Confidentiality"
+    },
+    {
+      "clause_number": "Clause 2",
+      "title": "Monthly Advance Rent",
+      "text": "Under the legal framework of Pakistan (Punjab Province), the provisions concerning Monthly Advance Rent shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "Payment & Commercial Terms"
+    },
+    {
+      "clause_number": "Clause 3",
+      "title": "10% Annual Rent Increment",
+      "text": "Under the legal framework of Pakistan (Punjab Province), the provisions concerning 10% Annual Rent Increment shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "Payment & Commercial Terms"
+    },
+    {
+      "clause_number": "Clause 4",
+      "title": "Utility Liabilities",
+      "text": "Under the legal framework of Pakistan (Punjab Province), the provisions concerning Utility Liabilities shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "Limitation of Liability"
+    },
+    {
+      "clause_number": "Clause 5",
+      "title": "Eviction Grounds under 2009 Act",
+      "text": "Under the legal framework of Pakistan (Punjab Province), the provisions concerning Eviction Grounds under 2009 Act shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "General Covenant"
+    }
+  ],
+  "total_clauses": 5,
+  "matter_id": "KNA-CTR-PAK_007"
+}

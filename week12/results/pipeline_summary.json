@@ -1,0 +1,127 @@
+{
+  "status": "SUCCESS",
+  "timestamp": "2026-11-23 19:09:13",
+  "corpus_size": 292,
+  "total_chunks_indexed": 1287,
+  "ocr_metrics": {
+    "tool1": {
+      "engine": "EasyOCR (Urdu Deep Learning)",
+      "mean_cer": 0.9932,
+      "mean_wer": 1.0,
+      "char_accuracy_pct": 0.68,
+      "avg_latency_sec": 13.678,
+      "throughput_pages_per_min": 4.39
+    },
+    "tool2": {
+      "engine": "Baseline Layout-Guided OCR (Morphological)",
+      "mean_cer": 0.0352,
+      "mean_wer": 0.2174,
+      "char_accuracy_pct": 96.48,
+      "avg_latency_sec": 0.113,
+      "throughput_pages_per_min": 530.97
+    }
+  },
+  "chunking_metrics": {
+    "fixed_size_chunks": 170,
+    "section_level_chunks": 222,
+    "parent_child_parent_chunks": 92,
+    "parent_child_child_chunks": 95
+  },
+  "sample_query_runs": [
+    {
+      "query": "What is the statutory punishment for Qatl-i-Amd murder under Section 302 PPC?",
+      "top_hits": [
+        {
+          "chunk_id": "STAT_001_sec_302",
+          "score": 0.01639,
+          "act": "Pakistan Penal Code",
+          "section": "Section 302",
+          "sample_text": "Pakistan Penal Code - Section 302. Punishment of Qatl-i-Amd Whoever commits qatl-i-amd shall, subject to the provisions ..."
+        },
+        {
+          "chunk_id": "STAT_001_sec_300",
+          "score": 0.00806,
+          "act": "Pakistan Penal Code",
+          "section": "Section 300",
+          "sample_text": "Pakistan Penal Code - Section 300. Murder Except in the cases hereinafter excepted, culpable homicide is murder, if the ..."
+        }
+      ]
+    },
+    {
+      "query": "Concession of post-arrest bail when there is unexplained delay in lodging FIR under Section 497 CrPC",
+      "top_hits": [
+        {
+          "chunk_id": "JUD_0024_sec_issues",
+          "score": 0.01587,
+          "act": "Supreme Court of Pakistan",
+          "section": "Issues",
+          "sample_text": "[Supreme Court of Pakistan | 2026 SCMR 1384] Parties: Dr. Tariq Hassan [Petitioner #24] v. Securities and Exchange Commi..."
+        },
+        {
+          "chunk_id": "STAT_002_sec_497",
+          "score": 0.0082,
+          "act": "Code of Criminal Procedure",
+          "section": "Section 497",
+          "sample_text": "Code of Criminal Procedure - Section 497. When bail may be taken in case of non-bailable offence When any person accused..."
+        }
+      ]
+    },
+    {
+      "query": "Liquidated damages for breach of contract under Section 74 Contract Act",
+      "top_hits": [
+        {
+          "chunk_id": "STAT_005_sec_74",
+          "score": 0.01639,
+          "act": "Contract Act",
+          "section": "Section 74",
+          "sample_text": "Contract Act - Section 74. Compensation for breach of contract where penalty stipulated for When a contract has been bro..."
+        },
+        {
+          "chunk_id": "STAT_005_sec_73",
+          "score": 0.01613,
+          "act": "Contract Act",
+          "section": "Section 73",
+          "sample_text": "Contract Act - Section 73. Compensation for loss or damage caused by breach of contract When a contract has been broken,..."
+        }
+      ]
+    },
+    {
+      "query": "Mandatory stay of legal proceedings when arbitration agreement exists under Arbitration Act 1940",
+      "top_hits": [
+        {
+          "chunk_id": "STAT_009_sec_34",
+          "score": 0.01639,
+          "act": "Arbitration Act",
+          "section": "Section 34",
+          "sample_text": "Arbitration Act - Section 34. Power to stay legal proceedings where there is an arbitration agreement Where any party to..."
+        },
+        {
+          "chunk_id": "STAT_009_sec_preamble",
+          "score": 0.01613,
+          "act": "Arbitration Act",
+          "section": "Preamble",
+          "sample_text": "Preamble to Arbitration Act (1940): An Act to consolidate and amend the law relating to Arbitration...."
+        }
+      ]
+    },
+    {
+      "query": "Remedies against minority oppression under Companies Act 2017",
+      "top_hits": [
+        {
+          "chunk_id": "STAT_008_sec_286",
+          "score": 0.0082,
+          "act": "Companies Act",
+          "section": "Section 286",
+          "sample_text": "Companies Act - Section 286. Application to Court in case of oppression or mismanagement If any member or members holdin..."
+        },
+        {
+          "chunk_id": "JUD_0093_sec_headnotes",
+          "score": 0.0082,
+          "act": "High Court of Balochistan",
+          "section": "Headnotes",
+          "sample_text": "[High Court of Balochistan | 2017 YLR 817] Parties: Lucky Cement Limited [Petitioner #93] v. Federal Board of Revenue & ..."
+        }
+      ]
+    }
+  ]
+}

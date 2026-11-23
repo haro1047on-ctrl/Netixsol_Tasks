@@ -1,0 +1,23 @@
+{
+  "id": "STAT_012",
+  "act_name": "Electronic Transactions Ordinance",
+  "act_number": "Ordinance LI of 2002",
+  "year": 2002,
+  "jurisdiction": "Pakistan (Federal)",
+  "source": "Pakistan Code / Ministry of Information Technology",
+  "preamble": "An Ordinance to recognize and facilitate documents, records, information, communication and transactions in electronic form...",
+  "sections": [
+    {
+      "section_number": "3",
+      "title": "Legal recognition of electronic forms",
+      "text": "No document, record, information, communication or transaction shall be denied legal recognition, effect, validity or enforceability on the ground that it is in electronic form.",
+      "punishment": "Parity of electronic records with physical paper."
+    },
+    {
+      "section_number": "8",
+      "title": "Requirement for signature",
+      "text": "The requirement under any law for the signature of a person shall be deemed to have been satisfied where an electronic signature or advanced electronic signature is used that meets certification criteria.",
+      "punishment": "Digital signature legal validity."
+    }
+  ]
+}

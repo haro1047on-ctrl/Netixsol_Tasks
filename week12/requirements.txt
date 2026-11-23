@@ -1,0 +1,13 @@
+# Requirements for Week 12 Capstone: Khan & Associates AI Legal Assistant
+# Day 1: Legal Document Ingestion & Understanding
+
+PyMuPDF>=1.24.0
+easyocr>=1.7.0
+python-Levenshtein>=0.25.0
+chromadb>=0.4.0
+rank-bm25>=0.2.2
+sentence-transformers>=2.5.0
+pydantic>=2.0.0
+reportlab>=4.0.0
+Pillow>=10.0.0
+pytest>=8.0.0

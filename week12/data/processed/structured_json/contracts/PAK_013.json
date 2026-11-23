@@ -1,0 +1,39 @@
+{
+  "doc_id": "PAK_013",
+  "title": "Telecom Tower Colocation & Infrastructure Sharing Agreement",
+  "contract_type": "Telecom",
+  "parties": {
+    "party_a": "Khan & Associates / Commercial Client Consortium",
+    "party_b": "Counterparty Corporate Entity (Pakistan) Ltd."
+  },
+  "effective_date": "2024-03-01",
+  "governing_law": "Pakistan (PTA Regulations)",
+  "clauses": [
+    {
+      "clause_number": "Clause 1",
+      "title": "Pakistan Telecommunication Authority License",
+      "text": "Under the legal framework of Pakistan (PTA Regulations), the provisions concerning Pakistan Telecommunication Authority License shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "Clause 2",
+      "title": "Tower Structural Load Assessment",
+      "text": "Under the legal framework of Pakistan (PTA Regulations), the provisions concerning Tower Structural Load Assessment shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "Clause 3",
+      "title": "Power Supply Sharing & Generators",
+      "text": "Under the legal framework of Pakistan (PTA Regulations), the provisions concerning Power Supply Sharing & Generators shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "Clause 4",
+      "title": "Access Security Protocols",
+      "text": "Under the legal framework of Pakistan (PTA Regulations), the provisions concerning Access Security Protocols shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments.",
+      "clause_type": "General Covenant"
+    }
+  ],
+  "total_clauses": 4,
+  "matter_id": "KNA-CTR-PAK_013"
+}

@@ -1,0 +1,45 @@
+{
+  "doc_id": "CUAD_030",
+  "title": "Executive Separation and Release Agreement",
+  "contract_type": "Employment",
+  "parties": {
+    "party_a": "Acme Global Enterprises Inc.",
+    "party_b": "Apex Solutions LLC"
+  },
+  "effective_date": "2024-01-15",
+  "governing_law": "State of New Jersey",
+  "clauses": [
+    {
+      "clause_number": "1.0",
+      "title": "Separation Date",
+      "text": "The parties agree that with respect to Separation Date, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of New Jersey. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "2.0",
+      "title": "Lump Sum Severance",
+      "text": "The parties agree that with respect to Lump Sum Severance, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of New Jersey. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "3.0",
+      "title": "Health Benefit Continuation",
+      "text": "The parties agree that with respect to Health Benefit Continuation, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of New Jersey. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    },
+    {
+      "clause_number": "4.0",
+      "title": "Reaffirmation of NDA",
+      "text": "The parties agree that with respect to Reaffirmation of NDA, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of New Jersey. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "Confidentiality"
+    },
+    {
+      "clause_number": "5.0",
+      "title": "Release",
+      "text": "The parties agree that with respect to Release, all rights, obligations and liabilities shall be strictly interpreted in accordance with State of New Jersey. Any failure by either party to comply with the stipulations of this clause shall constitute a material breach entitling the non-breaching party to immediate injunctive relief and liquidated damages.",
+      "clause_type": "General Covenant"
+    }
+  ],
+  "total_clauses": 5,
+  "matter_id": "KNA-CTR-CUAD_030"
+}

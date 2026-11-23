@@ -1,0 +1,38 @@
+{
+  "id": "PAK_009",
+  "title": "CPEC Special Economic Zone Infrastructure Consortium Agreement",
+  "contract_type": "CPEC Infrastructure",
+  "parties": {
+    "party_a": "Khan & Associates / Commercial Client Consortium",
+    "party_b": "Counterparty Corporate Entity (Pakistan) Ltd."
+  },
+  "effective_date": "2024-03-01",
+  "governing_law": "Pakistan (Federal Board of Investment)",
+  "clauses": [
+    {
+      "clause_number": "Clause 1",
+      "title": "Consortium Leadership",
+      "text": "Under the legal framework of Pakistan (Federal Board of Investment), the provisions concerning Consortium Leadership shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 2",
+      "title": "Bilingual Reporting (English/Urdu/Chinese)",
+      "text": "Under the legal framework of Pakistan (Federal Board of Investment), the provisions concerning Bilingual Reporting (English/Urdu/Chinese) shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 3",
+      "title": "Customs Duty Free Imports",
+      "text": "Under the legal framework of Pakistan (Federal Board of Investment), the provisions concerning Customs Duty Free Imports shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 4",
+      "title": "Local Labor Quota (70%)",
+      "text": "Under the legal framework of Pakistan (Federal Board of Investment), the provisions concerning Local Labor Quota (70%) shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    },
+    {
+      "clause_number": "Clause 5",
+      "title": "Arbitration in Gwadar/Lahore",
+      "text": "Under the legal framework of Pakistan (Federal Board of Investment), the provisions concerning Arbitration in Gwadar/Lahore shall govern the relationship between the parties. Both parties unconditionally submit to the regulatory oversight of relevant authorities in Pakistan and undertake compliance with mandatory statutory enactments."
+    }
+  ]
+}

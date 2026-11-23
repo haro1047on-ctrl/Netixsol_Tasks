@@ -1,0 +1,34 @@
+{
+  "doc_id": "STAT_003",
+  "act_name": "Code of Civil Procedure",
+  "act_number": "Act V of 1908",
+  "year": 1908,
+  "jurisdiction": "Pakistan (Federal & Provincial)",
+  "preamble": "An Act to consolidate and amend the laws relating to the procedure of the Courts of Civil Judicature.",
+  "sections": [
+    {
+      "section_number": "9",
+      "title": "Courts to try all civil suits unless barred",
+      "text": "The Courts shall (subject to the provisions herein contained) have jurisdiction to try all suits of a civil nature excepting suits of which their cognizance is either expressly or impliedly barred.",
+      "punishment_or_remedy": "N/A (Plenary civil jurisdiction)",
+      "sub_sections": []
+    },
+    {
+      "section_number": "11",
+      "title": "Res judicata",
+      "text": "No Court shall try any suit or issue in which the matter directly and substantially in issue has been directly and substantially in issue in a former suit between the same parties, or between parties under whom they or any of them claim, litigating under the same title, in a Court competent to try such subsequent suit or the suit in which such issue has been subsequently raised, and has been heard and finally decided by such Court.",
+      "punishment_or_remedy": "Doctrine of finality of adjudication.",
+      "sub_sections": []
+    },
+    {
+      "section_number": "115",
+      "title": "Revision",
+      "text": "The High Court may call for the record of any case which has been decided by any Court subordinate to such High Court and in which no appeal lies thereto, and if such subordinate Court appears (a) to have exercised a jurisdiction not vested in it by law, or (b) to have failed to exercise a jurisdiction so vested, or (c) to have acted in the exercise of its jurisdiction illegally or with material irregularity, the High Court may make such order in the case as it thinks fit.",
+      "punishment_or_remedy": "Supervisory revisional jurisdiction.",
+      "sub_sections": []
+    }
+  ],
+  "total_sections": 3,
+  "source": "Pakistan Code / Ministry of Law and Justice",
+  "matter_id": null
+}

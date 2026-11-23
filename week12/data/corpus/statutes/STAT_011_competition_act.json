@@ -1,0 +1,23 @@
+{
+  "id": "STAT_011",
+  "act_name": "Competition Act",
+  "act_number": "Act XIX of 2010",
+  "year": 2010,
+  "jurisdiction": "Pakistan (Federal)",
+  "source": "Competition Commission of Pakistan (CCP)",
+  "preamble": "An Act to provide for free competition in all spheres of commercial and economic activity to enhance economic efficiency and to protect consumers from anti-competitive behaviour.",
+  "sections": [
+    {
+      "section_number": "3",
+      "title": "Abuse of dominant position",
+      "text": "No undertaking shall abuse its dominant position. An abuse of dominant position shall be deemed to have occurred if an undertaking engages in any practice which prevents, restricts, or distorts competition within the relevant market.",
+      "punishment": "Fines up to 75 million rupees or 10% of annual turnover."
+    },
+    {
+      "section_number": "4",
+      "title": "Prohibited agreements",
+      "text": "No undertaking or association of undertakings shall enter into any agreement or, in the case of an association of undertakings, make a decision in respect of the production, distribution, or price of goods or the provision of services, which have the object or effect of preventing, restricting or lessening competition within the relevant market.",
+      "punishment": "Void agreement and financial penalties."
+    }
+  ]
+}
