@@ -1,0 +1,29 @@
+services:
+  postgis:
+    image: postgis/postgis:16-3.4-alpine
+    container_name: raftarexpress_postgis
+    environment:
+      POSTGRES_DB: raftarexpress_gis
+      POSTGRES_USER: raftaar
+      POSTGRES_PASSWORD: raftaar_gis_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./postgis_schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+
+  osrm:
+    image: osrm/osrm-backend:latest
+    container_name: raftarexpress_osrm_lahore
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./osrm_data:/data
+    command: osrm-routed --algorithm mld /data/pakistan-latest.osrm
+
+  valhalla:
+    image: ghcr.io/gis-ops/docker-valhalla/valhalla:latest
+    container_name: raftarexpress_valhalla_lahore
+    ports:
+      - "8002:8002"
+    volumes:
+      - ./valhalla_data:/custom_files

@@ -1,0 +1,56 @@
+{
+  "model_comparison": [
+    {
+      "model": "OSRM Raw Travel-Time Baseline",
+      "mae_min": 14.912,
+      "within_plus_minus_5min_pct": 4.27
+    },
+    {
+      "model": "Linear Regression",
+      "mae_min": 2.063,
+      "within_plus_minus_5min_pct": 93.61
+    },
+    {
+      "model": "LightGBM Regressor",
+      "mae_min": 1.723,
+      "within_plus_minus_5min_pct": 97.71
+    },
+    {
+      "model": "XGBoost Regressor",
+      "mae_min": 1.718,
+      "within_plus_minus_5min_pct": 97.8
+    }
+  ],
+  "quantile_calibration": {
+    "p50_empirical_coverage_pct": 48.79,
+    "p90_empirical_coverage_pct": 89.72,
+    "target_p50_pct": 50.0,
+    "target_p90_pct": 90.0
+  },
+  "live_eta_update_demo": [
+    {
+      "stops_remaining": 3,
+      "p50_min": 26.7,
+      "p90_min": 30.7,
+      "customer_message": "Your RaftarExpress rider is 3 stops away \u2014 ETA 25\u201330 min"
+    },
+    {
+      "stops_remaining": 2,
+      "p50_min": 21.8,
+      "p90_min": 25.8,
+      "customer_message": "Your RaftarExpress rider is 2 stops away \u2014 ETA 20\u201325 min"
+    },
+    {
+      "stops_remaining": 1,
+      "p50_min": 15.1,
+      "p90_min": 19.1,
+      "customer_message": "Your RaftarExpress rider is 1 stops away \u2014 ETA 15\u201320 min"
+    },
+    {
+      "stops_remaining": 0,
+      "p50_min": 9.5,
+      "p90_min": 13.5,
+      "customer_message": "Your RaftarExpress rider is 0 stops away \u2014 ETA 10\u201315 min"
+    }
+  ]
+}

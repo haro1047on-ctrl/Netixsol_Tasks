@@ -1,0 +1,91 @@
+{
+  "city": "Lahore, Pakistan",
+  "network_nodes": 16,
+  "network_edges": 34,
+  "pairs_evaluated": 66,
+  "mean_circuity_ratio": 1.884,
+  "max_circuity_ratio": 2.875,
+  "insight": "Real Lahore road distances average 1.88x straight-line Haversine distance due to canal crossings and U-turn arterials.",
+  "sample_pairs": [
+    {
+      "origin": "Gulberg III",
+      "destination": "Model Town",
+      "straight_line_km": 3.818,
+      "road_distance_km": 6.632,
+      "osrm_travel_time_min": 13.15,
+      "circuity_ratio": 1.737
+    },
+    {
+      "origin": "Gulberg III",
+      "destination": "DHA Phase 5",
+      "straight_line_km": 8.175,
+      "road_distance_km": 14.305,
+      "osrm_travel_time_min": 26.1,
+      "circuity_ratio": 1.75
+    },
+    {
+      "origin": "Gulberg III",
+      "destination": "Johar Town",
+      "straight_line_km": 8.123,
+      "road_distance_km": 13.272,
+      "osrm_travel_time_min": 25.6,
+      "circuity_ratio": 1.634
+    },
+    {
+      "origin": "Gulberg III",
+      "destination": "Wapda Town",
+      "straight_line_km": 11.527,
+      "road_distance_km": 18.869,
+      "osrm_travel_time_min": 35.48,
+      "circuity_ratio": 1.637
+    },
+    {
+      "origin": "Gulberg III",
+      "destination": "Bahria Town",
+      "straight_line_km": 22.182,
+      "road_distance_km": 46.96,
+      "osrm_travel_time_min": 78.36,
+      "circuity_ratio": 2.117
+    },
+    {
+      "origin": "Gulberg III",
+      "destination": "Anarkali / Mall Rd",
+      "straight_line_km": 7.321,
+      "road_distance_km": 10.191,
+      "osrm_travel_time_min": 23.85,
+      "circuity_ratio": 1.392
+    },
+    {
+      "origin": "Gulberg III",
+      "destination": "Shadman",
+      "straight_line_km": 3.766,
+      "road_distance_km": 5.088,
+      "osrm_travel_time_min": 10.85,
+      "circuity_ratio": 1.351
+    },
+    {
+      "origin": "Gulberg III",
+      "destination": "Cavalry Ground",
+      "straight_line_km": 2.595,
+      "road_distance_km": 6.645,
+      "osrm_travel_time_min": 13.34,
+      "circuity_ratio": 2.561
+    },
+    {
+      "origin": "Gulberg III",
+      "destination": "Garden Town",
+      "straight_line_km": 2.385,
+      "road_distance_km": 3.351,
+      "osrm_travel_time_min": 6.59,
+      "circuity_ratio": 1.405
+    },
+    {
+      "origin": "Gulberg III",
+      "destination": "Iqbal Town",
+      "straight_line_km": 5.656,
+      "road_distance_km": 13.597,
+      "osrm_travel_time_min": 28.07,
+      "circuity_ratio": 2.404
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "total_orders": 12000,
+  "total_riders": 800,
+  "overall_late_pct": 22.19,
+  "overall_cod_refusal_pct": 6.39,
+  "area_breakdown": [
+    {
+      "area": "Iqbal Town",
+      "orders": 868,
+      "avg_delivery_min": 58.119,
+      "late_pct": 0.842,
+      "refusal_pct": 0.085
+    },
+    {
+      "area": "Cantt",
+      "orders": 1080,
+      "avg_delivery_min": 50.186,
+      "late_pct": 0.678,
+      "refusal_pct": 0.075
+    },
+    {
+      "area": "Shadman",
+      "orders": 757,
+      "avg_delivery_min": 37.893,
+      "late_pct": 0.361,
+      "refusal_pct": 0.067
+    },
+    {
+      "area": "Cavalry Ground",
+      "orders": 774,
+      "avg_delivery_min": 37.09,
+      "late_pct": 0.32,
+      "refusal_pct": 0.078
+    },
+    {
+      "area": "Wapda Town",
+      "orders": 911,
+      "avg_delivery_min": 35.23,
+      "late_pct": 0.245,
+      "refusal_pct": 0.064
+    },
+    {
+      "area": "Garden Town",
+      "orders": 940,
+      "avg_delivery_min": 31.797,
+      "late_pct": 0.178,
+      "refusal_pct": 0.057
+    },
+    {
+      "area": "Gulberg III",
+      "orders": 1318,
+      "avg_delivery_min": 25.087,
+      "late_pct": 0.081,
+      "refusal_pct": 0.061
+    },
+    {
+      "area": "Model Town",
+      "orders": 1130,
+      "avg_delivery_min": 22.28,
+      "late_pct": 0.041,
+      "refusal_pct": 0.058
+    },
+    {
+      "area": "Johar Town",
+      "orders": 1235,
+      "avg_delivery_min": 22.24,
+      "late_pct": 0.059,
+      "refusal_pct": 0.057
+    },
+    {
+      "area": "Anarkali / Mall Rd",
+      "orders": 927,
+      "avg_delivery_min": 21.021,
+      "late_pct": 0.036,
+      "refusal_pct": 0.065
+    },
+    {
+      "area": "Bahria Town",
+      "orders": 659,
+      "avg_delivery_min": 20.323,
+      "late_pct": 0.009,
+      "refusal_pct": 0.059
+    },
+    {
+      "area": "DHA Phase 5",
+      "orders": 1401,
+      "avg_delivery_min": 20.195,
+      "late_pct": 0.017,
+      "refusal_pct": 0.053
+    }
+  ],
+  "one_line_insights": {
+    "order_heatmaps": "Order density concentrates around DHA Phase 5, Gulberg III, Johar Town, and Model Town corridors.",
+    "delivery_time_by_area": "'Iqbal Town' averages 58.1 min vs 'DHA Phase 5' at 20.2 min due to distance and traffic bottlenecks.",
+    "late_and_refusal_hotspots": "Late deliveries (22.2% overall) spike during Monsoon rain and dinner rush, directly amplifying COD refusals.",
+    "rider_utilization": "Fixed shift starts leave riders under-utilized in morning hours while saturating dinner/Iftar windows.",
+    "supply_vs_demand_peaks": "Hourly demand peaks sharply at 19:00 (dinner/Iftar window), creating acute rider supply deficits."
+  },
+  "plots": [
+    "D:\\netixsol_work\\week15\\results\\eda\\area_delivery_and_hotspots.png",
+    "D:\\netixsol_work\\week15\\results\\eda\\supply_vs_demand_peaks.png"
+  ]
+}

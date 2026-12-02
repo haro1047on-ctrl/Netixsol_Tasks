@@ -1,0 +1,22 @@
+{
+  "cod_test_orders": 1757,
+  "cod_refusal_base_rate_pct": 8.76,
+  "pr_auc": 0.2292,
+  "roc_auc": 0.718,
+  "recall_at_top_10_pct": 26.62,
+  "global_shap_drivers": {
+    "phone_confirmed": 0.6357,
+    "cust_prev_refusals": 0.3218,
+    "geocode_confidence": 0.243,
+    "road_distance_km": 0.2379,
+    "prep_time_min": 0.1649,
+    "order_value_pkr": 0.1571,
+    "hour_of_day": 0.1309,
+    "is_rain": 0.0434
+  },
+  "risk_tier_playbook": {
+    "HIGH": "Require WhatsApp OTP confirmation or switch high-ticket COD to Digital Prepaid.",
+    "MEDIUM": "Trigger automated IVR confirmation call & offer daytime delivery time slot.",
+    "LOW": "Standard RaftarExpress dispatch."
+  }
+}

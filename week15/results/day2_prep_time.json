@@ -1,0 +1,7 @@
+{
+  "prep_time_mae_min": 2.044,
+  "naive_immediate_dispatch_avg_wait_min": 11.87,
+  "smart_jit_dispatch_avg_wait_min": 1.04,
+  "wait_time_saved_min_per_order": 10.83,
+  "projected_rider_hours_saved_per_day_25k": 4512.5
+}

@@ -1,0 +1,26 @@
+{
+  "labelled_addresses_evaluated": 200,
+  "baseline_area_geocoder": {
+    "within_100m_pct": 58.5,
+    "median_error_m": 67.3
+  },
+  "address_intelligence_pipeline": {
+    "within_100m_pct": 88.5,
+    "median_error_m": 32.1,
+    "mean_confidence": 0.883
+  },
+  "sample_parsed": {
+    "lat": 31.51202,
+    "lon": 74.34248,
+    "confidence": 0.94,
+    "method": "landmark_matched",
+    "parsed": {
+      "normalized": "House 23-, Street 16, Block C, Near Liberty Market, Gulbe, Lahore",
+      "house": "23-",
+      "street": "16",
+      "block": "C",
+      "area": null,
+      "landmark": "liberty market"
+    }
+  }
+}

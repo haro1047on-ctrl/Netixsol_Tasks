@@ -1,0 +1,278 @@
+{
+  "road": {
+    "city": "Lahore, Pakistan",
+    "network_nodes": 16,
+    "network_edges": 34,
+    "pairs_evaluated": 66,
+    "mean_circuity_ratio": 1.884,
+    "max_circuity_ratio": 2.875,
+    "insight": "Real Lahore road distances average 1.88x straight-line Haversine distance due to canal crossings and U-turn arterials.",
+    "sample_pairs": [
+      {
+        "origin": "Gulberg III",
+        "destination": "Model Town",
+        "straight_line_km": 3.818,
+        "road_distance_km": 6.632,
+        "osrm_travel_time_min": 13.15,
+        "circuity_ratio": 1.737
+      },
+      {
+        "origin": "Gulberg III",
+        "destination": "DHA Phase 5",
+        "straight_line_km": 8.175,
+        "road_distance_km": 14.305,
+        "osrm_travel_time_min": 26.1,
+        "circuity_ratio": 1.75
+      },
+      {
+        "origin": "Gulberg III",
+        "destination": "Johar Town",
+        "straight_line_km": 8.123,
+        "road_distance_km": 13.272,
+        "osrm_travel_time_min": 25.6,
+        "circuity_ratio": 1.634
+      },
+      {
+        "origin": "Gulberg III",
+        "destination": "Wapda Town",
+        "straight_line_km": 11.527,
+        "road_distance_km": 18.869,
+        "osrm_travel_time_min": 35.48,
+        "circuity_ratio": 1.637
+      },
+      {
+        "origin": "Gulberg III",
+        "destination": "Bahria Town",
+        "straight_line_km": 22.182,
+        "road_distance_km": 46.96,
+        "osrm_travel_time_min": 78.36,
+        "circuity_ratio": 2.117
+      },
+      {
+        "origin": "Gulberg III",
+        "destination": "Anarkali / Mall Rd",
+        "straight_line_km": 7.321,
+        "road_distance_km": 10.191,
+        "osrm_travel_time_min": 23.85,
+        "circuity_ratio": 1.392
+      },
+      {
+        "origin": "Gulberg III",
+        "destination": "Shadman",
+        "straight_line_km": 3.766,
+        "road_distance_km": 5.088,
+        "osrm_travel_time_min": 10.85,
+        "circuity_ratio": 1.351
+      },
+      {
+        "origin": "Gulberg III",
+        "destination": "Cavalry Ground",
+        "straight_line_km": 2.595,
+        "road_distance_km": 6.645,
+        "osrm_travel_time_min": 13.34,
+        "circuity_ratio": 2.561
+      },
+      {
+        "origin": "Gulberg III",
+        "destination": "Garden Town",
+        "straight_line_km": 2.385,
+        "road_distance_km": 3.351,
+        "osrm_travel_time_min": 6.59,
+        "circuity_ratio": 1.405
+      },
+      {
+        "origin": "Gulberg III",
+        "destination": "Iqbal Town",
+        "straight_line_km": 5.656,
+        "road_distance_km": 13.597,
+        "osrm_travel_time_min": 28.07,
+        "circuity_ratio": 2.404
+      }
+    ]
+  },
+  "address": {
+    "labelled_addresses_evaluated": 200,
+    "baseline_area_geocoder": {
+      "within_100m_pct": 58.5,
+      "median_error_m": 67.3
+    },
+    "address_intelligence_pipeline": {
+      "within_100m_pct": 88.5,
+      "median_error_m": 32.1,
+      "mean_confidence": 0.883
+    },
+    "sample_parsed": {
+      "lat": 31.51202,
+      "lon": 74.34248,
+      "confidence": 0.94,
+      "method": "landmark_matched",
+      "parsed": {
+        "normalized": "House 23-, Street 16, Block C, Near Liberty Market, Gulbe, Lahore",
+        "house": "23-",
+        "street": "16",
+        "block": "C",
+        "area": null,
+        "landmark": "liberty market"
+      }
+    }
+  },
+  "data_gen": {
+    "orders_generated": 12000,
+    "riders_generated": 800,
+    "hubs_count": 6,
+    "late_rate_pct": 22.19,
+    "cod_refusal_rate_pct": 8.63,
+    "duckdb_gis_path": "D:\\netixsol_work\\week15\\data\\processed\\raftarexpress_gis.duckdb"
+  },
+  "h3": {
+    "h3_resolution": 8,
+    "resolution_justification": "H3 Resolution 8 (~0.737 km^2, ~461m edge) matches 3-5 min Lahore motorbike courier micro-zones without over-fragmenting demand.",
+    "active_order_hexagons": 395,
+    "top_5_demand_hexagons": [
+      {
+        "h3_index": "88424d041dfffff",
+        "order_count": 135,
+        "avg_delivery_min": 18.058666666666667,
+        "late_rate": 0.0,
+        "cod_refusal_rate": 0.044444444444444446,
+        "rider_count": 14
+      },
+      {
+        "h3_index": "88424d0593fffff",
+        "order_count": 125,
+        "avg_delivery_min": 16.478240000000003,
+        "late_rate": 0.008,
+        "cod_refusal_rate": 0.088,
+        "rider_count": 13
+      },
+      {
+        "h3_index": "88424d040bfffff",
+        "order_count": 121,
+        "avg_delivery_min": 23.834297520661156,
+        "late_rate": 0.06611570247933884,
+        "cod_refusal_rate": 0.0743801652892562,
+        "rider_count": 8
+      },
+      {
+        "h3_index": "88424d0401fffff",
+        "order_count": 120,
+        "avg_delivery_min": 27.841166666666666,
+        "late_rate": 0.1,
+        "cod_refusal_rate": 0.025,
+        "rider_count": 6
+      },
+      {
+        "h3_index": "88424d0409fffff",
+        "order_count": 119,
+        "avg_delivery_min": 27.92142857142857,
+        "late_rate": 0.06722689075630252,
+        "cod_refusal_rate": 0.08403361344537816,
+        "rider_count": 2
+      }
+    ],
+    "folium_map_path": "D:\\netixsol_work\\week15\\results\\eda\\lahore_h3_heatmap.html"
+  },
+  "eda": {
+    "total_orders": 12000,
+    "total_riders": 800,
+    "overall_late_pct": 22.19,
+    "overall_cod_refusal_pct": 6.39,
+    "area_breakdown": [
+      {
+        "area": "Iqbal Town",
+        "orders": 868,
+        "avg_delivery_min": 58.119,
+        "late_pct": 0.842,
+        "refusal_pct": 0.085
+      },
+      {
+        "area": "Cantt",
+        "orders": 1080,
+        "avg_delivery_min": 50.186,
+        "late_pct": 0.678,
+        "refusal_pct": 0.075
+      },
+      {
+        "area": "Shadman",
+        "orders": 757,
+        "avg_delivery_min": 37.893,
+        "late_pct": 0.361,
+        "refusal_pct": 0.067
+      },
+      {
+        "area": "Cavalry Ground",
+        "orders": 774,
+        "avg_delivery_min": 37.09,
+        "late_pct": 0.32,
+        "refusal_pct": 0.078
+      },
+      {
+        "area": "Wapda Town",
+        "orders": 911,
+        "avg_delivery_min": 35.23,
+        "late_pct": 0.245,
+        "refusal_pct": 0.064
+      },
+      {
+        "area": "Garden Town",
+        "orders": 940,
+        "avg_delivery_min": 31.797,
+        "late_pct": 0.178,
+        "refusal_pct": 0.057
+      },
+      {
+        "area": "Gulberg III",
+        "orders": 1318,
+        "avg_delivery_min": 25.087,
+        "late_pct": 0.081,
+        "refusal_pct": 0.061
+      },
+      {
+        "area": "Model Town",
+        "orders": 1130,
+        "avg_delivery_min": 22.28,
+        "late_pct": 0.041,
+        "refusal_pct": 0.058
+      },
+      {
+        "area": "Johar Town",
+        "orders": 1235,
+        "avg_delivery_min": 22.24,
+        "late_pct": 0.059,
+        "refusal_pct": 0.057
+      },
+      {
+        "area": "Anarkali / Mall Rd",
+        "orders": 927,
+        "avg_delivery_min": 21.021,
+        "late_pct": 0.036,
+        "refusal_pct": 0.065
+      },
+      {
+        "area": "Bahria Town",
+        "orders": 659,
+        "avg_delivery_min": 20.323,
+        "late_pct": 0.009,
+        "refusal_pct": 0.059
+      },
+      {
+        "area": "DHA Phase 5",
+        "orders": 1401,
+        "avg_delivery_min": 20.195,
+        "late_pct": 0.017,
+        "refusal_pct": 0.053
+      }
+    ],
+    "one_line_insights": {
+      "order_heatmaps": "Order density concentrates around DHA Phase 5, Gulberg III, Johar Town, and Model Town corridors.",
+      "delivery_time_by_area": "'Iqbal Town' averages 58.1 min vs 'DHA Phase 5' at 20.2 min due to distance and traffic bottlenecks.",
+      "late_and_refusal_hotspots": "Late deliveries (22.2% overall) spike during Monsoon rain and dinner rush, directly amplifying COD refusals.",
+      "rider_utilization": "Fixed shift starts leave riders under-utilized in morning hours while saturating dinner/Iftar windows.",
+      "supply_vs_demand_peaks": "Hourly demand peaks sharply at 19:00 (dinner/Iftar window), creating acute rider supply deficits."
+    },
+    "plots": [
+      "D:\\netixsol_work\\week15\\results\\eda\\area_delivery_and_hotspots.png",
+      "D:\\netixsol_work\\week15\\results\\eda\\supply_vs_demand_peaks.png"
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "comparison": [
+    {
+      "method": "Baseline 1: Rider-Chosen Order",
+      "total_km": 369.25,
+      "total_fleet_time_min": 950.1,
+      "makespan_min": 501.8,
+      "on_time_pct": 41.67,
+      "rider_kms": [
+        197.74,
+        171.51
+      ]
+    },
+    {
+      "method": "Baseline 2: Nearest Neighbour",
+      "total_km": 136.7,
+      "total_fleet_time_min": 421.5,
+      "makespan_min": 224.9,
+      "on_time_pct": 91.67,
+      "rider_kms": [
+        70.17,
+        66.53
+      ]
+    },
+    {
+      "method": "Baseline 3: 2-Opt Local Search",
+      "total_km": 130.39,
+      "total_fleet_time_min": 408.6,
+      "makespan_min": 220.6,
+      "on_time_pct": 88.89,
+      "rider_kms": [
+        67.82,
+        62.56
+      ]
+    },
+    {
+      "method": "OR-Tools VRP (Guided Local Search + PDP)",
+      "total_km": 153.45,
+      "total_fleet_time_min": 460.7,
+      "makespan_min": 234.5,
+      "on_time_pct": 100.0,
+      "rider_kms": [
+        80.74,
+        72.71
+      ]
+    },
+    {
+      "method": "OR-Tools VRP (Tabu Search)",
+      "total_km": 139.14,
+      "total_fleet_time_min": 425.8,
+      "makespan_min": 221.0,
+      "on_time_pct": 100.0,
+      "rider_kms": [
+        64.96,
+        74.19
+      ]
+    }
+  ],
+  "km_reduction_vs_rider_chosen_pct": 58.44,
+  "km_reduction_vs_nearest_neighbour_pct": -12.25,
+  "target_15_pct_met": true,
+  "rolling_horizon": {
+    "directional_batches_sizes": [
+      18,
+      18
+    ],
+    "cancelled_orders_handled": 2,
+    "reoptimized_total_km": 125.21,
+    "reoptimized_on_time_pct": 100.0,
+    "rider_route_stability_pct": 100.0
+  },
+  "fairness_tradeoff": {
+    "policies": [
+      {
+        "policy": "1. Pure Distance Min",
+        "total_km": 130.82,
+        "on_time_pct": 100.0,
+        "jains_fairness_index": 1.0,
+        "rider_kms": [
+          64.96,
+          65.86
+        ],
+        "prayer_break_included": false
+      },
+      {
+        "policy": "2. Express SLA + COD Buffer",
+        "total_km": 140.71,
+        "on_time_pct": 100.0,
+        "jains_fairness_index": 0.9999,
+        "rider_kms": [
+          71.09,
+          69.62
+        ],
+        "prayer_break_included": false
+      },
+      {
+        "policy": "3. Prayer Break + Balanced Fairness",
+        "total_km": 143.18,
+        "on_time_pct": 94.44,
+        "jains_fairness_index": 0.9996,
+        "rider_kms": [
+          73.01,
+          70.17
+        ],
+        "prayer_break_included": true
+      },
+      {
+        "policy": "4. Strict Workload Parity",
+        "total_km": 133.24,
+        "on_time_pct": 94.44,
+        "jains_fairness_index": 0.9998,
+        "rider_kms": [
+          65.8,
+          67.44
+        ],
+        "prayer_break_included": true
+      }
+    ],
+    "tradeoff_chart": "D:\\netixsol_work\\week15\\results\\eda\\vrp_fairness_tradeoff.png"
+  }
+}
