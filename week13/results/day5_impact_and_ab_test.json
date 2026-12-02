@@ -1,0 +1,42 @@
+{
+  "client_scale_students": 8000,
+  "impact_comparison": {
+    "fixed_curriculum": {
+      "avg_concepts_mastered": 4.72,
+      "normalized_learning_gain": 0.262,
+      "est_hours_to_10_concepts": 25.4,
+      "dropout_rate_pct": 49.0,
+      "teacher_grading_hours_per_week": 300.0
+    },
+    "adaptive_ai_platform": {
+      "avg_concepts_mastered": 8.84,
+      "normalized_learning_gain": 0.491,
+      "est_hours_to_10_concepts": 13.6,
+      "dropout_rate_pct": 9.5,
+      "teacher_grading_hours_per_week": 45.0
+    },
+    "net_deltas": {
+      "mastery_lift_ratio": 1.87,
+      "dropout_reduction_pct_pts": 39.5,
+      "teacher_hours_saved_per_week": 255.0,
+      "teacher_hours_saved_per_year": 13260.0
+    }
+  },
+  "ab_test_design": {
+    "hypothesis": "H1: Adaptive ZPD path + Socratic AI Tutor reduces Week-4 dropout by >= 8 percentage points and increases mastery gain vs fixed curriculum.",
+    "randomization_unit": "Cohort-stratified Student-ID randomization (50% Control Fixed, 50% Treatment Adaptive+Tutor) with Discord/WhatsApp channel isolation to prevent cross-arm spillover.",
+    "minimum_sample_size_per_arm": 592,
+    "total_required_n": 1184,
+    "duration_weeks": 6,
+    "primary_metrics": [
+      "Week-4 Retention Rate",
+      "Post-test Normalized Learning Gain"
+    ],
+    "guardrail_metrics": [
+      "Tutor Answer Leakage Rate (must stay 0.0%)",
+      "Sandbox Incident Rate (0)",
+      "P95 Submission Latency (< 3s)"
+    ],
+    "statistical_tests": "Two-proportion z-test for dropout; Mann-Whitney U / ANCOVA controlling for baseline diagnostic score for learning gain."
+  }
+}

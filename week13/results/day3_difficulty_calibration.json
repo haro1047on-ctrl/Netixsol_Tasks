@@ -1,0 +1,58 @@
+{
+  "total_questions_checked": 215,
+  "active_questions": 209,
+  "retired_questions_count": 6,
+  "pearson_r_pred_vs_irt": 0.8753,
+  "spearman_rho_pred_vs_irt": 0.9159,
+  "mae_difficulty_scale": 0.4213,
+  "retired_sample": [
+    {
+      "question_id": "Q_029",
+      "concept_id": "boolean_logic",
+      "irt_2pl_a": 0.203,
+      "irt_2pl_b": 0.072,
+      "predicted_b": -0.75,
+      "reason": "Low/negative discrimination (a=0.20 < 0.25) \u2014 fails to separate strong vs weak learners"
+    },
+    {
+      "question_id": "Q_065",
+      "concept_id": "tuples",
+      "irt_2pl_a": 0.191,
+      "irt_2pl_b": -0.292,
+      "predicted_b": 0.0,
+      "reason": "Low/negative discrimination (a=0.19 < 0.25) \u2014 fails to separate strong vs weak learners"
+    },
+    {
+      "question_id": "Q_087",
+      "concept_id": "parameters_args",
+      "irt_2pl_a": 0.121,
+      "irt_2pl_b": 0.053,
+      "predicted_b": 0.0,
+      "reason": "Low/negative discrimination (a=0.12 < 0.25) \u2014 fails to separate strong vs weak learners"
+    },
+    {
+      "question_id": "Q_111",
+      "concept_id": "classes_objects",
+      "irt_2pl_a": 0.046,
+      "irt_2pl_b": 0.239,
+      "predicted_b": -0.75,
+      "reason": "Low/negative discrimination (a=0.05 < 0.25) \u2014 fails to separate strong vs weak learners"
+    },
+    {
+      "question_id": "Q_156",
+      "concept_id": "context_managers",
+      "irt_2pl_a": 0.21,
+      "irt_2pl_b": -0.706,
+      "predicted_b": 0.0,
+      "reason": "Low/negative discrimination (a=0.21 < 0.25) \u2014 fails to separate strong vs weak learners"
+    },
+    {
+      "question_id": "Q_210",
+      "concept_id": "type_hints",
+      "irt_2pl_a": -0.138,
+      "irt_2pl_b": 0.259,
+      "predicted_b": 1.5,
+      "reason": "Low/negative discrimination (a=-0.14 < 0.25) \u2014 fails to separate strong vs weak learners"
+    }
+  ]
+}

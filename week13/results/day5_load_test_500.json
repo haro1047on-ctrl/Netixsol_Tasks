@@ -1,0 +1,13 @@
+{
+  "total_requests": 500,
+  "concurrency_workers": 16,
+  "total_wall_time_sec": 152.98,
+  "throughput_req_per_sec": 3.27,
+  "projected_10min_capacity": 1961,
+  "target_500_in_10min_met": true,
+  "error_count": 0,
+  "error_rate_pct": 0.0,
+  "latency_p50_ms": 3785.25,
+  "latency_p95_ms": 10431.68,
+  "latency_p99_ms": 12708.81
+}

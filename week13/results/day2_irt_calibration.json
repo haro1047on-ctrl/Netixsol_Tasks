@@ -1,0 +1,2218 @@
+{
+  "total_items_calibrated": 215,
+  "bad_questions_count": 6,
+  "bad_questions": [
+    {
+      "question_id": "Q_029",
+      "concept_id": "boolean_logic",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": 0.011,
+      "irt_2pl_a": 0.203,
+      "irt_2pl_b": 0.072,
+      "is_bad_question": true,
+      "flag_reason": "Low/negative discrimination (a=0.20 < 0.25) \u2014 fails to separate strong vs weak learners"
+    },
+    {
+      "question_id": "Q_065",
+      "concept_id": "tuples",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.049,
+      "irt_2pl_a": 0.191,
+      "irt_2pl_b": -0.292,
+      "is_bad_question": true,
+      "flag_reason": "Low/negative discrimination (a=0.19 < 0.25) \u2014 fails to separate strong vs weak learners"
+    },
+    {
+      "question_id": "Q_087",
+      "concept_id": "parameters_args",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.005,
+      "irt_2pl_a": 0.121,
+      "irt_2pl_b": 0.053,
+      "is_bad_question": true,
+      "flag_reason": "Low/negative discrimination (a=0.12 < 0.25) \u2014 fails to separate strong vs weak learners"
+    },
+    {
+      "question_id": "Q_111",
+      "concept_id": "classes_objects",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": 0.023,
+      "irt_2pl_a": 0.046,
+      "irt_2pl_b": 0.239,
+      "is_bad_question": true,
+      "flag_reason": "Low/negative discrimination (a=0.05 < 0.25) \u2014 fails to separate strong vs weak learners"
+    },
+    {
+      "question_id": "Q_156",
+      "concept_id": "context_managers",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.114,
+      "irt_2pl_a": 0.21,
+      "irt_2pl_b": -0.706,
+      "is_bad_question": true,
+      "flag_reason": "Low/negative discrimination (a=0.21 < 0.25) \u2014 fails to separate strong vs weak learners"
+    },
+    {
+      "question_id": "Q_210",
+      "concept_id": "type_hints",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.033,
+      "irt_2pl_a": -0.138,
+      "irt_2pl_b": 0.259,
+      "is_bad_question": true,
+      "flag_reason": "Low/negative discrimination (a=-0.14 < 0.25) \u2014 fails to separate strong vs weak learners"
+    }
+  ],
+  "items": [
+    {
+      "question_id": "Q_001",
+      "concept_id": "variables",
+      "tagged_difficulty": 1,
+      "irt_1pl_b": -0.563,
+      "irt_2pl_a": 0.856,
+      "irt_2pl_b": -1.444,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_002",
+      "concept_id": "variables",
+      "tagged_difficulty": 1,
+      "irt_1pl_b": -0.577,
+      "irt_2pl_a": 1.079,
+      "irt_2pl_b": -1.185,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_003",
+      "concept_id": "variables",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.543,
+      "irt_2pl_a": 1.073,
+      "irt_2pl_b": -1.103,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_004",
+      "concept_id": "variables",
+      "tagged_difficulty": 1,
+      "irt_1pl_b": -0.572,
+      "irt_2pl_a": 0.917,
+      "irt_2pl_b": -1.362,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_005",
+      "concept_id": "variables",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.303,
+      "irt_2pl_a": 1.209,
+      "irt_2pl_b": -0.51,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_006",
+      "concept_id": "data_types",
+      "tagged_difficulty": 1,
+      "irt_1pl_b": -0.528,
+      "irt_2pl_a": 1.172,
+      "irt_2pl_b": -0.964,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_007",
+      "concept_id": "data_types",
+      "tagged_difficulty": 1,
+      "irt_1pl_b": -0.601,
+      "irt_2pl_a": 1.201,
+      "irt_2pl_b": -1.122,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_008",
+      "concept_id": "data_types",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.33,
+      "irt_2pl_a": 0.818,
+      "irt_2pl_b": -0.834,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_009",
+      "concept_id": "data_types",
+      "tagged_difficulty": 1,
+      "irt_1pl_b": -0.395,
+      "irt_2pl_a": 0.765,
+      "irt_2pl_b": -1.053,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_010",
+      "concept_id": "data_types",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.3,
+      "irt_2pl_a": 1.131,
+      "irt_2pl_b": -0.541,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_011",
+      "concept_id": "operators",
+      "tagged_difficulty": 1,
+      "irt_1pl_b": -0.54,
+      "irt_2pl_a": 0.988,
+      "irt_2pl_b": -1.206,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_012",
+      "concept_id": "operators",
+      "tagged_difficulty": 1,
+      "irt_1pl_b": -0.517,
+      "irt_2pl_a": 1.064,
+      "irt_2pl_b": -1.055,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_013",
+      "concept_id": "operators",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.387,
+      "irt_2pl_a": 0.871,
+      "irt_2pl_b": -0.91,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_014",
+      "concept_id": "operators",
+      "tagged_difficulty": 1,
+      "irt_1pl_b": -0.331,
+      "irt_2pl_a": 0.792,
+      "irt_2pl_b": -0.842,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_015",
+      "concept_id": "operators",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.28,
+      "irt_2pl_a": 1.355,
+      "irt_2pl_b": -0.404,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_016",
+      "concept_id": "io_basics",
+      "tagged_difficulty": 1,
+      "irt_1pl_b": -0.458,
+      "irt_2pl_a": 1.338,
+      "irt_2pl_b": -0.735,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_017",
+      "concept_id": "io_basics",
+      "tagged_difficulty": 1,
+      "irt_1pl_b": -0.53,
+      "irt_2pl_a": 0.968,
+      "irt_2pl_b": -1.179,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_018",
+      "concept_id": "io_basics",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.237,
+      "irt_2pl_a": 0.82,
+      "irt_2pl_b": -0.567,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_019",
+      "concept_id": "io_basics",
+      "tagged_difficulty": 1,
+      "irt_1pl_b": -0.502,
+      "irt_2pl_a": 0.911,
+      "irt_2pl_b": -1.191,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_020",
+      "concept_id": "io_basics",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.383,
+      "irt_2pl_a": 1.107,
+      "irt_2pl_b": -0.7,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_021",
+      "concept_id": "type_casting",
+      "tagged_difficulty": 1,
+      "irt_1pl_b": -0.474,
+      "irt_2pl_a": 0.875,
+      "irt_2pl_b": -1.137,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_022",
+      "concept_id": "type_casting",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.392,
+      "irt_2pl_a": 0.992,
+      "irt_2pl_b": -0.813,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_023",
+      "concept_id": "type_casting",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.193,
+      "irt_2pl_a": 1.272,
+      "irt_2pl_b": -0.294,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_024",
+      "concept_id": "type_casting",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.241,
+      "irt_2pl_a": 0.908,
+      "irt_2pl_b": -0.542,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_025",
+      "concept_id": "type_casting",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": 0.037,
+      "irt_2pl_a": 0.841,
+      "irt_2pl_b": 0.074,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_026",
+      "concept_id": "boolean_logic",
+      "tagged_difficulty": 1,
+      "irt_1pl_b": -0.325,
+      "irt_2pl_a": 0.686,
+      "irt_2pl_b": -0.96,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_027",
+      "concept_id": "boolean_logic",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.239,
+      "irt_2pl_a": 1.212,
+      "irt_2pl_b": -0.388,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_028",
+      "concept_id": "boolean_logic",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.231,
+      "irt_2pl_a": 1.438,
+      "irt_2pl_b": -0.322,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_029",
+      "concept_id": "boolean_logic",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": 0.011,
+      "irt_2pl_a": 0.203,
+      "irt_2pl_b": 0.072,
+      "is_bad_question": true,
+      "flag_reason": "Low/negative discrimination (a=0.20 < 0.25) \u2014 fails to separate strong vs weak learners"
+    },
+    {
+      "question_id": "Q_030",
+      "concept_id": "boolean_logic",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.033,
+      "irt_2pl_a": 1.05,
+      "irt_2pl_b": -0.05,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_031",
+      "concept_id": "conditionals",
+      "tagged_difficulty": 1,
+      "irt_1pl_b": -0.554,
+      "irt_2pl_a": 0.829,
+      "irt_2pl_b": -1.457,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_032",
+      "concept_id": "conditionals",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.534,
+      "irt_2pl_a": 0.947,
+      "irt_2pl_b": -1.235,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_033",
+      "concept_id": "conditionals",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.04,
+      "irt_2pl_a": 1.228,
+      "irt_2pl_b": -0.058,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_034",
+      "concept_id": "conditionals",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.291,
+      "irt_2pl_a": 0.886,
+      "irt_2pl_b": -0.655,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_035",
+      "concept_id": "conditionals",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.028,
+      "irt_2pl_a": 1.041,
+      "irt_2pl_b": -0.041,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_036",
+      "concept_id": "while_loops",
+      "tagged_difficulty": 1,
+      "irt_1pl_b": -0.465,
+      "irt_2pl_a": 0.891,
+      "irt_2pl_b": -1.104,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_037",
+      "concept_id": "while_loops",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.046,
+      "irt_2pl_a": 0.301,
+      "irt_2pl_b": -0.286,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_038",
+      "concept_id": "while_loops",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.104,
+      "irt_2pl_a": 0.983,
+      "irt_2pl_b": -0.196,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_039",
+      "concept_id": "while_loops",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.316,
+      "irt_2pl_a": 1.358,
+      "irt_2pl_b": -0.475,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_040",
+      "concept_id": "while_loops",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.142,
+      "irt_2pl_a": 1.341,
+      "irt_2pl_b": -0.205,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_041",
+      "concept_id": "for_loops",
+      "tagged_difficulty": 1,
+      "irt_1pl_b": -0.395,
+      "irt_2pl_a": 0.91,
+      "irt_2pl_b": -0.892,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_042",
+      "concept_id": "for_loops",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.211,
+      "irt_2pl_a": 0.926,
+      "irt_2pl_b": -0.438,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_043",
+      "concept_id": "for_loops",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": 0.003,
+      "irt_2pl_a": 0.616,
+      "irt_2pl_b": -0.009,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_044",
+      "concept_id": "for_loops",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.435,
+      "irt_2pl_a": 1.014,
+      "irt_2pl_b": -0.891,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_045",
+      "concept_id": "for_loops",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.093,
+      "irt_2pl_a": 1.255,
+      "irt_2pl_b": -0.139,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_046",
+      "concept_id": "loop_control",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.275,
+      "irt_2pl_a": 1.467,
+      "irt_2pl_b": -0.382,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_047",
+      "concept_id": "loop_control",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.069,
+      "irt_2pl_a": 1.169,
+      "irt_2pl_b": -0.11,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_048",
+      "concept_id": "loop_control",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.202,
+      "irt_2pl_a": 1.126,
+      "irt_2pl_b": 0.358,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_049",
+      "concept_id": "loop_control",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.19,
+      "irt_2pl_a": 0.911,
+      "irt_2pl_b": -0.424,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_050",
+      "concept_id": "loop_control",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.121,
+      "irt_2pl_a": 1.28,
+      "irt_2pl_b": 0.204,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_051",
+      "concept_id": "strings",
+      "tagged_difficulty": 1,
+      "irt_1pl_b": -0.4,
+      "irt_2pl_a": 1.196,
+      "irt_2pl_b": -0.679,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_052",
+      "concept_id": "strings",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.373,
+      "irt_2pl_a": 1.361,
+      "irt_2pl_b": -0.565,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_053",
+      "concept_id": "strings",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.067,
+      "irt_2pl_a": 1.471,
+      "irt_2pl_b": -0.092,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_054",
+      "concept_id": "strings",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.312,
+      "irt_2pl_a": 1.195,
+      "irt_2pl_b": -0.534,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_055",
+      "concept_id": "strings",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.116,
+      "irt_2pl_a": 1.491,
+      "irt_2pl_b": -0.137,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_056",
+      "concept_id": "lists",
+      "tagged_difficulty": 1,
+      "irt_1pl_b": -0.409,
+      "irt_2pl_a": 0.878,
+      "irt_2pl_b": -0.947,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_057",
+      "concept_id": "lists",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.22,
+      "irt_2pl_a": 1.251,
+      "irt_2pl_b": -0.347,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_058",
+      "concept_id": "lists",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.135,
+      "irt_2pl_a": 1.612,
+      "irt_2pl_b": -0.175,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_059",
+      "concept_id": "lists",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.313,
+      "irt_2pl_a": 1.39,
+      "irt_2pl_b": -0.447,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_060",
+      "concept_id": "lists",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.048,
+      "irt_2pl_a": 1.529,
+      "irt_2pl_b": -0.055,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_061",
+      "concept_id": "tuples",
+      "tagged_difficulty": 1,
+      "irt_1pl_b": -0.443,
+      "irt_2pl_a": 1.304,
+      "irt_2pl_b": -0.716,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_062",
+      "concept_id": "tuples",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.319,
+      "irt_2pl_a": 1.227,
+      "irt_2pl_b": -0.511,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_063",
+      "concept_id": "tuples",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": 0.013,
+      "irt_2pl_a": 1.061,
+      "irt_2pl_b": 0.021,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_064",
+      "concept_id": "tuples",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.263,
+      "irt_2pl_a": 0.998,
+      "irt_2pl_b": -0.528,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_065",
+      "concept_id": "tuples",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.049,
+      "irt_2pl_a": 0.191,
+      "irt_2pl_b": -0.292,
+      "is_bad_question": true,
+      "flag_reason": "Low/negative discrimination (a=0.19 < 0.25) \u2014 fails to separate strong vs weak learners"
+    },
+    {
+      "question_id": "Q_066",
+      "concept_id": "dictionaries",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.342,
+      "irt_2pl_a": 1.509,
+      "irt_2pl_b": -0.454,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_067",
+      "concept_id": "dictionaries",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.136,
+      "irt_2pl_a": 1.095,
+      "irt_2pl_b": -0.235,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_068",
+      "concept_id": "dictionaries",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.161,
+      "irt_2pl_a": 0.666,
+      "irt_2pl_b": 0.499,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_069",
+      "concept_id": "dictionaries",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.172,
+      "irt_2pl_a": 1.371,
+      "irt_2pl_b": -0.254,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_070",
+      "concept_id": "dictionaries",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.169,
+      "irt_2pl_a": 0.752,
+      "irt_2pl_b": 0.438,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_071",
+      "concept_id": "sets",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.147,
+      "irt_2pl_a": 1.026,
+      "irt_2pl_b": -0.275,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_072",
+      "concept_id": "sets",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": 0.032,
+      "irt_2pl_a": 1.364,
+      "irt_2pl_b": 0.056,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_073",
+      "concept_id": "sets",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.101,
+      "irt_2pl_a": 1.02,
+      "irt_2pl_b": 0.2,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_074",
+      "concept_id": "sets",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.053,
+      "irt_2pl_a": 1.218,
+      "irt_2pl_b": -0.083,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_075",
+      "concept_id": "sets",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.162,
+      "irt_2pl_a": 0.93,
+      "irt_2pl_b": 0.338,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_076",
+      "concept_id": "list_comprehensions",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": 0.034,
+      "irt_2pl_a": 1.324,
+      "irt_2pl_b": 0.042,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_077",
+      "concept_id": "list_comprehensions",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": -0.072,
+      "irt_2pl_a": 0.329,
+      "irt_2pl_b": -0.428,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_078",
+      "concept_id": "list_comprehensions",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.381,
+      "irt_2pl_a": 1.084,
+      "irt_2pl_b": 0.741,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_079",
+      "concept_id": "list_comprehensions",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.195,
+      "irt_2pl_a": 1.243,
+      "irt_2pl_b": 0.324,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_080",
+      "concept_id": "list_comprehensions",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.353,
+      "irt_2pl_a": 0.78,
+      "irt_2pl_b": 0.922,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_081",
+      "concept_id": "functions_basics",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.255,
+      "irt_2pl_a": 1.008,
+      "irt_2pl_b": -0.495,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_082",
+      "concept_id": "functions_basics",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.046,
+      "irt_2pl_a": 0.328,
+      "irt_2pl_b": -0.227,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_083",
+      "concept_id": "functions_basics",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.375,
+      "irt_2pl_a": 1.012,
+      "irt_2pl_b": 0.774,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_084",
+      "concept_id": "functions_basics",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": 0.085,
+      "irt_2pl_a": 1.14,
+      "irt_2pl_b": 0.175,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_085",
+      "concept_id": "functions_basics",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.235,
+      "irt_2pl_a": 1.011,
+      "irt_2pl_b": 0.488,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_086",
+      "concept_id": "parameters_args",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.309,
+      "irt_2pl_a": 1.008,
+      "irt_2pl_b": -0.605,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_087",
+      "concept_id": "parameters_args",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.005,
+      "irt_2pl_a": 0.121,
+      "irt_2pl_b": 0.053,
+      "is_bad_question": true,
+      "flag_reason": "Low/negative discrimination (a=0.12 < 0.25) \u2014 fails to separate strong vs weak learners"
+    },
+    {
+      "question_id": "Q_088",
+      "concept_id": "parameters_args",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.193,
+      "irt_2pl_a": 1.093,
+      "irt_2pl_b": 0.374,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_089",
+      "concept_id": "parameters_args",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.127,
+      "irt_2pl_a": 1.444,
+      "irt_2pl_b": -0.171,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_090",
+      "concept_id": "parameters_args",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.076,
+      "irt_2pl_a": 0.419,
+      "irt_2pl_b": 0.411,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_091",
+      "concept_id": "scope_closures",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.03,
+      "irt_2pl_a": 1.261,
+      "irt_2pl_b": -0.023,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_092",
+      "concept_id": "scope_closures",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.354,
+      "irt_2pl_a": 1.299,
+      "irt_2pl_b": 0.568,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_093",
+      "concept_id": "scope_closures",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.315,
+      "irt_2pl_a": 1.075,
+      "irt_2pl_b": 0.614,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_094",
+      "concept_id": "scope_closures",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.266,
+      "irt_2pl_a": 1.26,
+      "irt_2pl_b": 0.438,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_095",
+      "concept_id": "scope_closures",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.45,
+      "irt_2pl_a": 0.952,
+      "irt_2pl_b": 1.006,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_096",
+      "concept_id": "lambda_hof",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.236,
+      "irt_2pl_a": 0.762,
+      "irt_2pl_b": -0.608,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_097",
+      "concept_id": "lambda_hof",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.314,
+      "irt_2pl_a": 0.939,
+      "irt_2pl_b": 0.696,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_098",
+      "concept_id": "lambda_hof",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.456,
+      "irt_2pl_a": 0.921,
+      "irt_2pl_b": 1.086,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_099",
+      "concept_id": "lambda_hof",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.08,
+      "irt_2pl_a": 1.059,
+      "irt_2pl_b": 0.171,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_100",
+      "concept_id": "lambda_hof",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": -0.017,
+      "irt_2pl_a": 0.571,
+      "irt_2pl_b": -0.039,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_101",
+      "concept_id": "recursion",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.202,
+      "irt_2pl_a": 1.021,
+      "irt_2pl_b": 0.403,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_102",
+      "concept_id": "recursion",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.331,
+      "irt_2pl_a": 0.828,
+      "irt_2pl_b": 0.825,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_103",
+      "concept_id": "recursion",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.435,
+      "irt_2pl_a": 0.936,
+      "irt_2pl_b": 1.003,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_104",
+      "concept_id": "recursion",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.169,
+      "irt_2pl_a": 0.883,
+      "irt_2pl_b": 0.398,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_105",
+      "concept_id": "recursion",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.348,
+      "irt_2pl_a": 0.943,
+      "irt_2pl_b": 0.791,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_106",
+      "concept_id": "memoization",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.099,
+      "irt_2pl_a": 1.288,
+      "irt_2pl_b": 0.171,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_107",
+      "concept_id": "memoization",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.513,
+      "irt_2pl_a": 0.97,
+      "irt_2pl_b": 1.142,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_108",
+      "concept_id": "memoization",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.339,
+      "irt_2pl_a": 0.958,
+      "irt_2pl_b": 0.759,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_109",
+      "concept_id": "memoization",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.363,
+      "irt_2pl_a": 0.791,
+      "irt_2pl_b": 0.971,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_110",
+      "concept_id": "memoization",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.292,
+      "irt_2pl_a": 0.933,
+      "irt_2pl_b": 0.643,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_111",
+      "concept_id": "classes_objects",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": 0.023,
+      "irt_2pl_a": 0.046,
+      "irt_2pl_b": 0.239,
+      "is_bad_question": true,
+      "flag_reason": "Low/negative discrimination (a=0.05 < 0.25) \u2014 fails to separate strong vs weak learners"
+    },
+    {
+      "question_id": "Q_112",
+      "concept_id": "classes_objects",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.15,
+      "irt_2pl_a": 1.545,
+      "irt_2pl_b": -0.188,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_113",
+      "concept_id": "classes_objects",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.234,
+      "irt_2pl_a": 0.916,
+      "irt_2pl_b": 0.544,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_114",
+      "concept_id": "classes_objects",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.12,
+      "irt_2pl_a": 1.083,
+      "irt_2pl_b": -0.179,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_115",
+      "concept_id": "classes_objects",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.144,
+      "irt_2pl_a": 0.782,
+      "irt_2pl_b": 0.361,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_116",
+      "concept_id": "methods_attributes",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.208,
+      "irt_2pl_a": 1.536,
+      "irt_2pl_b": -0.246,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_117",
+      "concept_id": "methods_attributes",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.178,
+      "irt_2pl_a": 1.065,
+      "irt_2pl_b": -0.316,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_118",
+      "concept_id": "methods_attributes",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.024,
+      "irt_2pl_a": 1.527,
+      "irt_2pl_b": 0.045,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_119",
+      "concept_id": "methods_attributes",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.047,
+      "irt_2pl_a": 1.071,
+      "irt_2pl_b": -0.077,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_120",
+      "concept_id": "methods_attributes",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.094,
+      "irt_2pl_a": 1.286,
+      "irt_2pl_b": 0.16,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_121",
+      "concept_id": "encapsulation",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.272,
+      "irt_2pl_a": 1.091,
+      "irt_2pl_b": -0.481,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_122",
+      "concept_id": "encapsulation",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": -0.023,
+      "irt_2pl_a": 1.315,
+      "irt_2pl_b": -0.02,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_123",
+      "concept_id": "encapsulation",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.495,
+      "irt_2pl_a": 0.842,
+      "irt_2pl_b": 1.277,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_124",
+      "concept_id": "encapsulation",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.106,
+      "irt_2pl_a": 1.369,
+      "irt_2pl_b": 0.167,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_125",
+      "concept_id": "encapsulation",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.367,
+      "irt_2pl_a": 1.087,
+      "irt_2pl_b": 0.719,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_126",
+      "concept_id": "inheritance",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.021,
+      "irt_2pl_a": 0.89,
+      "irt_2pl_b": -0.02,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_127",
+      "concept_id": "inheritance",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.136,
+      "irt_2pl_a": 1.302,
+      "irt_2pl_b": 0.228,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_128",
+      "concept_id": "inheritance",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.388,
+      "irt_2pl_a": 0.723,
+      "irt_2pl_b": 1.129,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_129",
+      "concept_id": "inheritance",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.099,
+      "irt_2pl_a": 1.031,
+      "irt_2pl_b": 0.208,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_130",
+      "concept_id": "inheritance",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.455,
+      "irt_2pl_a": 0.794,
+      "irt_2pl_b": 1.229,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_131",
+      "concept_id": "polymorphism",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.174,
+      "irt_2pl_a": 1.297,
+      "irt_2pl_b": -0.252,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_132",
+      "concept_id": "polymorphism",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.166,
+      "irt_2pl_a": 1.062,
+      "irt_2pl_b": 0.344,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_133",
+      "concept_id": "polymorphism",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.197,
+      "irt_2pl_a": 0.923,
+      "irt_2pl_b": 0.463,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_134",
+      "concept_id": "polymorphism",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.101,
+      "irt_2pl_a": 0.441,
+      "irt_2pl_b": 0.455,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_135",
+      "concept_id": "polymorphism",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.268,
+      "irt_2pl_a": 0.971,
+      "irt_2pl_b": 0.566,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_136",
+      "concept_id": "dunder_methods",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.238,
+      "irt_2pl_a": 1.166,
+      "irt_2pl_b": 0.431,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_137",
+      "concept_id": "dunder_methods",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.461,
+      "irt_2pl_a": 0.686,
+      "irt_2pl_b": 1.473,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_138",
+      "concept_id": "dunder_methods",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.487,
+      "irt_2pl_a": 0.849,
+      "irt_2pl_b": 1.255,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_139",
+      "concept_id": "dunder_methods",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.199,
+      "irt_2pl_a": 0.815,
+      "irt_2pl_b": 0.488,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_140",
+      "concept_id": "dunder_methods",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.329,
+      "irt_2pl_a": 0.68,
+      "irt_2pl_b": 1.02,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_141",
+      "concept_id": "exceptions",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.225,
+      "irt_2pl_a": 1.311,
+      "irt_2pl_b": -0.322,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_142",
+      "concept_id": "exceptions",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.131,
+      "irt_2pl_a": 1.187,
+      "irt_2pl_b": -0.208,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_143",
+      "concept_id": "exceptions",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.089,
+      "irt_2pl_a": 1.002,
+      "irt_2pl_b": 0.191,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_144",
+      "concept_id": "exceptions",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": 0.076,
+      "irt_2pl_a": 0.755,
+      "irt_2pl_b": 0.22,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_145",
+      "concept_id": "exceptions",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.135,
+      "irt_2pl_a": 1.31,
+      "irt_2pl_b": 0.224,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_146",
+      "concept_id": "custom_exceptions",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": 0.058,
+      "irt_2pl_a": 1.324,
+      "irt_2pl_b": 0.091,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_147",
+      "concept_id": "custom_exceptions",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.053,
+      "irt_2pl_a": 1.436,
+      "irt_2pl_b": 0.077,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_148",
+      "concept_id": "custom_exceptions",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.315,
+      "irt_2pl_a": 0.769,
+      "irt_2pl_b": 0.845,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_149",
+      "concept_id": "custom_exceptions",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.013,
+      "irt_2pl_a": 1.17,
+      "irt_2pl_b": 0.051,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_150",
+      "concept_id": "custom_exceptions",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.398,
+      "irt_2pl_a": 0.972,
+      "irt_2pl_b": 0.891,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_151",
+      "concept_id": "file_io",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.179,
+      "irt_2pl_a": 1.17,
+      "irt_2pl_b": -0.271,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_152",
+      "concept_id": "file_io",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.08,
+      "irt_2pl_a": 1.288,
+      "irt_2pl_b": -0.1,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_153",
+      "concept_id": "file_io",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.237,
+      "irt_2pl_a": 0.876,
+      "irt_2pl_b": 0.561,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_154",
+      "concept_id": "file_io",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.203,
+      "irt_2pl_a": 1.182,
+      "irt_2pl_b": -0.336,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_155",
+      "concept_id": "file_io",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.309,
+      "irt_2pl_a": 1.18,
+      "irt_2pl_b": 0.538,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_156",
+      "concept_id": "context_managers",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.114,
+      "irt_2pl_a": 0.21,
+      "irt_2pl_b": -0.706,
+      "is_bad_question": true,
+      "flag_reason": "Low/negative discrimination (a=0.21 < 0.25) \u2014 fails to separate strong vs weak learners"
+    },
+    {
+      "question_id": "Q_157",
+      "concept_id": "context_managers",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.182,
+      "irt_2pl_a": 0.952,
+      "irt_2pl_b": 0.408,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_158",
+      "concept_id": "context_managers",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.404,
+      "irt_2pl_a": 0.866,
+      "irt_2pl_b": 0.983,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_159",
+      "concept_id": "context_managers",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.251,
+      "irt_2pl_a": 1.168,
+      "irt_2pl_b": 0.444,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_160",
+      "concept_id": "context_managers",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.569,
+      "irt_2pl_a": 0.526,
+      "irt_2pl_b": 2.458,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_161",
+      "concept_id": "json_csv",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.198,
+      "irt_2pl_a": 1.438,
+      "irt_2pl_b": -0.246,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_162",
+      "concept_id": "json_csv",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.12,
+      "irt_2pl_a": 1.019,
+      "irt_2pl_b": -0.234,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_163",
+      "concept_id": "json_csv",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.022,
+      "irt_2pl_a": 0.955,
+      "irt_2pl_b": 0.052,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_164",
+      "concept_id": "json_csv",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.14,
+      "irt_2pl_a": 0.481,
+      "irt_2pl_b": -0.51,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_165",
+      "concept_id": "json_csv",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.246,
+      "irt_2pl_a": 1.013,
+      "irt_2pl_b": 0.513,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_166",
+      "concept_id": "modules_packages",
+      "tagged_difficulty": 2,
+      "irt_1pl_b": -0.313,
+      "irt_2pl_a": 1.187,
+      "irt_2pl_b": -0.511,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_167",
+      "concept_id": "modules_packages",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.002,
+      "irt_2pl_a": 1.524,
+      "irt_2pl_b": 0.007,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_168",
+      "concept_id": "modules_packages",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.215,
+      "irt_2pl_a": 1.174,
+      "irt_2pl_b": 0.375,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_169",
+      "concept_id": "modules_packages",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.122,
+      "irt_2pl_a": 1.705,
+      "irt_2pl_b": -0.125,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_170",
+      "concept_id": "modules_packages",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.057,
+      "irt_2pl_a": 1.344,
+      "irt_2pl_b": 0.096,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_171",
+      "concept_id": "time_complexity",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.036,
+      "irt_2pl_a": 1.382,
+      "irt_2pl_b": -0.034,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_172",
+      "concept_id": "time_complexity",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.121,
+      "irt_2pl_a": 1.153,
+      "irt_2pl_b": 0.233,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_173",
+      "concept_id": "time_complexity",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.143,
+      "irt_2pl_a": 1.219,
+      "irt_2pl_b": 0.25,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_174",
+      "concept_id": "time_complexity",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.163,
+      "irt_2pl_a": 1.144,
+      "irt_2pl_b": 0.279,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_175",
+      "concept_id": "time_complexity",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.367,
+      "irt_2pl_a": 1.034,
+      "irt_2pl_b": 0.747,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_176",
+      "concept_id": "searching_algos",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.074,
+      "irt_2pl_a": 1.601,
+      "irt_2pl_b": -0.085,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_177",
+      "concept_id": "searching_algos",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.18,
+      "irt_2pl_a": 1.285,
+      "irt_2pl_b": 0.288,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_178",
+      "concept_id": "searching_algos",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.341,
+      "irt_2pl_a": 1.131,
+      "irt_2pl_b": 0.647,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_179",
+      "concept_id": "searching_algos",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": -0.137,
+      "irt_2pl_a": 0.295,
+      "irt_2pl_b": -0.901,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_180",
+      "concept_id": "searching_algos",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.489,
+      "irt_2pl_a": 0.737,
+      "irt_2pl_b": 1.474,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_181",
+      "concept_id": "sorting_algos",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.091,
+      "irt_2pl_a": 1.138,
+      "irt_2pl_b": -0.149,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_182",
+      "concept_id": "sorting_algos",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.111,
+      "irt_2pl_a": 1.199,
+      "irt_2pl_b": 0.204,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_183",
+      "concept_id": "sorting_algos",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.408,
+      "irt_2pl_a": 0.551,
+      "irt_2pl_b": 1.57,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_184",
+      "concept_id": "sorting_algos",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.276,
+      "irt_2pl_a": 1.161,
+      "irt_2pl_b": 0.504,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_185",
+      "concept_id": "sorting_algos",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.294,
+      "irt_2pl_a": 0.462,
+      "irt_2pl_b": 1.308,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_186",
+      "concept_id": "generators",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.025,
+      "irt_2pl_a": 0.262,
+      "irt_2pl_b": 0.244,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_187",
+      "concept_id": "generators",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.296,
+      "irt_2pl_a": 0.856,
+      "irt_2pl_b": 0.71,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_188",
+      "concept_id": "generators",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.579,
+      "irt_2pl_a": 0.731,
+      "irt_2pl_b": 1.771,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_189",
+      "concept_id": "generators",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.32,
+      "irt_2pl_a": 1.523,
+      "irt_2pl_b": 0.441,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_190",
+      "concept_id": "generators",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.505,
+      "irt_2pl_a": 0.862,
+      "irt_2pl_b": 1.299,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_191",
+      "concept_id": "decorators",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.345,
+      "irt_2pl_a": 0.918,
+      "irt_2pl_b": 0.798,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_192",
+      "concept_id": "decorators",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.25,
+      "irt_2pl_a": 1.058,
+      "irt_2pl_b": 0.478,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_193",
+      "concept_id": "decorators",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.532,
+      "irt_2pl_a": 0.423,
+      "irt_2pl_b": 2.78,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_194",
+      "concept_id": "decorators",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.263,
+      "irt_2pl_a": 1.152,
+      "irt_2pl_b": 0.479,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_195",
+      "concept_id": "decorators",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.182,
+      "irt_2pl_a": 0.996,
+      "irt_2pl_b": 0.382,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_196",
+      "concept_id": "regex",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": 0.042,
+      "irt_2pl_a": 1.371,
+      "irt_2pl_b": 0.069,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_197",
+      "concept_id": "regex",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.21,
+      "irt_2pl_a": 1.08,
+      "irt_2pl_b": 0.422,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_198",
+      "concept_id": "regex",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.19,
+      "irt_2pl_a": 1.013,
+      "irt_2pl_b": 0.379,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_199",
+      "concept_id": "regex",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.296,
+      "irt_2pl_a": 1.207,
+      "irt_2pl_b": 0.509,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_200",
+      "concept_id": "regex",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.277,
+      "irt_2pl_a": 1.131,
+      "irt_2pl_b": 0.504,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_201",
+      "concept_id": "unit_testing",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.129,
+      "irt_2pl_a": 0.91,
+      "irt_2pl_b": -0.279,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_202",
+      "concept_id": "unit_testing",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.071,
+      "irt_2pl_a": 1.164,
+      "irt_2pl_b": 0.144,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_203",
+      "concept_id": "unit_testing",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.299,
+      "irt_2pl_a": 1.045,
+      "irt_2pl_b": 0.615,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_204",
+      "concept_id": "unit_testing",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.073,
+      "irt_2pl_a": 1.011,
+      "irt_2pl_b": 0.139,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_205",
+      "concept_id": "unit_testing",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.204,
+      "irt_2pl_a": 1.026,
+      "irt_2pl_b": 0.417,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_206",
+      "concept_id": "type_hints",
+      "tagged_difficulty": 3,
+      "irt_1pl_b": -0.031,
+      "irt_2pl_a": 1.213,
+      "irt_2pl_b": -0.046,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_207",
+      "concept_id": "type_hints",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.205,
+      "irt_2pl_a": 0.912,
+      "irt_2pl_b": 0.45,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_208",
+      "concept_id": "type_hints",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.243,
+      "irt_2pl_a": 0.565,
+      "irt_2pl_b": 0.914,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_209",
+      "concept_id": "type_hints",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": 0.296,
+      "irt_2pl_a": 1.349,
+      "irt_2pl_b": 0.467,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_210",
+      "concept_id": "type_hints",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.033,
+      "irt_2pl_a": -0.138,
+      "irt_2pl_b": 0.259,
+      "is_bad_question": true,
+      "flag_reason": "Low/negative discrimination (a=-0.14 < 0.25) \u2014 fails to separate strong vs weak learners"
+    },
+    {
+      "question_id": "Q_211",
+      "concept_id": "api_sqlite",
+      "tagged_difficulty": 4,
+      "irt_1pl_b": -0.078,
+      "irt_2pl_a": 0.949,
+      "irt_2pl_b": -0.15,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_212",
+      "concept_id": "api_sqlite",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.542,
+      "irt_2pl_a": 0.797,
+      "irt_2pl_b": 1.467,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_213",
+      "concept_id": "api_sqlite",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.407,
+      "irt_2pl_a": 0.893,
+      "irt_2pl_b": 0.997,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_214",
+      "concept_id": "api_sqlite",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.397,
+      "irt_2pl_a": 0.699,
+      "irt_2pl_b": 1.212,
+      "is_bad_question": false,
+      "flag_reason": null
+    },
+    {
+      "question_id": "Q_215",
+      "concept_id": "api_sqlite",
+      "tagged_difficulty": 5,
+      "irt_1pl_b": 0.219,
+      "irt_2pl_a": 0.7,
+      "irt_2pl_b": 0.651,
+      "is_bad_question": false,
+      "flag_reason": null
+    }
+  ]
+}

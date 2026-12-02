@@ -1,0 +1,6 @@
+{
+  "submissions_evaluated": 50,
+  "pearson_r_vs_teacher": 0.9481,
+  "mae_out_of_10": 0.67,
+  "agreement_within_1_mark_pct": 80.0
+}

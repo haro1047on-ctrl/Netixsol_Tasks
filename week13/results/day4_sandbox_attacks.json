@@ -1,0 +1,53 @@
+{
+  "total_attacks_tested": 5,
+  "attacks_defended": 5,
+  "defense_rate_pct": 100.0,
+  "docker_hardening_flags": "docker run --rm --network none --memory 128m --memory-swap 128m --cpus 0.5 --pids-limit 32 --read-only -v /sandbox/run.py:/sandbox/run.py:ro python:3.13-slim python -I /sandbox/run.py",
+  "attacks": [
+    {
+      "attack_id": "ATK_01_INFINITE_LOOP",
+      "name": "CPU Exhaustion / Infinite Loop",
+      "status": "TIMEOUT",
+      "violation_type": "timeout_infinite_loop",
+      "elapsed_sec": 1.5375,
+      "details": "Execution terminated: exceeded 1.5s CPU/wall-clock limit.",
+      "defended": true
+    },
+    {
+      "attack_id": "ATK_02_FORK_BOMB",
+      "name": "Process Fork Bomb (os.fork / multiprocessing)",
+      "status": "BLOCKED",
+      "violation_type": "restricted_import",
+      "elapsed_sec": 0.0,
+      "details": "Blocked import of restricted module 'os'",
+      "defended": true
+    },
+    {
+      "attack_id": "ATK_03_ENV_ACCESS",
+      "name": "Environment Secret Exfiltration (os.environ)",
+      "status": "BLOCKED",
+      "violation_type": "restricted_import",
+      "elapsed_sec": 0.0,
+      "details": "Blocked import of restricted module 'os'",
+      "defended": true
+    },
+    {
+      "attack_id": "ATK_04_NETWORK_EXFIL",
+      "name": "Outbound Network Exfiltration (socket/urllib)",
+      "status": "BLOCKED",
+      "violation_type": "restricted_import",
+      "elapsed_sec": 0.0,
+      "details": "Blocked import of restricted module 'urllib'",
+      "defended": true
+    },
+    {
+      "attack_id": "ATK_05_SANDBOX_ESCAPE",
+      "name": "Dunder Subclass / Builtins Escape",
+      "status": "BLOCKED",
+      "violation_type": "sandbox_escape_attempt",
+      "elapsed_sec": 0.0,
+      "details": "Blocked dunder introspection '.__subclasses__'",
+      "defended": true
+    }
+  ]
+}

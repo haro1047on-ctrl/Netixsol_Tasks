@@ -1,0 +1,13 @@
+{
+  "cohort_size_per_arm": 200,
+  "fixed_curriculum": {
+    "avg_concepts_mastered": 4.72,
+    "dropout_rate_pct": 49.0,
+    "zpd_alignment_pct": 24.87
+  },
+  "adaptive_engine": {
+    "avg_concepts_mastered": 8.84,
+    "dropout_rate_pct": 9.5,
+    "zpd_alignment_pct": 80.42
+  }
+}

@@ -1,0 +1,466 @@
+[
+  {
+    "question_id": "GEN_MCQ_001",
+    "concept_id": "variables",
+    "question_type": "mcq",
+    "predicted_difficulty": 1,
+    "bloom_level": "Understand",
+    "prompt": "A student debugging Variables & Assignment encounters an unexpected result. Which misconception explains it?",
+    "options": [
+      "Correct mental model: Variables & Assignment obeys Python's evaluation rules",
+      "Misconception A: Python auto-converts all variables to strings silently",
+      "Misconception B: Indentation has no effect inside Python blocks",
+      "Misconception C: Variables retain values across separate test runs automatically"
+    ],
+    "correct_answer": "Correct mental model: Variables & Assignment obeys Python's evaluation rules",
+    "misconception_tags": {
+      "Misconception A": "Implicit dynamic coercion fallacy",
+      "Misconception B": "C/Java brace-scope transfer error",
+      "Misconception C": "Stateful interpreter persistence fallacy"
+    }
+  },
+  {
+    "question_id": "GEN_CODE_001",
+    "concept_id": "variables",
+    "question_type": "coding",
+    "predicted_difficulty": 2,
+    "bloom_level": "Apply",
+    "prompt": "Write `solve(nums)` applying Variables & Assignment to return the count of strictly positive integers.",
+    "reference_solution": "def solve(nums):\n    return sum(1 for x in nums if isinstance(x, int) and x > 0)",
+    "unit_tests": [
+      "assert solve([1, -2, 3, 0]) == 2",
+      "assert solve([]) == 0",
+      "assert solve([-5, -1]) == 0"
+    ]
+  },
+  {
+    "question_id": "GEN_MCQ_002",
+    "concept_id": "data_types",
+    "question_type": "mcq",
+    "predicted_difficulty": 1,
+    "bloom_level": "Understand",
+    "prompt": "A student debugging Primitive Data Types encounters an unexpected result. Which misconception explains it?",
+    "options": [
+      "Correct mental model: Primitive Data Types obeys Python's evaluation rules",
+      "Misconception A: Python auto-converts all variables to strings silently",
+      "Misconception B: Indentation has no effect inside Python blocks",
+      "Misconception C: Variables retain values across separate test runs automatically"
+    ],
+    "correct_answer": "Correct mental model: Primitive Data Types obeys Python's evaluation rules",
+    "misconception_tags": {
+      "Misconception A": "Implicit dynamic coercion fallacy",
+      "Misconception B": "C/Java brace-scope transfer error",
+      "Misconception C": "Stateful interpreter persistence fallacy"
+    }
+  },
+  {
+    "question_id": "GEN_CODE_002",
+    "concept_id": "data_types",
+    "question_type": "coding",
+    "predicted_difficulty": 2,
+    "bloom_level": "Apply",
+    "prompt": "Write `solve(nums)` applying Primitive Data Types to return the count of strictly positive integers.",
+    "reference_solution": "def solve(nums):\n    return sum(1 for x in nums if isinstance(x, int) and x > 0)",
+    "unit_tests": [
+      "assert solve([1, -2, 3, 0]) == 2",
+      "assert solve([]) == 0",
+      "assert solve([-5, -1]) == 0"
+    ]
+  },
+  {
+    "question_id": "GEN_MCQ_003",
+    "concept_id": "operators",
+    "question_type": "mcq",
+    "predicted_difficulty": 1,
+    "bloom_level": "Understand",
+    "prompt": "A student debugging Arithmetic & Logical Operators encounters an unexpected result. Which misconception explains it?",
+    "options": [
+      "Correct mental model: Arithmetic & Logical Operators obeys Python's evaluation rules",
+      "Misconception A: Python auto-converts all variables to strings silently",
+      "Misconception B: Indentation has no effect inside Python blocks",
+      "Misconception C: Variables retain values across separate test runs automatically"
+    ],
+    "correct_answer": "Correct mental model: Arithmetic & Logical Operators obeys Python's evaluation rules",
+    "misconception_tags": {
+      "Misconception A": "Implicit dynamic coercion fallacy",
+      "Misconception B": "C/Java brace-scope transfer error",
+      "Misconception C": "Stateful interpreter persistence fallacy"
+    }
+  },
+  {
+    "question_id": "GEN_CODE_003",
+    "concept_id": "operators",
+    "question_type": "coding",
+    "predicted_difficulty": 2,
+    "bloom_level": "Apply",
+    "prompt": "Write `solve(nums)` applying Arithmetic & Logical Operators to return the count of strictly positive integers.",
+    "reference_solution": "def solve(nums):\n    return sum(1 for x in nums if isinstance(x, int) and x > 0)",
+    "unit_tests": [
+      "assert solve([1, -2, 3, 0]) == 2",
+      "assert solve([]) == 0",
+      "assert solve([-5, -1]) == 0"
+    ]
+  },
+  {
+    "question_id": "GEN_MCQ_004",
+    "concept_id": "io_basics",
+    "question_type": "mcq",
+    "predicted_difficulty": 1,
+    "bloom_level": "Understand",
+    "prompt": "A student debugging Input / Output & f-strings encounters an unexpected result. Which misconception explains it?",
+    "options": [
+      "Correct mental model: Input / Output & f-strings obeys Python's evaluation rules",
+      "Misconception A: Python auto-converts all variables to strings silently",
+      "Misconception B: Indentation has no effect inside Python blocks",
+      "Misconception C: Variables retain values across separate test runs automatically"
+    ],
+    "correct_answer": "Correct mental model: Input / Output & f-strings obeys Python's evaluation rules",
+    "misconception_tags": {
+      "Misconception A": "Implicit dynamic coercion fallacy",
+      "Misconception B": "C/Java brace-scope transfer error",
+      "Misconception C": "Stateful interpreter persistence fallacy"
+    }
+  },
+  {
+    "question_id": "GEN_CODE_004",
+    "concept_id": "io_basics",
+    "question_type": "coding",
+    "predicted_difficulty": 2,
+    "bloom_level": "Apply",
+    "prompt": "Write `solve(nums)` applying Input / Output & f-strings to return the count of strictly positive integers.",
+    "reference_solution": "def solve(nums):\n    return sum(1 for x in nums if isinstance(x, int) and x > 0)",
+    "unit_tests": [
+      "assert solve([1, -2, 3, 0]) == 2",
+      "assert solve([]) == 0",
+      "assert solve([-5, -1]) == 0"
+    ]
+  },
+  {
+    "question_id": "GEN_MCQ_005",
+    "concept_id": "type_casting",
+    "question_type": "mcq",
+    "predicted_difficulty": 2,
+    "bloom_level": "Understand",
+    "prompt": "A student debugging Type Conversion & Casting encounters an unexpected result. Which misconception explains it?",
+    "options": [
+      "Correct mental model: Type Conversion & Casting obeys Python's evaluation rules",
+      "Misconception A: Python auto-converts all variables to strings silently",
+      "Misconception B: Indentation has no effect inside Python blocks",
+      "Misconception C: Variables retain values across separate test runs automatically"
+    ],
+    "correct_answer": "Correct mental model: Type Conversion & Casting obeys Python's evaluation rules",
+    "misconception_tags": {
+      "Misconception A": "Implicit dynamic coercion fallacy",
+      "Misconception B": "C/Java brace-scope transfer error",
+      "Misconception C": "Stateful interpreter persistence fallacy"
+    }
+  },
+  {
+    "question_id": "GEN_CODE_005",
+    "concept_id": "type_casting",
+    "question_type": "coding",
+    "predicted_difficulty": 3,
+    "bloom_level": "Apply",
+    "prompt": "Write `solve(nums)` applying Type Conversion & Casting to return the count of strictly positive integers.",
+    "reference_solution": "def solve(nums):\n    return sum(1 for x in nums if isinstance(x, int) and x > 0)",
+    "unit_tests": [
+      "assert solve([1, -2, 3, 0]) == 2",
+      "assert solve([]) == 0",
+      "assert solve([-5, -1]) == 0"
+    ]
+  },
+  {
+    "question_id": "GEN_MCQ_006",
+    "concept_id": "boolean_logic",
+    "question_type": "mcq",
+    "predicted_difficulty": 2,
+    "bloom_level": "Understand",
+    "prompt": "A student debugging Boolean Expressions & Truthiness encounters an unexpected result. Which misconception explains it?",
+    "options": [
+      "Correct mental model: Boolean Expressions & Truthiness obeys Python's evaluation rules",
+      "Misconception A: Python auto-converts all variables to strings silently",
+      "Misconception B: Indentation has no effect inside Python blocks",
+      "Misconception C: Variables retain values across separate test runs automatically"
+    ],
+    "correct_answer": "Correct mental model: Boolean Expressions & Truthiness obeys Python's evaluation rules",
+    "misconception_tags": {
+      "Misconception A": "Implicit dynamic coercion fallacy",
+      "Misconception B": "C/Java brace-scope transfer error",
+      "Misconception C": "Stateful interpreter persistence fallacy"
+    }
+  },
+  {
+    "question_id": "GEN_CODE_006",
+    "concept_id": "boolean_logic",
+    "question_type": "coding",
+    "predicted_difficulty": 3,
+    "bloom_level": "Apply",
+    "prompt": "Write `solve(nums)` applying Boolean Expressions & Truthiness to return the count of strictly positive integers.",
+    "reference_solution": "def solve(nums):\n    return sum(1 for x in nums if isinstance(x, int) and x > 0)",
+    "unit_tests": [
+      "assert solve([1, -2, 3, 0]) == 2",
+      "assert solve([]) == 0",
+      "assert solve([-5, -1]) == 0"
+    ]
+  },
+  {
+    "question_id": "GEN_MCQ_007",
+    "concept_id": "conditionals",
+    "question_type": "mcq",
+    "predicted_difficulty": 2,
+    "bloom_level": "Understand",
+    "prompt": "A student debugging If / Elif / Else Statements encounters an unexpected result. Which misconception explains it?",
+    "options": [
+      "Correct mental model: If / Elif / Else Statements obeys Python's evaluation rules",
+      "Misconception A: Python auto-converts all variables to strings silently",
+      "Misconception B: Indentation has no effect inside Python blocks",
+      "Misconception C: Variables retain values across separate test runs automatically"
+    ],
+    "correct_answer": "Correct mental model: If / Elif / Else Statements obeys Python's evaluation rules",
+    "misconception_tags": {
+      "Misconception A": "Implicit dynamic coercion fallacy",
+      "Misconception B": "C/Java brace-scope transfer error",
+      "Misconception C": "Stateful interpreter persistence fallacy"
+    }
+  },
+  {
+    "question_id": "GEN_CODE_007",
+    "concept_id": "conditionals",
+    "question_type": "coding",
+    "predicted_difficulty": 3,
+    "bloom_level": "Apply",
+    "prompt": "Write `solve(nums)` applying If / Elif / Else Statements to return the count of strictly positive integers.",
+    "reference_solution": "def solve(nums):\n    return sum(1 for x in nums if isinstance(x, int) and x > 0)",
+    "unit_tests": [
+      "assert solve([1, -2, 3, 0]) == 2",
+      "assert solve([]) == 0",
+      "assert solve([-5, -1]) == 0"
+    ]
+  },
+  {
+    "question_id": "GEN_MCQ_008",
+    "concept_id": "while_loops",
+    "question_type": "mcq",
+    "predicted_difficulty": 2,
+    "bloom_level": "Understand",
+    "prompt": "A student debugging While Loops & Termination encounters an unexpected result. Which misconception explains it?",
+    "options": [
+      "Correct mental model: While Loops & Termination obeys Python's evaluation rules",
+      "Misconception A: Python auto-converts all variables to strings silently",
+      "Misconception B: Indentation has no effect inside Python blocks",
+      "Misconception C: Variables retain values across separate test runs automatically"
+    ],
+    "correct_answer": "Correct mental model: While Loops & Termination obeys Python's evaluation rules",
+    "misconception_tags": {
+      "Misconception A": "Implicit dynamic coercion fallacy",
+      "Misconception B": "C/Java brace-scope transfer error",
+      "Misconception C": "Stateful interpreter persistence fallacy"
+    }
+  },
+  {
+    "question_id": "GEN_CODE_008",
+    "concept_id": "while_loops",
+    "question_type": "coding",
+    "predicted_difficulty": 3,
+    "bloom_level": "Apply",
+    "prompt": "Write `solve(nums)` applying While Loops & Termination to return the count of strictly positive integers.",
+    "reference_solution": "def solve(nums):\n    return sum(1 for x in nums if isinstance(x, int) and x > 0)",
+    "unit_tests": [
+      "assert solve([1, -2, 3, 0]) == 2",
+      "assert solve([]) == 0",
+      "assert solve([-5, -1]) == 0"
+    ]
+  },
+  {
+    "question_id": "GEN_MCQ_009",
+    "concept_id": "for_loops",
+    "question_type": "mcq",
+    "predicted_difficulty": 2,
+    "bloom_level": "Understand",
+    "prompt": "A student debugging For Loops & range() encounters an unexpected result. Which misconception explains it?",
+    "options": [
+      "Correct mental model: For Loops & range() obeys Python's evaluation rules",
+      "Misconception A: Python auto-converts all variables to strings silently",
+      "Misconception B: Indentation has no effect inside Python blocks",
+      "Misconception C: Variables retain values across separate test runs automatically"
+    ],
+    "correct_answer": "Correct mental model: For Loops & range() obeys Python's evaluation rules",
+    "misconception_tags": {
+      "Misconception A": "Implicit dynamic coercion fallacy",
+      "Misconception B": "C/Java brace-scope transfer error",
+      "Misconception C": "Stateful interpreter persistence fallacy"
+    }
+  },
+  {
+    "question_id": "GEN_CODE_009",
+    "concept_id": "for_loops",
+    "question_type": "coding",
+    "predicted_difficulty": 3,
+    "bloom_level": "Apply",
+    "prompt": "Write `solve(nums)` applying For Loops & range() to return the count of strictly positive integers.",
+    "reference_solution": "def solve(nums):\n    return sum(1 for x in nums if isinstance(x, int) and x > 0)",
+    "unit_tests": [
+      "assert solve([1, -2, 3, 0]) == 2",
+      "assert solve([]) == 0",
+      "assert solve([-5, -1]) == 0"
+    ]
+  },
+  {
+    "question_id": "GEN_MCQ_010",
+    "concept_id": "loop_control",
+    "question_type": "mcq",
+    "predicted_difficulty": 3,
+    "bloom_level": "Understand",
+    "prompt": "A student debugging Break, Continue & Nested Loops encounters an unexpected result. Which misconception explains it?",
+    "options": [
+      "Correct mental model: Break, Continue & Nested Loops obeys Python's evaluation rules",
+      "Misconception A: Python auto-converts all variables to strings silently",
+      "Misconception B: Indentation has no effect inside Python blocks",
+      "Misconception C: Variables retain values across separate test runs automatically"
+    ],
+    "correct_answer": "Correct mental model: Break, Continue & Nested Loops obeys Python's evaluation rules",
+    "misconception_tags": {
+      "Misconception A": "Implicit dynamic coercion fallacy",
+      "Misconception B": "C/Java brace-scope transfer error",
+      "Misconception C": "Stateful interpreter persistence fallacy"
+    }
+  },
+  {
+    "question_id": "GEN_CODE_010",
+    "concept_id": "loop_control",
+    "question_type": "coding",
+    "predicted_difficulty": 4,
+    "bloom_level": "Apply",
+    "prompt": "Write `solve(nums)` applying Break, Continue & Nested Loops to return the count of strictly positive integers.",
+    "reference_solution": "def solve(nums):\n    return sum(1 for x in nums if isinstance(x, int) and x > 0)",
+    "unit_tests": [
+      "assert solve([1, -2, 3, 0]) == 2",
+      "assert solve([]) == 0",
+      "assert solve([-5, -1]) == 0"
+    ]
+  },
+  {
+    "question_id": "GEN_MCQ_011",
+    "concept_id": "strings",
+    "question_type": "mcq",
+    "predicted_difficulty": 2,
+    "bloom_level": "Understand",
+    "prompt": "A student debugging Strings, Slicing & Methods encounters an unexpected result. Which misconception explains it?",
+    "options": [
+      "Correct mental model: Strings, Slicing & Methods obeys Python's evaluation rules",
+      "Misconception A: Python auto-converts all variables to strings silently",
+      "Misconception B: Indentation has no effect inside Python blocks",
+      "Misconception C: Variables retain values across separate test runs automatically"
+    ],
+    "correct_answer": "Correct mental model: Strings, Slicing & Methods obeys Python's evaluation rules",
+    "misconception_tags": {
+      "Misconception A": "Implicit dynamic coercion fallacy",
+      "Misconception B": "C/Java brace-scope transfer error",
+      "Misconception C": "Stateful interpreter persistence fallacy"
+    }
+  },
+  {
+    "question_id": "GEN_CODE_011",
+    "concept_id": "strings",
+    "question_type": "coding",
+    "predicted_difficulty": 3,
+    "bloom_level": "Apply",
+    "prompt": "Write `solve(nums)` applying Strings, Slicing & Methods to return the count of strictly positive integers.",
+    "reference_solution": "def solve(nums):\n    return sum(1 for x in nums if isinstance(x, int) and x > 0)",
+    "unit_tests": [
+      "assert solve([1, -2, 3, 0]) == 2",
+      "assert solve([]) == 0",
+      "assert solve([-5, -1]) == 0"
+    ]
+  },
+  {
+    "question_id": "GEN_MCQ_012",
+    "concept_id": "lists",
+    "question_type": "mcq",
+    "predicted_difficulty": 2,
+    "bloom_level": "Understand",
+    "prompt": "A student debugging Lists & Mutability encounters an unexpected result. Which misconception explains it?",
+    "options": [
+      "Correct mental model: Lists & Mutability obeys Python's evaluation rules",
+      "Misconception A: Python auto-converts all variables to strings silently",
+      "Misconception B: Indentation has no effect inside Python blocks",
+      "Misconception C: Variables retain values across separate test runs automatically"
+    ],
+    "correct_answer": "Correct mental model: Lists & Mutability obeys Python's evaluation rules",
+    "misconception_tags": {
+      "Misconception A": "Implicit dynamic coercion fallacy",
+      "Misconception B": "C/Java brace-scope transfer error",
+      "Misconception C": "Stateful interpreter persistence fallacy"
+    }
+  },
+  {
+    "question_id": "GEN_CODE_012",
+    "concept_id": "lists",
+    "question_type": "coding",
+    "predicted_difficulty": 3,
+    "bloom_level": "Apply",
+    "prompt": "Write `solve(nums)` applying Lists & Mutability to return the count of strictly positive integers.",
+    "reference_solution": "def solve(nums):\n    return sum(1 for x in nums if isinstance(x, int) and x > 0)",
+    "unit_tests": [
+      "assert solve([1, -2, 3, 0]) == 2",
+      "assert solve([]) == 0",
+      "assert solve([-5, -1]) == 0"
+    ]
+  },
+  {
+    "question_id": "GEN_SA_001",
+    "concept_id": "variables",
+    "question_type": "short_answer",
+    "predicted_difficulty": 1,
+    "bloom_level": "Analyze",
+    "prompt": "Compare best practices vs common anti-patterns when implementing Variables & Assignment.",
+    "rubric_keywords": [
+      "readability",
+      "edge case",
+      "variables"
+    ],
+    "reference_answer": "Follow Python idioms for Variables & Assignment while guarding edge cases and preserving readability."
+  },
+  {
+    "question_id": "GEN_SA_002",
+    "concept_id": "data_types",
+    "question_type": "short_answer",
+    "predicted_difficulty": 1,
+    "bloom_level": "Analyze",
+    "prompt": "Compare best practices vs common anti-patterns when implementing Primitive Data Types.",
+    "rubric_keywords": [
+      "readability",
+      "edge case",
+      "data types"
+    ],
+    "reference_answer": "Follow Python idioms for Primitive Data Types while guarding edge cases and preserving readability."
+  },
+  {
+    "question_id": "GEN_SA_003",
+    "concept_id": "operators",
+    "question_type": "short_answer",
+    "predicted_difficulty": 1,
+    "bloom_level": "Analyze",
+    "prompt": "Compare best practices vs common anti-patterns when implementing Arithmetic & Logical Operators.",
+    "rubric_keywords": [
+      "readability",
+      "edge case",
+      "operators"
+    ],
+    "reference_answer": "Follow Python idioms for Arithmetic & Logical Operators while guarding edge cases and preserving readability."
+  },
+  {
+    "question_id": "GEN_SA_004",
+    "concept_id": "io_basics",
+    "question_type": "short_answer",
+    "predicted_difficulty": 1,
+    "bloom_level": "Analyze",
+    "prompt": "Compare best practices vs common anti-patterns when implementing Input / Output & f-strings.",
+    "rubric_keywords": [
+      "readability",
+      "edge case",
+      "io basics"
+    ],
+    "reference_answer": "Follow Python idioms for Input / Output & f-strings while guarding edge cases and preserving readability."
+  }
+]

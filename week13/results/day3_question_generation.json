@@ -1,0 +1,17 @@
+{
+  "total_generated": 30,
+  "accepted_count": 28,
+  "rejected_count": 2,
+  "acceptance_rate_pct": 93.33,
+  "rejected_items": [
+    {
+      "question_id": "GEN_BAD_MCQ",
+      "reason": "Duplicate or missing MCQ options"
+    },
+    {
+      "question_id": "GEN_BAD_CODE",
+      "reason": "Reference solution or unit test failed validation: "
+    }
+  ],
+  "output_file": "D:\\netixsol_work\\week13\\data\\generated_questions_validated.json"
+}

@@ -1,0 +1,12 @@
+{
+  "samples_graded": 40,
+  "quadratic_weighted_kappa_vs_human1": 0.9124,
+  "quadratic_weighted_kappa_vs_human2": 0.9098,
+  "human1_vs_human2_kappa": 0.9504,
+  "bias_audit": {
+    "english_mean_residual": 0.325,
+    "urdulish_mean_residual": 0.225,
+    "absolute_subgroup_gap": 0.1,
+    "bias_status": "PASS (Fair across English & UrduLish)"
+  }
+}

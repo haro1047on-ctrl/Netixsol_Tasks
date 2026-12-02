@@ -1,0 +1,1027 @@
+[
+  {
+    "lesson_id": "L01",
+    "week": 1,
+    "title": "Variables, Data Types & Operators",
+    "concept_ids": [
+      "variables",
+      "data_types",
+      "operators"
+    ],
+    "whisper_model": "openai/whisper-medium (timestamped)",
+    "transcript_segments": [
+      {
+        "segment_id": "L01_SEG_01",
+        "concept_id": "variables",
+        "start": "00:00",
+        "end": "02:30",
+        "video_url": "https://ilmacademy.pk/courses/python/L01?t=00m00s",
+        "text": "In Python, a variable is a name bound to an object reference via '='. Variable names are case-sensitive, start with a letter or underscore, and never use reserved keywords. Reassigning a variable rebinds the label without mutating immutable values."
+      },
+      {
+        "segment_id": "L01_SEG_02",
+        "concept_id": "data_types",
+        "start": "02:40",
+        "end": "05:10",
+        "video_url": "https://ilmacademy.pk/courses/python/L01?t=02m40s",
+        "text": "Python's core primitive types are int (arbitrary-precision integers), float (IEEE-754 decimals), bool (True/False), and str (immutable Unicode text). Use type(x) to inspect runtime types."
+      },
+      {
+        "segment_id": "L01_SEG_03",
+        "concept_id": "operators",
+        "start": "05:20",
+        "end": "07:50",
+        "video_url": "https://ilmacademy.pk/courses/python/L01?t=05m20s",
+        "text": "Arithmetic operators include +, -, *, / (true float division), // (floor division), % (modulo remainder), and ** (exponentiation). Watch out for operator precedence: ** binds tighter than * and /, which bind tighter than + and -."
+      }
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "concept_id": "variables",
+        "heading": "Variables & Assignment",
+        "bullets": [
+          "Core syntax and mental model for Variables & Assignment.",
+          "Common student misconceptions and debugging tips for variables.",
+          "Practice pattern aligned to Week 1 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 2,
+        "concept_id": "data_types",
+        "heading": "Primitive Data Types",
+        "bullets": [
+          "Core syntax and mental model for Primitive Data Types.",
+          "Common student misconceptions and debugging tips for data_types.",
+          "Practice pattern aligned to Week 1 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 3,
+        "concept_id": "operators",
+        "heading": "Arithmetic & Logical Operators",
+        "bullets": [
+          "Core syntax and mental model for Arithmetic & Logical Operators.",
+          "Common student misconceptions and debugging tips for operators.",
+          "Practice pattern aligned to Week 1 mastery targets."
+        ]
+      }
+    ],
+    "notes": "## Variables & Assignment (variables)\nIn Python, a variable is a name bound to an object reference via '='. Variable names are case-sensitive, start with a letter or underscore, and never use reserved keywords. Reassigning a variable rebinds the label without mutating immutable values.\n\n## Primitive Data Types (data_types)\nPython's core primitive types are int (arbitrary-precision integers), float (IEEE-754 decimals), bool (True/False), and str (immutable Unicode text). Use type(x) to inspect runtime types.\n\n## Arithmetic & Logical Operators (operators)\nArithmetic operators include +, -, *, / (true float division), // (floor division), % (modulo remainder), and ** (exponentiation). Watch out for operator precedence: ** binds tighter than * and /, which bind tighter than + and -."
+  },
+  {
+    "lesson_id": "L02",
+    "week": 1,
+    "title": "Input/Output, f-strings & Type Casting",
+    "concept_ids": [
+      "io_basics",
+      "type_casting"
+    ],
+    "whisper_model": "openai/whisper-medium (timestamped)",
+    "transcript_segments": [
+      {
+        "segment_id": "L02_SEG_01",
+        "concept_id": "io_basics",
+        "start": "00:00",
+        "end": "02:30",
+        "video_url": "https://ilmacademy.pk/courses/python/L02?t=00m00s",
+        "text": "input(prompt) always returns a string (str). f-strings like f'Score: {score:.2f}' cleanly format variables directly inside string literals."
+      },
+      {
+        "segment_id": "L02_SEG_02",
+        "concept_id": "type_casting",
+        "start": "02:40",
+        "end": "05:10",
+        "video_url": "https://ilmacademy.pk/courses/python/L02?t=02m40s",
+        "text": "Convert types explicitly using int(), float(), str(), and bool(). Calling int('3.14') raises ValueError; convert float('3.14') first before int()."
+      }
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "concept_id": "io_basics",
+        "heading": "Input / Output & f-strings",
+        "bullets": [
+          "Core syntax and mental model for Input / Output & f-strings.",
+          "Common student misconceptions and debugging tips for io_basics.",
+          "Practice pattern aligned to Week 1 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 2,
+        "concept_id": "type_casting",
+        "heading": "Type Conversion & Casting",
+        "bullets": [
+          "Core syntax and mental model for Type Conversion & Casting.",
+          "Common student misconceptions and debugging tips for type_casting.",
+          "Practice pattern aligned to Week 1 mastery targets."
+        ]
+      }
+    ],
+    "notes": "## Input / Output & f-strings (io_basics)\ninput(prompt) always returns a string (str). f-strings like f'Score: {score:.2f}' cleanly format variables directly inside string literals.\n\n## Type Conversion & Casting (type_casting)\nConvert types explicitly using int(), float(), str(), and bool(). Calling int('3.14') raises ValueError; convert float('3.14') first before int()."
+  },
+  {
+    "lesson_id": "L03",
+    "week": 2,
+    "title": "Boolean Logic & Conditional Branching",
+    "concept_ids": [
+      "boolean_logic",
+      "conditionals"
+    ],
+    "whisper_model": "openai/whisper-medium (timestamped)",
+    "transcript_segments": [
+      {
+        "segment_id": "L03_SEG_01",
+        "concept_id": "boolean_logic",
+        "start": "00:00",
+        "end": "02:30",
+        "video_url": "https://ilmacademy.pk/courses/python/L03?t=00m00s",
+        "text": "Logical operators are 'and', 'or', and 'not' with short-circuit evaluation. Empty collections ([], '', {}, 0, None) evaluate as falsy."
+      },
+      {
+        "segment_id": "L03_SEG_02",
+        "concept_id": "conditionals",
+        "start": "02:40",
+        "end": "05:10",
+        "video_url": "https://ilmacademy.pk/courses/python/L03?t=02m40s",
+        "text": "if / elif / else evaluates conditions top-down and executes ONLY the first matching branch. Indentation (4 spaces) defines block scope."
+      }
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "concept_id": "boolean_logic",
+        "heading": "Boolean Expressions & Truthiness",
+        "bullets": [
+          "Core syntax and mental model for Boolean Expressions & Truthiness.",
+          "Common student misconceptions and debugging tips for boolean_logic.",
+          "Practice pattern aligned to Week 2 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 2,
+        "concept_id": "conditionals",
+        "heading": "If / Elif / Else Statements",
+        "bullets": [
+          "Core syntax and mental model for If / Elif / Else Statements.",
+          "Common student misconceptions and debugging tips for conditionals.",
+          "Practice pattern aligned to Week 2 mastery targets."
+        ]
+      }
+    ],
+    "notes": "## Boolean Expressions & Truthiness (boolean_logic)\nLogical operators are 'and', 'or', and 'not' with short-circuit evaluation. Empty collections ([], '', {}, 0, None) evaluate as falsy.\n\n## If / Elif / Else Statements (conditionals)\nif / elif / else evaluates conditions top-down and executes ONLY the first matching branch. Indentation (4 spaces) defines block scope."
+  },
+  {
+    "lesson_id": "L04",
+    "week": 2,
+    "title": "While Loops, For Loops & Loop Control",
+    "concept_ids": [
+      "while_loops",
+      "for_loops",
+      "loop_control"
+    ],
+    "whisper_model": "openai/whisper-medium (timestamped)",
+    "transcript_segments": [
+      {
+        "segment_id": "L04_SEG_01",
+        "concept_id": "while_loops",
+        "start": "00:00",
+        "end": "02:30",
+        "video_url": "https://ilmacademy.pk/courses/python/L04?t=00m00s",
+        "text": "A while loop repeats as long as its condition stays True. Always update the loop state inside the body so the condition eventually becomes False to avoid infinite loops."
+      },
+      {
+        "segment_id": "L04_SEG_02",
+        "concept_id": "for_loops",
+        "start": "02:40",
+        "end": "05:10",
+        "video_url": "https://ilmacademy.pk/courses/python/L04?t=02m40s",
+        "text": "A for loop iterates directly over any iterable (lists, strings, dicts, range(start, stop, step)). Note that range(5) produces 0, 1, 2, 3, 4 (stop is exclusive)."
+      },
+      {
+        "segment_id": "L04_SEG_03",
+        "concept_id": "loop_control",
+        "start": "05:20",
+        "end": "07:50",
+        "video_url": "https://ilmacademy.pk/courses/python/L04?t=05m20s",
+        "text": "break exits the innermost loop immediately; continue skips the rest of the current iteration and jumps to the next iteration. Avoid modifying a list while iterating over it directly."
+      }
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "concept_id": "while_loops",
+        "heading": "While Loops & Termination",
+        "bullets": [
+          "Core syntax and mental model for While Loops & Termination.",
+          "Common student misconceptions and debugging tips for while_loops.",
+          "Practice pattern aligned to Week 2 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 2,
+        "concept_id": "for_loops",
+        "heading": "For Loops & range()",
+        "bullets": [
+          "Core syntax and mental model for For Loops & range().",
+          "Common student misconceptions and debugging tips for for_loops.",
+          "Practice pattern aligned to Week 2 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 3,
+        "concept_id": "loop_control",
+        "heading": "Break, Continue & Nested Loops",
+        "bullets": [
+          "Core syntax and mental model for Break, Continue & Nested Loops.",
+          "Common student misconceptions and debugging tips for loop_control.",
+          "Practice pattern aligned to Week 2 mastery targets."
+        ]
+      }
+    ],
+    "notes": "## While Loops & Termination (while_loops)\nA while loop repeats as long as its condition stays True. Always update the loop state inside the body so the condition eventually becomes False to avoid infinite loops.\n\n## For Loops & range() (for_loops)\nA for loop iterates directly over any iterable (lists, strings, dicts, range(start, stop, step)). Note that range(5) produces 0, 1, 2, 3, 4 (stop is exclusive).\n\n## Break, Continue & Nested Loops (loop_control)\nbreak exits the innermost loop immediately; continue skips the rest of the current iteration and jumps to the next iteration. Avoid modifying a list while iterating over it directly."
+  },
+  {
+    "lesson_id": "L05",
+    "week": 3,
+    "title": "Strings, Slicing, Lists & Tuples",
+    "concept_ids": [
+      "strings",
+      "lists",
+      "tuples"
+    ],
+    "whisper_model": "openai/whisper-medium (timestamped)",
+    "transcript_segments": [
+      {
+        "segment_id": "L05_SEG_01",
+        "concept_id": "strings",
+        "start": "00:00",
+        "end": "02:30",
+        "video_url": "https://ilmacademy.pk/courses/python/L05?t=00m00s",
+        "text": "Strings are immutable sequences of characters. Slicing s[start:stop:step] creates a new string; methods like .strip(), .split(), and .join() never mutate the original string in place."
+      },
+      {
+        "segment_id": "L05_SEG_02",
+        "concept_id": "lists",
+        "start": "02:40",
+        "end": "05:10",
+        "video_url": "https://ilmacademy.pk/courses/python/L05?t=02m40s",
+        "text": "Lists are ordered, mutable sequences created with []. Operations like .append(x) mutate in place and return None, whereas sorted(lst) returns a new list."
+      },
+      {
+        "segment_id": "L05_SEG_03",
+        "concept_id": "tuples",
+        "start": "05:20",
+        "end": "07:50",
+        "video_url": "https://ilmacademy.pk/courses/python/L05?t=05m20s",
+        "text": "Tuples are ordered, immutable sequences created with parentheses or commas. They allow safe unpacking like a, b = b, a and can be dictionary keys if elements are hashable."
+      }
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "concept_id": "strings",
+        "heading": "Strings, Slicing & Methods",
+        "bullets": [
+          "Core syntax and mental model for Strings, Slicing & Methods.",
+          "Common student misconceptions and debugging tips for strings.",
+          "Practice pattern aligned to Week 3 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 2,
+        "concept_id": "lists",
+        "heading": "Lists & Mutability",
+        "bullets": [
+          "Core syntax and mental model for Lists & Mutability.",
+          "Common student misconceptions and debugging tips for lists.",
+          "Practice pattern aligned to Week 3 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 3,
+        "concept_id": "tuples",
+        "heading": "Tuples & Unpacking",
+        "bullets": [
+          "Core syntax and mental model for Tuples & Unpacking.",
+          "Common student misconceptions and debugging tips for tuples.",
+          "Practice pattern aligned to Week 3 mastery targets."
+        ]
+      }
+    ],
+    "notes": "## Strings, Slicing & Methods (strings)\nStrings are immutable sequences of characters. Slicing s[start:stop:step] creates a new string; methods like .strip(), .split(), and .join() never mutate the original string in place.\n\n## Lists & Mutability (lists)\nLists are ordered, mutable sequences created with []. Operations like .append(x) mutate in place and return None, whereas sorted(lst) returns a new list.\n\n## Tuples & Unpacking (tuples)\nTuples are ordered, immutable sequences created with parentheses or commas. They allow safe unpacking like a, b = b, a and can be dictionary keys if elements are hashable."
+  },
+  {
+    "lesson_id": "L06",
+    "week": 3,
+    "title": "Dictionaries, Sets & Comprehensions",
+    "concept_ids": [
+      "dictionaries",
+      "sets",
+      "list_comprehensions"
+    ],
+    "whisper_model": "openai/whisper-medium (timestamped)",
+    "transcript_segments": [
+      {
+        "segment_id": "L06_SEG_01",
+        "concept_id": "dictionaries",
+        "start": "00:00",
+        "end": "02:30",
+        "video_url": "https://ilmacademy.pk/courses/python/L06?t=00m00s",
+        "text": "Dictionaries store key-value pairs with O(1) average lookup via hashing. Keys must be immutable/hashable. Use d.get(key, default) to avoid KeyError."
+      },
+      {
+        "segment_id": "L06_SEG_02",
+        "concept_id": "sets",
+        "start": "02:40",
+        "end": "05:10",
+        "video_url": "https://ilmacademy.pk/courses/python/L06?t=02m40s",
+        "text": "Sets store unique, unordered hashable elements with O(1) membership testing ('x in s'). Use | for union, & for intersection, and - for difference."
+      },
+      {
+        "segment_id": "L06_SEG_03",
+        "concept_id": "list_comprehensions",
+        "start": "05:20",
+        "end": "07:50",
+        "video_url": "https://ilmacademy.pk/courses/python/L06?t=05m20s",
+        "text": "Comprehensions like [x*x for x in nums if x % 2 == 0] build lists concisely and faster than manual append loops, while keeping readability high."
+      }
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "concept_id": "dictionaries",
+        "heading": "Dictionaries & Hashing",
+        "bullets": [
+          "Core syntax and mental model for Dictionaries & Hashing.",
+          "Common student misconceptions and debugging tips for dictionaries.",
+          "Practice pattern aligned to Week 3 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 2,
+        "concept_id": "sets",
+        "heading": "Sets & Set Operations",
+        "bullets": [
+          "Core syntax and mental model for Sets & Set Operations.",
+          "Common student misconceptions and debugging tips for sets.",
+          "Practice pattern aligned to Week 3 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 3,
+        "concept_id": "list_comprehensions",
+        "heading": "List & Dict Comprehensions",
+        "bullets": [
+          "Core syntax and mental model for List & Dict Comprehensions.",
+          "Common student misconceptions and debugging tips for list_comprehensions.",
+          "Practice pattern aligned to Week 3 mastery targets."
+        ]
+      }
+    ],
+    "notes": "## Dictionaries & Hashing (dictionaries)\nDictionaries store key-value pairs with O(1) average lookup via hashing. Keys must be immutable/hashable. Use d.get(key, default) to avoid KeyError.\n\n## Sets & Set Operations (sets)\nSets store unique, unordered hashable elements with O(1) membership testing ('x in s'). Use | for union, & for intersection, and - for difference.\n\n## List & Dict Comprehensions (list_comprehensions)\nComprehensions like [x*x for x in nums if x % 2 == 0] build lists concisely and faster than manual append loops, while keeping readability high."
+  },
+  {
+    "lesson_id": "L07",
+    "week": 4,
+    "title": "Functions, Parameters, *args/**kwargs & Scope",
+    "concept_ids": [
+      "functions_basics",
+      "parameters_args",
+      "scope_closures"
+    ],
+    "whisper_model": "openai/whisper-medium (timestamped)",
+    "transcript_segments": [
+      {
+        "segment_id": "L07_SEG_01",
+        "concept_id": "functions_basics",
+        "start": "00:00",
+        "end": "02:30",
+        "video_url": "https://ilmacademy.pk/courses/python/L07?t=00m00s",
+        "text": "Define reusable logic with 'def name(params):'. Always use 'return' to pass values back to the caller; print() only writes to stdout and leaves the return value as None."
+      },
+      {
+        "segment_id": "L07_SEG_02",
+        "concept_id": "parameters_args",
+        "start": "02:40",
+        "end": "05:10",
+        "video_url": "https://ilmacademy.pk/courses/python/L07?t=02m40s",
+        "text": "Default parameter values are evaluated ONCE at function definition time — never use a mutable default like def f(x=[]):; use None instead. *args collects extra positional args as a tuple; **kwargs collects keyword args as a dict."
+      },
+      {
+        "segment_id": "L07_SEG_03",
+        "concept_id": "scope_closures",
+        "start": "05:20",
+        "end": "07:50",
+        "video_url": "https://ilmacademy.pk/courses/python/L07?t=05m20s",
+        "text": "Python resolves variable names in LEGB order: Local -> Enclosing -> Global -> Built-in. Assigning to a global variable inside a function creates a local shadow unless 'global' is declared."
+      }
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "concept_id": "functions_basics",
+        "heading": "Defining & Calling Functions",
+        "bullets": [
+          "Core syntax and mental model for Defining & Calling Functions.",
+          "Common student misconceptions and debugging tips for functions_basics.",
+          "Practice pattern aligned to Week 4 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 2,
+        "concept_id": "parameters_args",
+        "heading": "Default, *args & **kwargs",
+        "bullets": [
+          "Core syntax and mental model for Default, *args & **kwargs.",
+          "Common student misconceptions and debugging tips for parameters_args.",
+          "Practice pattern aligned to Week 4 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 3,
+        "concept_id": "scope_closures",
+        "heading": "Variable Scope & LEGB Rule",
+        "bullets": [
+          "Core syntax and mental model for Variable Scope & LEGB Rule.",
+          "Common student misconceptions and debugging tips for scope_closures.",
+          "Practice pattern aligned to Week 4 mastery targets."
+        ]
+      }
+    ],
+    "notes": "## Defining & Calling Functions (functions_basics)\nDefine reusable logic with 'def name(params):'. Always use 'return' to pass values back to the caller; print() only writes to stdout and leaves the return value as None.\n\n## Default, *args & **kwargs (parameters_args)\nDefault parameter values are evaluated ONCE at function definition time — never use a mutable default like def f(x=[]):; use None instead. *args collects extra positional args as a tuple; **kwargs collects keyword args as a dict.\n\n## Variable Scope & LEGB Rule (scope_closures)\nPython resolves variable names in LEGB order: Local -> Enclosing -> Global -> Built-in. Assigning to a global variable inside a function creates a local shadow unless 'global' is declared."
+  },
+  {
+    "lesson_id": "L08",
+    "week": 4,
+    "title": "Lambda, Higher-Order Functions, Recursion & Memoization",
+    "concept_ids": [
+      "lambda_hof",
+      "recursion",
+      "memoization"
+    ],
+    "whisper_model": "openai/whisper-medium (timestamped)",
+    "transcript_segments": [
+      {
+        "segment_id": "L08_SEG_01",
+        "concept_id": "lambda_hof",
+        "start": "00:00",
+        "end": "02:30",
+        "video_url": "https://ilmacademy.pk/courses/python/L08?t=00m00s",
+        "text": "Lambda functions are single-expression anonymous functions: lambda x: x * 2. Higher-order functions like sorted(items, key=...) and filter() accept functions as arguments."
+      },
+      {
+        "segment_id": "L08_SEG_02",
+        "concept_id": "recursion",
+        "start": "02:40",
+        "end": "05:10",
+        "video_url": "https://ilmacademy.pk/courses/python/L08?t=02m40s",
+        "text": "Every valid recursive function requires two parts: (1) a base case that returns directly without recursing, and (2) a recursive step that strictly reduces the problem toward the base case. Without a reachable base case, Python raises RecursionError."
+      },
+      {
+        "segment_id": "L08_SEG_03",
+        "concept_id": "memoization",
+        "start": "05:20",
+        "end": "07:50",
+        "video_url": "https://ilmacademy.pk/courses/python/L08?t=05m20s",
+        "text": "Memoization caches results of expensive pure recursive calls (e.g., Fibonacci) in a dictionary or @functools.lru_cache, reducing exponential O(2^n) time to linear O(n)."
+      }
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "concept_id": "lambda_hof",
+        "heading": "Lambda, Map, Filter & Higher-Order Functions",
+        "bullets": [
+          "Core syntax and mental model for Lambda, Map, Filter & Higher-Order Functions.",
+          "Common student misconceptions and debugging tips for lambda_hof.",
+          "Practice pattern aligned to Week 4 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 2,
+        "concept_id": "recursion",
+        "heading": "Recursion & Base Cases",
+        "bullets": [
+          "Core syntax and mental model for Recursion & Base Cases.",
+          "Common student misconceptions and debugging tips for recursion.",
+          "Practice pattern aligned to Week 4 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 3,
+        "concept_id": "memoization",
+        "heading": "Memoization & Dynamic Programming Intro",
+        "bullets": [
+          "Core syntax and mental model for Memoization & Dynamic Programming Intro.",
+          "Common student misconceptions and debugging tips for memoization.",
+          "Practice pattern aligned to Week 4 mastery targets."
+        ]
+      }
+    ],
+    "notes": "## Lambda, Map, Filter & Higher-Order Functions (lambda_hof)\nLambda functions are single-expression anonymous functions: lambda x: x * 2. Higher-order functions like sorted(items, key=...) and filter() accept functions as arguments.\n\n## Recursion & Base Cases (recursion)\nEvery valid recursive function requires two parts: (1) a base case that returns directly without recursing, and (2) a recursive step that strictly reduces the problem toward the base case. Without a reachable base case, Python raises RecursionError.\n\n## Memoization & Dynamic Programming Intro (memoization)\nMemoization caches results of expensive pure recursive calls (e.g., Fibonacci) in a dictionary or @functools.lru_cache, reducing exponential O(2^n) time to linear O(n)."
+  },
+  {
+    "lesson_id": "L09",
+    "week": 5,
+    "title": "Object-Oriented Python: Classes, Attributes & Encapsulation",
+    "concept_ids": [
+      "classes_objects",
+      "methods_attributes",
+      "encapsulation"
+    ],
+    "whisper_model": "openai/whisper-medium (timestamped)",
+    "transcript_segments": [
+      {
+        "segment_id": "L09_SEG_01",
+        "concept_id": "classes_objects",
+        "start": "00:00",
+        "end": "02:30",
+        "video_url": "https://ilmacademy.pk/courses/python/L09?t=00m00s",
+        "text": "A class is a blueprint; an instance is an object created from it. __init__(self, ...) initializes instance state, where 'self' explicitly refers to the current instance."
+      },
+      {
+        "segment_id": "L09_SEG_02",
+        "concept_id": "methods_attributes",
+        "start": "02:40",
+        "end": "05:10",
+        "video_url": "https://ilmacademy.pk/courses/python/L09?t=02m40s",
+        "text": "Instance attributes live on self (unique per object), whereas class attributes are shared across all instances. Mutating a mutable class attribute affects every instance."
+      },
+      {
+        "segment_id": "L09_SEG_03",
+        "concept_id": "encapsulation",
+        "start": "05:20",
+        "end": "07:50",
+        "video_url": "https://ilmacademy.pk/courses/python/L09?t=05m20s",
+        "text": "Leading underscores (_attr) signal internal convention; double underscore (__attr) triggers name mangling. Use @property and @attr.setter for validated attribute access."
+      }
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "concept_id": "classes_objects",
+        "heading": "Classes, Objects & __init__",
+        "bullets": [
+          "Core syntax and mental model for Classes, Objects & __init__.",
+          "Common student misconceptions and debugging tips for classes_objects.",
+          "Practice pattern aligned to Week 5 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 2,
+        "concept_id": "methods_attributes",
+        "heading": "Instance vs Class Attributes & Methods",
+        "bullets": [
+          "Core syntax and mental model for Instance vs Class Attributes & Methods.",
+          "Common student misconceptions and debugging tips for methods_attributes.",
+          "Practice pattern aligned to Week 5 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 3,
+        "concept_id": "encapsulation",
+        "heading": "Encapsulation & Properties",
+        "bullets": [
+          "Core syntax and mental model for Encapsulation & Properties.",
+          "Common student misconceptions and debugging tips for encapsulation.",
+          "Practice pattern aligned to Week 5 mastery targets."
+        ]
+      }
+    ],
+    "notes": "## Classes, Objects & __init__ (classes_objects)\nA class is a blueprint; an instance is an object created from it. __init__(self, ...) initializes instance state, where 'self' explicitly refers to the current instance.\n\n## Instance vs Class Attributes & Methods (methods_attributes)\nInstance attributes live on self (unique per object), whereas class attributes are shared across all instances. Mutating a mutable class attribute affects every instance.\n\n## Encapsulation & Properties (encapsulation)\nLeading underscores (_attr) signal internal convention; double underscore (__attr) triggers name mangling. Use @property and @attr.setter for validated attribute access."
+  },
+  {
+    "lesson_id": "L10",
+    "week": 5,
+    "title": "Inheritance, Polymorphism & Dunder Methods",
+    "concept_ids": [
+      "inheritance",
+      "polymorphism",
+      "dunder_methods"
+    ],
+    "whisper_model": "openai/whisper-medium (timestamped)",
+    "transcript_segments": [
+      {
+        "segment_id": "L10_SEG_01",
+        "concept_id": "inheritance",
+        "start": "00:00",
+        "end": "02:30",
+        "video_url": "https://ilmacademy.pk/courses/python/L10?t=00m00s",
+        "text": "A subclass inherits methods from a parent class via class Child(Parent):. Call super().__init__(...) to ensure parent initialization runs cleanly."
+      },
+      {
+        "segment_id": "L10_SEG_02",
+        "concept_id": "polymorphism",
+        "start": "02:40",
+        "end": "05:10",
+        "video_url": "https://ilmacademy.pk/courses/python/L10?t=02m40s",
+        "text": "Polymorphism lets different classes share a common interface (duck typing: 'if it walks like a duck and quacks like a duck'). Methods overridden in subclasses dispatch dynamically at runtime."
+      },
+      {
+        "segment_id": "L10_SEG_03",
+        "concept_id": "dunder_methods",
+        "start": "05:20",
+        "end": "07:50",
+        "video_url": "https://ilmacademy.pk/courses/python/L10?t=05m20s",
+        "text": "Special methods like __str__, __repr__, __len__, and __eq__ integrate custom classes with Python built-ins (str(), len(), ==)."
+      }
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "concept_id": "inheritance",
+        "heading": "Inheritance & super()",
+        "bullets": [
+          "Core syntax and mental model for Inheritance & super().",
+          "Common student misconceptions and debugging tips for inheritance.",
+          "Practice pattern aligned to Week 5 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 2,
+        "concept_id": "polymorphism",
+        "heading": "Polymorphism & Duck Typing",
+        "bullets": [
+          "Core syntax and mental model for Polymorphism & Duck Typing.",
+          "Common student misconceptions and debugging tips for polymorphism.",
+          "Practice pattern aligned to Week 5 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 3,
+        "concept_id": "dunder_methods",
+        "heading": "Magic / Dunder Methods",
+        "bullets": [
+          "Core syntax and mental model for Magic / Dunder Methods.",
+          "Common student misconceptions and debugging tips for dunder_methods.",
+          "Practice pattern aligned to Week 5 mastery targets."
+        ]
+      }
+    ],
+    "notes": "## Inheritance & super() (inheritance)\nA subclass inherits methods from a parent class via class Child(Parent):. Call super().__init__(...) to ensure parent initialization runs cleanly.\n\n## Polymorphism & Duck Typing (polymorphism)\nPolymorphism lets different classes share a common interface (duck typing: 'if it walks like a duck and quacks like a duck'). Methods overridden in subclasses dispatch dynamically at runtime.\n\n## Magic / Dunder Methods (dunder_methods)\nSpecial methods like __str__, __repr__, __len__, and __eq__ integrate custom classes with Python built-ins (str(), len(), ==)."
+  },
+  {
+    "lesson_id": "L11",
+    "week": 6,
+    "title": "Exception Handling & Custom Errors",
+    "concept_ids": [
+      "exceptions",
+      "custom_exceptions"
+    ],
+    "whisper_model": "openai/whisper-medium (timestamped)",
+    "transcript_segments": [
+      {
+        "segment_id": "L11_SEG_01",
+        "concept_id": "exceptions",
+        "start": "00:00",
+        "end": "02:30",
+        "video_url": "https://ilmacademy.pk/courses/python/L11?t=00m00s",
+        "text": "Wrap risky operations in try / except SpecificError: blocks. Never write bare 'except:' clauses that swallow KeyboardInterrupt or mask bugs. Use finally for cleanup."
+      },
+      {
+        "segment_id": "L11_SEG_02",
+        "concept_id": "custom_exceptions",
+        "start": "02:40",
+        "end": "05:10",
+        "video_url": "https://ilmacademy.pk/courses/python/L11?t=02m40s",
+        "text": "Define domain-specific exceptions by subclassing Exception: class InvalidGradeError(Exception): pass."
+      }
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "concept_id": "exceptions",
+        "heading": "Try / Except / Finally & Raising Errors",
+        "bullets": [
+          "Core syntax and mental model for Try / Except / Finally & Raising Errors.",
+          "Common student misconceptions and debugging tips for exceptions.",
+          "Practice pattern aligned to Week 6 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 2,
+        "concept_id": "custom_exceptions",
+        "heading": "Custom Exception Classes",
+        "bullets": [
+          "Core syntax and mental model for Custom Exception Classes.",
+          "Common student misconceptions and debugging tips for custom_exceptions.",
+          "Practice pattern aligned to Week 6 mastery targets."
+        ]
+      }
+    ],
+    "notes": "## Try / Except / Finally & Raising Errors (exceptions)\nWrap risky operations in try / except SpecificError: blocks. Never write bare 'except:' clauses that swallow KeyboardInterrupt or mask bugs. Use finally for cleanup.\n\n## Custom Exception Classes (custom_exceptions)\nDefine domain-specific exceptions by subclassing Exception: class InvalidGradeError(Exception): pass."
+  },
+  {
+    "lesson_id": "L12",
+    "week": 6,
+    "title": "File I/O, Context Managers, JSON/CSV & Modules",
+    "concept_ids": [
+      "file_io",
+      "context_managers",
+      "json_csv",
+      "modules_packages"
+    ],
+    "whisper_model": "openai/whisper-medium (timestamped)",
+    "transcript_segments": [
+      {
+        "segment_id": "L12_SEG_01",
+        "concept_id": "file_io",
+        "start": "00:00",
+        "end": "02:30",
+        "video_url": "https://ilmacademy.pk/courses/python/L12?t=00m00s",
+        "text": "Open files with encoding='utf-8'. Remember that read() loads the full file while iterating over the file handle reads line-by-line in O(1) memory."
+      },
+      {
+        "segment_id": "L12_SEG_02",
+        "concept_id": "context_managers",
+        "start": "02:40",
+        "end": "05:10",
+        "video_url": "https://ilmacademy.pk/courses/python/L12?t=02m40s",
+        "text": "The 'with open(path) as f:' statement guarantees the file handle closes automatically even if an exception occurs inside the block."
+      },
+      {
+        "segment_id": "L12_SEG_03",
+        "concept_id": "json_csv",
+        "start": "05:20",
+        "end": "07:50",
+        "video_url": "https://ilmacademy.pk/courses/python/L12?t=05m20s",
+        "text": "Use json.dump / json.load for nested structured data and csv.DictReader / csv.DictWriter for tabular spreadsheets."
+      },
+      {
+        "segment_id": "L12_SEG_04",
+        "concept_id": "modules_packages",
+        "start": "08:00",
+        "end": "10:30",
+        "video_url": "https://ilmacademy.pk/courses/python/L12?t=08m00s",
+        "text": "Any .py file is a module; a directory with __init__.py is a package. Use 'if __name__ == \"__main__\":' to guard script entrypoints from running on import."
+      }
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "concept_id": "file_io",
+        "heading": "Reading & Writing Text Files",
+        "bullets": [
+          "Core syntax and mental model for Reading & Writing Text Files.",
+          "Common student misconceptions and debugging tips for file_io.",
+          "Practice pattern aligned to Week 6 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 2,
+        "concept_id": "context_managers",
+        "heading": "With Statement & Context Managers",
+        "bullets": [
+          "Core syntax and mental model for With Statement & Context Managers.",
+          "Common student misconceptions and debugging tips for context_managers.",
+          "Practice pattern aligned to Week 6 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 3,
+        "concept_id": "json_csv",
+        "heading": "JSON & CSV Serialization",
+        "bullets": [
+          "Core syntax and mental model for JSON & CSV Serialization.",
+          "Common student misconceptions and debugging tips for json_csv.",
+          "Practice pattern aligned to Week 6 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 4,
+        "concept_id": "modules_packages",
+        "heading": "Modules, Packages & Virtual Environments",
+        "bullets": [
+          "Core syntax and mental model for Modules, Packages & Virtual Environments.",
+          "Common student misconceptions and debugging tips for modules_packages.",
+          "Practice pattern aligned to Week 6 mastery targets."
+        ]
+      }
+    ],
+    "notes": "## Reading & Writing Text Files (file_io)\nOpen files with encoding='utf-8'. Remember that read() loads the full file while iterating over the file handle reads line-by-line in O(1) memory.\n\n## With Statement & Context Managers (context_managers)\nThe 'with open(path) as f:' statement guarantees the file handle closes automatically even if an exception occurs inside the block.\n\n## JSON & CSV Serialization (json_csv)\nUse json.dump / json.load for nested structured data and csv.DictReader / csv.DictWriter for tabular spreadsheets.\n\n## Modules, Packages & Virtual Environments (modules_packages)\nAny .py file is a module; a directory with __init__.py is a package. Use 'if __name__ == \"__main__\":' to guard script entrypoints from running on import."
+  },
+  {
+    "lesson_id": "L13",
+    "week": 7,
+    "title": "Big-O Complexity, Searching & Sorting Algorithms",
+    "concept_ids": [
+      "time_complexity",
+      "searching_algos",
+      "sorting_algos"
+    ],
+    "whisper_model": "openai/whisper-medium (timestamped)",
+    "transcript_segments": [
+      {
+        "segment_id": "L13_SEG_01",
+        "concept_id": "time_complexity",
+        "start": "00:00",
+        "end": "02:30",
+        "video_url": "https://ilmacademy.pk/courses/python/L13?t=00m00s",
+        "text": "Big-O describes how runtime or memory grows with input size n. Nested loops over n items typically give O(n^2); hash table lookups give O(1); binary search gives O(log n)."
+      },
+      {
+        "segment_id": "L13_SEG_02",
+        "concept_id": "searching_algos",
+        "start": "02:40",
+        "end": "05:10",
+        "video_url": "https://ilmacademy.pk/courses/python/L13?t=02m40s",
+        "text": "Linear search checks elements one by one in O(n). Binary search halves a SORTED list each step in O(log n) using low/high pointers."
+      },
+      {
+        "segment_id": "L13_SEG_03",
+        "concept_id": "sorting_algos",
+        "start": "05:20",
+        "end": "07:50",
+        "video_url": "https://ilmacademy.pk/courses/python/L13?t=05m20s",
+        "text": "Python's built-in Timsort (list.sort() and sorted()) runs in O(n log n) worst-case time and is stable. Bubble/insertion sort are O(n^2) teaching algorithms."
+      }
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "concept_id": "time_complexity",
+        "heading": "Big-O Time & Space Complexity",
+        "bullets": [
+          "Core syntax and mental model for Big-O Time & Space Complexity.",
+          "Common student misconceptions and debugging tips for time_complexity.",
+          "Practice pattern aligned to Week 7 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 2,
+        "concept_id": "searching_algos",
+        "heading": "Linear & Binary Search",
+        "bullets": [
+          "Core syntax and mental model for Linear & Binary Search.",
+          "Common student misconceptions and debugging tips for searching_algos.",
+          "Practice pattern aligned to Week 7 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 3,
+        "concept_id": "sorting_algos",
+        "heading": "Sorting Algorithms & Custom Keys",
+        "bullets": [
+          "Core syntax and mental model for Sorting Algorithms & Custom Keys.",
+          "Common student misconceptions and debugging tips for sorting_algos.",
+          "Practice pattern aligned to Week 7 mastery targets."
+        ]
+      }
+    ],
+    "notes": "## Big-O Time & Space Complexity (time_complexity)\nBig-O describes how runtime or memory grows with input size n. Nested loops over n items typically give O(n^2); hash table lookups give O(1); binary search gives O(log n).\n\n## Linear & Binary Search (searching_algos)\nLinear search checks elements one by one in O(n). Binary search halves a SORTED list each step in O(log n) using low/high pointers.\n\n## Sorting Algorithms & Custom Keys (sorting_algos)\nPython's built-in Timsort (list.sort() and sorted()) runs in O(n log n) worst-case time and is stable. Bubble/insertion sort are O(n^2) teaching algorithms."
+  },
+  {
+    "lesson_id": "L14",
+    "week": 7,
+    "title": "Iterators, Generators & Decorators",
+    "concept_ids": [
+      "generators",
+      "decorators"
+    ],
+    "whisper_model": "openai/whisper-medium (timestamped)",
+    "transcript_segments": [
+      {
+        "segment_id": "L14_SEG_01",
+        "concept_id": "generators",
+        "start": "00:00",
+        "end": "02:30",
+        "video_url": "https://ilmacademy.pk/courses/python/L14?t=00m00s",
+        "text": "Functions using 'yield' return a lazy generator iterator that produces items on demand in O(1) memory rather than building an entire list upfront."
+      },
+      {
+        "segment_id": "L14_SEG_02",
+        "concept_id": "decorators",
+        "start": "02:40",
+        "end": "05:10",
+        "video_url": "https://ilmacademy.pk/courses/python/L14?t=02m40s",
+        "text": "A decorator wraps a function to extend behavior without modifying its source. Use @functools.wraps(func) inside the wrapper to preserve metadata."
+      }
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "concept_id": "generators",
+        "heading": "Iterators, Generators & yield",
+        "bullets": [
+          "Core syntax and mental model for Iterators, Generators & yield.",
+          "Common student misconceptions and debugging tips for generators.",
+          "Practice pattern aligned to Week 7 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 2,
+        "concept_id": "decorators",
+        "heading": "Function Decorators",
+        "bullets": [
+          "Core syntax and mental model for Function Decorators.",
+          "Common student misconceptions and debugging tips for decorators.",
+          "Practice pattern aligned to Week 7 mastery targets."
+        ]
+      }
+    ],
+    "notes": "## Iterators, Generators & yield (generators)\nFunctions using 'yield' return a lazy generator iterator that produces items on demand in O(1) memory rather than building an entire list upfront.\n\n## Function Decorators (decorators)\nA decorator wraps a function to extend behavior without modifying its source. Use @functools.wraps(func) inside the wrapper to preserve metadata."
+  },
+  {
+    "lesson_id": "L15",
+    "week": 8,
+    "title": "Regex & Automated Unit Testing with pytest",
+    "concept_ids": [
+      "regex",
+      "unit_testing"
+    ],
+    "whisper_model": "openai/whisper-medium (timestamped)",
+    "transcript_segments": [
+      {
+        "segment_id": "L15_SEG_01",
+        "concept_id": "regex",
+        "start": "00:00",
+        "end": "02:30",
+        "video_url": "https://ilmacademy.pk/courses/python/L15?t=00m00s",
+        "text": "The 're' module supports pattern matching via re.search, re.findall, and re.sub. Always use raw strings r'\\d+' so backslashes aren't interpreted by Python strings."
+      },
+      {
+        "segment_id": "L15_SEG_02",
+        "concept_id": "unit_testing",
+        "start": "02:40",
+        "end": "05:10",
+        "video_url": "https://ilmacademy.pk/courses/python/L15?t=02m40s",
+        "text": "Write deterministic pytest functions starting with test_ and using plain assert statements. Test normal cases, edge cases (empty list, zero, negative), and expected exceptions via pytest.raises."
+      }
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "concept_id": "regex",
+        "heading": "Regular Expressions (re)",
+        "bullets": [
+          "Core syntax and mental model for Regular Expressions (re).",
+          "Common student misconceptions and debugging tips for regex.",
+          "Practice pattern aligned to Week 8 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 2,
+        "concept_id": "unit_testing",
+        "heading": "Unit Testing with pytest",
+        "bullets": [
+          "Core syntax and mental model for Unit Testing with pytest.",
+          "Common student misconceptions and debugging tips for unit_testing.",
+          "Practice pattern aligned to Week 8 mastery targets."
+        ]
+      }
+    ],
+    "notes": "## Regular Expressions (re) (regex)\nThe 're' module supports pattern matching via re.search, re.findall, and re.sub. Always use raw strings r'\\d+' so backslashes aren't interpreted by Python strings.\n\n## Unit Testing with pytest (unit_testing)\nWrite deterministic pytest functions starting with test_ and using plain assert statements. Test normal cases, edge cases (empty list, zero, negative), and expected exceptions via pytest.raises."
+  },
+  {
+    "lesson_id": "L16",
+    "week": 8,
+    "title": "Type Hints, Dataclasses, REST APIs & SQLite",
+    "concept_ids": [
+      "type_hints",
+      "api_sqlite"
+    ],
+    "whisper_model": "openai/whisper-medium (timestamped)",
+    "transcript_segments": [
+      {
+        "segment_id": "L16_SEG_01",
+        "concept_id": "type_hints",
+        "start": "00:00",
+        "end": "02:30",
+        "video_url": "https://ilmacademy.pk/courses/python/L16?t=00m00s",
+        "text": "Type annotations like def add(a: int, b: int) -> int: document contracts for static checkers (mypy/ruff) without enforcing runtime types. @dataclass auto-generates __init__ and __repr__."
+      },
+      {
+        "segment_id": "L16_SEG_02",
+        "concept_id": "api_sqlite",
+        "start": "02:40",
+        "end": "05:10",
+        "video_url": "https://ilmacademy.pk/courses/python/L16?t=02m40s",
+        "text": "Use sqlite3 with parameterized queries ('WHERE id = ?', (user_id,)) to prevent SQL injection, and always check HTTP response.status_code when calling REST APIs."
+      }
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "concept_id": "type_hints",
+        "heading": "Type Annotations & Dataclasses",
+        "bullets": [
+          "Core syntax and mental model for Type Annotations & Dataclasses.",
+          "Common student misconceptions and debugging tips for type_hints.",
+          "Practice pattern aligned to Week 8 mastery targets."
+        ]
+      },
+      {
+        "slide_number": 2,
+        "concept_id": "api_sqlite",
+        "heading": "REST APIs & SQLite Basics",
+        "bullets": [
+          "Core syntax and mental model for REST APIs & SQLite Basics.",
+          "Common student misconceptions and debugging tips for api_sqlite.",
+          "Practice pattern aligned to Week 8 mastery targets."
+        ]
+      }
+    ],
+    "notes": "## Type Annotations & Dataclasses (type_hints)\nType annotations like def add(a: int, b: int) -> int: document contracts for static checkers (mypy/ruff) without enforcing runtime types. @dataclass auto-generates __init__ and __repr__.\n\n## REST APIs & SQLite Basics (api_sqlite)\nUse sqlite3 with parameterized queries ('WHERE id = ?', (user_id,)) to prevent SQL injection, and always check HTTP response.status_code when calling REST APIs."
+  }
+]

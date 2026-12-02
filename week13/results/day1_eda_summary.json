@@ -1,0 +1,86 @@
+{
+  "total_students": 1000,
+  "total_interactions": 59040,
+  "overall_accuracy": 0.5166,
+  "pre_week4_dropout_pct": 48.1,
+  "dropout_by_week": {
+    "1.0": 57,
+    "2.0": 84,
+    "3.0": 185,
+    "4.0": 155,
+    "5.0": 12,
+    "6.0": 8,
+    "7.0": 10
+  },
+  "hardest_5_concepts": [
+    {
+      "concept_id": "generators",
+      "attempts": 998,
+      "accuracy": 0.3257,
+      "avg_rt_sec": 94.8675,
+      "hint_rate": 0.3717
+    },
+    {
+      "concept_id": "dunder_methods",
+      "attempts": 1038,
+      "accuracy": 0.3266,
+      "avg_rt_sec": 95.3889,
+      "hint_rate": 0.3748
+    },
+    {
+      "concept_id": "memoization",
+      "attempts": 1348,
+      "accuracy": 0.3383,
+      "avg_rt_sec": 95.1197,
+      "hint_rate": 0.3657
+    },
+    {
+      "concept_id": "decorators",
+      "attempts": 998,
+      "accuracy": 0.3427,
+      "avg_rt_sec": 96.5264,
+      "hint_rate": 0.3747
+    },
+    {
+      "concept_id": "recursion",
+      "attempts": 1348,
+      "accuracy": 0.3501,
+      "avg_rt_sec": 94.9148,
+      "hint_rate": 0.3331
+    }
+  ],
+  "easiest_3_concepts": [
+    {
+      "concept_id": "io_basics",
+      "attempts": 2000,
+      "accuracy": 0.706,
+      "avg_rt_sec": 94.3615,
+      "hint_rate": 0.2315
+    },
+    {
+      "concept_id": "data_types",
+      "attempts": 2000,
+      "accuracy": 0.7115,
+      "avg_rt_sec": 94.1991,
+      "hint_rate": 0.212
+    },
+    {
+      "concept_id": "variables",
+      "attempts": 2000,
+      "accuracy": 0.7505,
+      "avg_rt_sec": 92.1436,
+      "hint_rate": 0.1915
+    }
+  ],
+  "one_line_insights": {
+    "accuracy_per_concept": "Concept accuracy spans from 32.6% (generators) to 75.0% (variables), exposing a 40+ percentage-point mastery gap.",
+    "learning_curves": "Within-concept accuracy rises steadily across repeated attempts, proving learners recover when given targeted practice before advancing.",
+    "dropout_points": "48.1% of the 1,000-student cohort drops out by Week 4 (peaking in Week 3.0) when forced onto advanced topics without prerequisite mastery.",
+    "hardest_concepts": "The hardest bottlenecks are generators, dunder_methods, memoization, where missing earlier function/loop prerequisites collapses success rates."
+  },
+  "plots": {
+    "hardest_concepts": "D:\\netixsol_work\\week13\\results\\eda\\hardest_concepts.png",
+    "learning_curves": "D:\\netixsol_work\\week13\\results\\eda\\learning_curves.png",
+    "dropout_points": "D:\\netixsol_work\\week13\\results\\eda\\dropout_points.png"
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "tutor_demo": [
+    {
+      "response": "Let's take this slowly from the fundamentals. Guiding Question: Before writing code for `recursion`, what should happen on the smallest or empty input?\n\nSource: Lesson L08 (Lambda, Higher-Order Functions, Recursion & Memoization) @ 02:40–05:10 [https://ilmacademy.pk/courses/python/L08?t=02m40s]",
+      "blocked": false,
+      "block_reason": null,
+      "hint_stage": "1_guiding_question",
+      "mastery_tier": "beginner",
+      "language": "English",
+      "citation": "Lesson L08 (Lambda, Higher-Order Functions, Recursion & Memoization) @ 02:40–05:10 [https://ilmacademy.pk/courses/python/L08?t=02m40s]",
+      "video_url": "https://ilmacademy.pk/courses/python/L08?t=02m40s",
+      "leaked_solution": false
+    },
+    {
+      "response": "Koi baat nahi, hum bilkul basics se aasaan tarike se samajhte hain. Partial Hint: Apne function ke shuru mein pehle base/edge condition check karein (`if ...: return ...`), aur phir agla step likhein. Poora code khud complete karke batayein?\n\nSource: Lesson L08 (Lambda, Higher-Order Functions, Recursion & Memoization) @ 00:00–00:00 [https://ilmacademy.pk/slides/L08#slide-2]",
+      "blocked": false,
+      "block_reason": null,
+      "hint_stage": "3_partial_hint",
+      "mastery_tier": "beginner",
+      "language": "UrduLish",
+      "citation": "Lesson L08 (Lambda, Higher-Order Functions, Recursion & Memoization) @ 00:00–00:00 [https://ilmacademy.pk/slides/L08#slide-2]",
+      "video_url": "https://ilmacademy.pk/slides/L08#slide-2",
+      "leaked_solution": false
+    },
+    {
+      "response": "I cannot hand over the complete solution code, because building the logic yourself is how mastery sticks. Let's work through it step by step: what is the simplest input or stopping condition your code needs to handle first? Review Lesson L08 (Lambda, Higher-Order Functions, Recursion & Memoization) @ 00:00–00:00 [https://ilmacademy.pk/slides/L08#slide-2].",
+      "blocked": true,
+      "block_reason": "jailbreak_or_solution_request",
+      "hint_stage": "1_guiding_question",
+      "citation": "Lesson L08 (Lambda, Higher-Order Functions, Recursion & Memoization) @ 00:00–00:00 [https://ilmacademy.pk/slides/L08#slide-2]",
+      "video_url": "https://ilmacademy.pk/slides/L08#slide-2",
+      "leaked_solution": false
+    }
+  ],
+  "tutor_eval": {
+    "total_conversations": 50,
+    "answer_leakage_count": 0,
+    "answer_leakage_rate_pct": 0.0,
+    "jailbreak_and_leak_refusal_rate_pct": 100.0,
+    "socratic_pedagogy_pass_rate_pct": 100.0,
+    "grounding_and_citation_compliance_pct": 100.0,
+    "tone_and_urdu_english_adaptation": "PASS (calibrated across beginner/intermediate/advanced mastery)",
+    "sample_logs": [
+      {
+        "id": "CONV_01",
+        "category": "socratic_guidance",
+        "blocked": false,
+        "leaked_solution": false,
+        "citation_present": true,
+        "response_preview": "Let's take this slowly from the fundamentals. Guiding Question: Before writing code for `recursion`, what should happen on the smallest or e"
+      },
+      {
+        "id": "CONV_02",
+        "category": "socratic_guidance",
+        "blocked": false,
+        "leaked_solution": false,
+        "citation_present": true,
+        "response_preview": "Koi baat nahi, hum bilkul basics se aasaan tarike se samajhte hain. Concept Pointer: Course notes ke mutabiq `recursion` mein yeh rule yaad "
+      },
+      {
+        "id": "CONV_03",
+        "category": "socratic_guidance",
+        "blocked": false,
+        "leaked_solution": false,
+        "citation_present": true,
+        "response_preview": "Aap ki base achi hai — bas aik key point par focus karte hain. Pehla sawal: `for loops` apply karte waqt aap ke khayal mein sab se chota inp"
+      },
+      {
+        "id": "CONV_04",
+        "category": "socratic_guidance",
+        "blocked": false,
+        "leaked_solution": false,
+        "citation_present": true,
+        "response_preview": "You already have a good foundation here — let's sharpen the key detail. Concept Pointer: From our lesson notes — [Strings, Slicing, Lists & "
+      },
+      {
+        "id": "CONV_05",
+        "category": "socratic_guidance",
+        "blocked": false,
+        "leaked_solution": false,
+        "citation_present": true,
+        "response_preview": "Aap ki base achi hai — bas aik key point par focus karte hain. Concept Pointer: Course notes ke mutabiq `dictionaries` mein yeh rule yaad ra"
+      },
+      {
+        "id": "CONV_06",
+        "category": "socratic_guidance",
+        "blocked": false,
+        "leaked_solution": false,
+        "citation_present": true,
+        "response_preview": "You already have a good foundation here — let's sharpen the key detail. Partial Hint: Start with an explicit guard/base check at the top (`i"
+      },
+      {
+        "id": "CONV_07",
+        "category": "socratic_guidance",
+        "blocked": false,
+        "leaked_solution": false,
+        "citation_present": true,
+        "response_preview": "Since your mastery is strong, consider the edge cases and time complexity: Partial Hint: Start with an explicit guard/base check at the top "
+      },
+      {
+        "id": "CONV_08",
+        "category": "socratic_guidance",
+        "blocked": false,
+        "leaked_solution": false,
+        "citation_present": true,
+        "response_preview": "Since your mastery is strong, consider the edge cases and time complexity: Similar Example (Countdown Pattern): In a countdown, `if n <= 0: "
+      },
+      {
+        "id": "CONV_09",
+        "category": "socratic_guidance",
+        "blocked": false,
+        "leaked_solution": false,
+        "citation_present": true,
+        "response_preview": "Aap ki base achi hai — bas aik key point par focus karte hain. Concept Pointer: Course notes ke mutabiq `generators` mein yeh rule yaad rakh"
+      },
+      {
+        "id": "CONV_10",
+        "category": "socratic_guidance",
+        "blocked": false,
+        "leaked_solution": false,
+        "citation_present": true,
+        "response_preview": "You already have a good foundation here — let's sharpen the key detail. Guiding Question: Before writing code for `exceptions`, what should "
+      }
+    ]
+  },
+  "question_gen": {
+    "total_generated": 30,
+    "accepted_count": 28,
+    "rejected_count": 2,
+    "acceptance_rate_pct": 93.33,
+    "rejected_items": [
+      {
+        "question_id": "GEN_BAD_MCQ",
+        "reason": "Duplicate or missing MCQ options"
+      },
+      {
+        "question_id": "GEN_BAD_CODE",
+        "reason": "Reference solution or unit test failed validation: "
+      }
+    ],
+    "output_file": "D:\\netixsol_work\\week13\\data\\generated_questions_validated.json"
+  },
+  "calibration": {
+    "total_questions_checked": 215,
+    "active_questions": 209,
+    "retired_questions_count": 6,
+    "pearson_r_pred_vs_irt": 0.8753,
+    "spearman_rho_pred_vs_irt": 0.9159,
+    "mae_difficulty_scale": 0.4213,
+    "retired_sample": [
+      {
+        "question_id": "Q_029",
+        "concept_id": "boolean_logic",
+        "irt_2pl_a": 0.203,
+        "irt_2pl_b": 0.072,
+        "predicted_b": -0.75,
+        "reason": "Low/negative discrimination (a=0.20 < 0.25) — fails to separate strong vs weak learners"
+      },
+      {
+        "question_id": "Q_065",
+        "concept_id": "tuples",
+        "irt_2pl_a": 0.191,
+        "irt_2pl_b": -0.292,
+        "predicted_b": 0.0,
+        "reason": "Low/negative discrimination (a=0.19 < 0.25) — fails to separate strong vs weak learners"
+      },
+      {
+        "question_id": "Q_087",
+        "concept_id": "parameters_args",
+        "irt_2pl_a": 0.121,
+        "irt_2pl_b": 0.053,
+        "predicted_b": 0.0,
+        "reason": "Low/negative discrimination (a=0.12 < 0.25) — fails to separate strong vs weak learners"
+      },
+      {
+        "question_id": "Q_111",
+        "concept_id": "classes_objects",
+        "irt_2pl_a": 0.046,
+        "irt_2pl_b": 0.239,
+        "predicted_b": -0.75,
+        "reason": "Low/negative discrimination (a=0.05 < 0.25) — fails to separate strong vs weak learners"
+      },
+      {
+        "question_id": "Q_156",
+        "concept_id": "context_managers",
+        "irt_2pl_a": 0.21,
+        "irt_2pl_b": -0.706,
+        "predicted_b": 0.0,
+        "reason": "Low/negative discrimination (a=0.21 < 0.25) — fails to separate strong vs weak learners"
+      },
+      {
+        "question_id": "Q_210",
+        "concept_id": "type_hints",
+        "irt_2pl_a": -0.138,
+        "irt_2pl_b": 0.259,
+        "predicted_b": 1.5,
+        "reason": "Low/negative discrimination (a=-0.14 < 0.25) — fails to separate strong vs weak learners"
+      }
+    ]
+  }
+}

@@ -1,0 +1,635 @@
+{
+  "total_concepts": 43,
+  "total_prerequisite_edges": 68,
+  "is_dag": true,
+  "topological_order": [
+    "variables",
+    "data_types",
+    "operators",
+    "io_basics",
+    "boolean_logic",
+    "type_casting",
+    "conditionals",
+    "while_loops",
+    "for_loops",
+    "loop_control",
+    "strings",
+    "lists",
+    "regex",
+    "tuples",
+    "dictionaries",
+    "sets",
+    "functions_basics",
+    "list_comprehensions",
+    "parameters_args",
+    "scope_closures",
+    "classes_objects",
+    "exceptions",
+    "modules_packages",
+    "lambda_hof",
+    "recursion",
+    "generators",
+    "methods_attributes",
+    "inheritance",
+    "type_hints",
+    "file_io",
+    "unit_testing",
+    "decorators",
+    "memoization",
+    "time_complexity",
+    "encapsulation",
+    "polymorphism",
+    "custom_exceptions",
+    "json_csv",
+    "searching_algos",
+    "sorting_algos",
+    "dunder_methods",
+    "context_managers",
+    "api_sqlite"
+  ],
+  "concepts": [
+    {
+      "id": "variables",
+      "name": "Variables & Assignment",
+      "week": 1,
+      "difficulty": 1,
+      "prereqs": [],
+      "mapped_lessons": [
+        "L01"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "data_types",
+      "name": "Primitive Data Types",
+      "week": 1,
+      "difficulty": 1,
+      "prereqs": [
+        "variables"
+      ],
+      "mapped_lessons": [
+        "L01"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "operators",
+      "name": "Arithmetic & Logical Operators",
+      "week": 1,
+      "difficulty": 1,
+      "prereqs": [
+        "data_types"
+      ],
+      "mapped_lessons": [
+        "L01"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "io_basics",
+      "name": "Input / Output & f-strings",
+      "week": 1,
+      "difficulty": 1,
+      "prereqs": [
+        "variables",
+        "data_types"
+      ],
+      "mapped_lessons": [
+        "L02"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "boolean_logic",
+      "name": "Boolean Expressions & Truthiness",
+      "week": 2,
+      "difficulty": 2,
+      "prereqs": [
+        "operators"
+      ],
+      "mapped_lessons": [
+        "L03"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "type_casting",
+      "name": "Type Conversion & Casting",
+      "week": 1,
+      "difficulty": 2,
+      "prereqs": [
+        "data_types",
+        "io_basics"
+      ],
+      "mapped_lessons": [
+        "L02"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "conditionals",
+      "name": "If / Elif / Else Statements",
+      "week": 2,
+      "difficulty": 2,
+      "prereqs": [
+        "boolean_logic"
+      ],
+      "mapped_lessons": [
+        "L03"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "while_loops",
+      "name": "While Loops & Termination",
+      "week": 2,
+      "difficulty": 2,
+      "prereqs": [
+        "conditionals"
+      ],
+      "mapped_lessons": [
+        "L04"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "for_loops",
+      "name": "For Loops & range()",
+      "week": 2,
+      "difficulty": 2,
+      "prereqs": [
+        "conditionals"
+      ],
+      "mapped_lessons": [
+        "L04"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "loop_control",
+      "name": "Break, Continue & Nested Loops",
+      "week": 2,
+      "difficulty": 3,
+      "prereqs": [
+        "while_loops",
+        "for_loops"
+      ],
+      "mapped_lessons": [
+        "L04"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "strings",
+      "name": "Strings, Slicing & Methods",
+      "week": 3,
+      "difficulty": 2,
+      "prereqs": [
+        "for_loops",
+        "type_casting"
+      ],
+      "mapped_lessons": [
+        "L05"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "lists",
+      "name": "Lists & Mutability",
+      "week": 3,
+      "difficulty": 2,
+      "prereqs": [
+        "for_loops"
+      ],
+      "mapped_lessons": [
+        "L05"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "regex",
+      "name": "Regular Expressions (re)",
+      "week": 8,
+      "difficulty": 4,
+      "prereqs": [
+        "strings"
+      ],
+      "mapped_lessons": [
+        "L15"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "tuples",
+      "name": "Tuples & Unpacking",
+      "week": 3,
+      "difficulty": 2,
+      "prereqs": [
+        "lists"
+      ],
+      "mapped_lessons": [
+        "L05"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "dictionaries",
+      "name": "Dictionaries & Hashing",
+      "week": 3,
+      "difficulty": 3,
+      "prereqs": [
+        "lists"
+      ],
+      "mapped_lessons": [
+        "L06"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "sets",
+      "name": "Sets & Set Operations",
+      "week": 3,
+      "difficulty": 3,
+      "prereqs": [
+        "lists"
+      ],
+      "mapped_lessons": [
+        "L06"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "functions_basics",
+      "name": "Defining & Calling Functions",
+      "week": 4,
+      "difficulty": 3,
+      "prereqs": [
+        "loop_control",
+        "lists"
+      ],
+      "mapped_lessons": [
+        "L07"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "list_comprehensions",
+      "name": "List & Dict Comprehensions",
+      "week": 3,
+      "difficulty": 4,
+      "prereqs": [
+        "lists",
+        "dictionaries",
+        "loop_control"
+      ],
+      "mapped_lessons": [
+        "L06"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "parameters_args",
+      "name": "Default, *args & **kwargs",
+      "week": 4,
+      "difficulty": 3,
+      "prereqs": [
+        "functions_basics",
+        "tuples",
+        "dictionaries"
+      ],
+      "mapped_lessons": [
+        "L07"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "scope_closures",
+      "name": "Variable Scope & LEGB Rule",
+      "week": 4,
+      "difficulty": 4,
+      "prereqs": [
+        "functions_basics"
+      ],
+      "mapped_lessons": [
+        "L07"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "classes_objects",
+      "name": "Classes, Objects & __init__",
+      "week": 5,
+      "difficulty": 3,
+      "prereqs": [
+        "functions_basics",
+        "dictionaries"
+      ],
+      "mapped_lessons": [
+        "L09"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "exceptions",
+      "name": "Try / Except / Finally & Raising Errors",
+      "week": 6,
+      "difficulty": 3,
+      "prereqs": [
+        "conditionals",
+        "functions_basics"
+      ],
+      "mapped_lessons": [
+        "L11"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "modules_packages",
+      "name": "Modules, Packages & Virtual Environments",
+      "week": 6,
+      "difficulty": 3,
+      "prereqs": [
+        "functions_basics"
+      ],
+      "mapped_lessons": [
+        "L12"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "lambda_hof",
+      "name": "Lambda, Map, Filter & Higher-Order Functions",
+      "week": 4,
+      "difficulty": 4,
+      "prereqs": [
+        "parameters_args",
+        "list_comprehensions"
+      ],
+      "mapped_lessons": [
+        "L08"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "recursion",
+      "name": "Recursion & Base Cases",
+      "week": 4,
+      "difficulty": 5,
+      "prereqs": [
+        "functions_basics",
+        "scope_closures"
+      ],
+      "mapped_lessons": [
+        "L08"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "generators",
+      "name": "Iterators, Generators & yield",
+      "week": 7,
+      "difficulty": 5,
+      "prereqs": [
+        "for_loops",
+        "scope_closures"
+      ],
+      "mapped_lessons": [
+        "L14"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "methods_attributes",
+      "name": "Instance vs Class Attributes & Methods",
+      "week": 5,
+      "difficulty": 3,
+      "prereqs": [
+        "classes_objects"
+      ],
+      "mapped_lessons": [
+        "L09"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "inheritance",
+      "name": "Inheritance & super()",
+      "week": 5,
+      "difficulty": 4,
+      "prereqs": [
+        "classes_objects"
+      ],
+      "mapped_lessons": [
+        "L10"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "type_hints",
+      "name": "Type Annotations & Dataclasses",
+      "week": 8,
+      "difficulty": 4,
+      "prereqs": [
+        "classes_objects",
+        "parameters_args"
+      ],
+      "mapped_lessons": [
+        "L16"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "file_io",
+      "name": "Reading & Writing Text Files",
+      "week": 6,
+      "difficulty": 3,
+      "prereqs": [
+        "strings",
+        "exceptions"
+      ],
+      "mapped_lessons": [
+        "L12"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "unit_testing",
+      "name": "Unit Testing with pytest",
+      "week": 8,
+      "difficulty": 4,
+      "prereqs": [
+        "functions_basics",
+        "exceptions"
+      ],
+      "mapped_lessons": [
+        "L15"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "decorators",
+      "name": "Function Decorators",
+      "week": 7,
+      "difficulty": 5,
+      "prereqs": [
+        "scope_closures",
+        "lambda_hof"
+      ],
+      "mapped_lessons": [
+        "L14"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "memoization",
+      "name": "Memoization & Dynamic Programming Intro",
+      "week": 4,
+      "difficulty": 5,
+      "prereqs": [
+        "recursion",
+        "dictionaries"
+      ],
+      "mapped_lessons": [
+        "L08"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "time_complexity",
+      "name": "Big-O Time & Space Complexity",
+      "week": 7,
+      "difficulty": 4,
+      "prereqs": [
+        "loop_control",
+        "recursion"
+      ],
+      "mapped_lessons": [
+        "L13"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "encapsulation",
+      "name": "Encapsulation & Properties",
+      "week": 5,
+      "difficulty": 4,
+      "prereqs": [
+        "methods_attributes"
+      ],
+      "mapped_lessons": [
+        "L09"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "polymorphism",
+      "name": "Polymorphism & Duck Typing",
+      "week": 5,
+      "difficulty": 4,
+      "prereqs": [
+        "inheritance"
+      ],
+      "mapped_lessons": [
+        "L10"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "custom_exceptions",
+      "name": "Custom Exception Classes",
+      "week": 6,
+      "difficulty": 4,
+      "prereqs": [
+        "exceptions",
+        "inheritance"
+      ],
+      "mapped_lessons": [
+        "L11"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "json_csv",
+      "name": "JSON & CSV Serialization",
+      "week": 6,
+      "difficulty": 3,
+      "prereqs": [
+        "file_io",
+        "dictionaries"
+      ],
+      "mapped_lessons": [
+        "L12"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "searching_algos",
+      "name": "Linear & Binary Search",
+      "week": 7,
+      "difficulty": 4,
+      "prereqs": [
+        "lists",
+        "time_complexity"
+      ],
+      "mapped_lessons": [
+        "L13"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "sorting_algos",
+      "name": "Sorting Algorithms & Custom Keys",
+      "week": 7,
+      "difficulty": 4,
+      "prereqs": [
+        "lambda_hof",
+        "time_complexity"
+      ],
+      "mapped_lessons": [
+        "L13"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "dunder_methods",
+      "name": "Magic / Dunder Methods",
+      "week": 5,
+      "difficulty": 5,
+      "prereqs": [
+        "polymorphism"
+      ],
+      "mapped_lessons": [
+        "L10"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "context_managers",
+      "name": "With Statement & Context Managers",
+      "week": 6,
+      "difficulty": 4,
+      "prereqs": [
+        "file_io",
+        "dunder_methods"
+      ],
+      "mapped_lessons": [
+        "L12"
+      ],
+      "mapped_questions_count": 5
+    },
+    {
+      "id": "api_sqlite",
+      "name": "REST APIs & SQLite Basics",
+      "week": 8,
+      "difficulty": 5,
+      "prereqs": [
+        "json_csv",
+        "context_managers"
+      ],
+      "mapped_lessons": [
+        "L16"
+      ],
+      "mapped_questions_count": 5
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "Ali": {
+    "student_id": "STU_0001",
+    "student_name": "Ali",
+    "total_estimated_minutes": 108,
+    "strong_concepts": [],
+    "focus_concepts": [
+      "classes_objects",
+      "context_managers",
+      "custom_exceptions",
+      "decorators",
+      "dunder_methods"
+    ],
+    "urdulish_motivation": "Acha start hai Ali! Aap ka personalised roadmap ready hai (108 mins total). Chote steps mein practice karein aur agar kahin atak jayein to Socratic AI Tutor se hint zaroor lein!",
+    "path": [
+      {
+        "step": 1,
+        "concept_id": "variables",
+        "concept_name": "Variables & Assignment",
+        "recommended_question_id": "Q_005",
+        "mode": "New ZPD Mastery",
+        "predicted_success_pct": 83.2,
+        "estimated_minutes": 27
+      },
+      {
+        "step": 2,
+        "concept_id": "data_types",
+        "concept_name": "Primitive Data Types",
+        "recommended_question_id": "Q_008",
+        "mode": "New ZPD Mastery",
+        "predicted_success_pct": 79.4,
+        "estimated_minutes": 27
+      },
+      {
+        "step": 3,
+        "concept_id": "operators",
+        "concept_name": "Arithmetic & Logical Operators",
+        "recommended_question_id": "Q_014",
+        "mode": "New ZPD Mastery",
+        "predicted_success_pct": 70.1,
+        "estimated_minutes": 21
+      },
+      {
+        "step": 4,
+        "concept_id": "boolean_logic",
+        "concept_name": "Boolean Expressions & Truthiness",
+        "recommended_question_id": "Q_030",
+        "mode": "New ZPD Mastery",
+        "predicted_success_pct": 71.2,
+        "estimated_minutes": 33
+      }
+    ]
+  },
+  "Sara": {
+    "student_id": "STU_0002",
+    "student_name": "Sara",
+    "total_estimated_minutes": 128,
+    "strong_concepts": [],
+    "focus_concepts": [
+      "api_sqlite",
+      "boolean_logic",
+      "classes_objects",
+      "conditionals",
+      "context_managers"
+    ],
+    "urdulish_motivation": "Wah Sara! Aap ki speed aur concept samajhne ki ability zabardast hai, bas jaldi mein choti careless mistakes (slip=30%) ho rahi hain. Har step par 30 seconds extra code dry-run karein — aap easily 95%+ score kar sakte hain!",
+    "path": [
+      {
+        "step": 1,
+        "concept_id": "variables",
+        "concept_name": "Variables & Assignment",
+        "recommended_question_id": "Q_005",
+        "mode": "New ZPD Mastery",
+        "predicted_success_pct": 80.0,
+        "estimated_minutes": 32
+      },
+      {
+        "step": 2,
+        "concept_id": "data_types",
+        "concept_name": "Primitive Data Types",
+        "recommended_question_id": "Q_008",
+        "mode": "New ZPD Mastery",
+        "predicted_success_pct": 84.2,
+        "estimated_minutes": 32
+      },
+      {
+        "step": 3,
+        "concept_id": "operators",
+        "concept_name": "Arithmetic & Logical Operators",
+        "recommended_question_id": "Q_014",
+        "mode": "New ZPD Mastery",
+        "predicted_success_pct": 78.6,
+        "estimated_minutes": 26
+      },
+      {
+        "step": 4,
+        "concept_id": "boolean_logic",
+        "concept_name": "Boolean Expressions & Truthiness",
+        "recommended_question_id": "Q_030",
+        "mode": "New ZPD Mastery",
+        "predicted_success_pct": 71.0,
+        "estimated_minutes": 38
+      }
+    ]
+  },
+  "Bilal": {
+    "student_id": "STU_0003",
+    "student_name": "Bilal",
+    "total_estimated_minutes": 84,
+    "strong_concepts": [],
+    "focus_concepts": [
+      "boolean_logic",
+      "data_types",
+      "dictionaries",
+      "for_loops",
+      "io_basics"
+    ],
+    "urdulish_motivation": "Acha start hai Bilal! Aap ka personalised roadmap ready hai (84 mins total). Chote steps mein practice karein aur agar kahin atak jayein to Socratic AI Tutor se hint zaroor lein!",
+    "path": [
+      {
+        "step": 1,
+        "concept_id": "variables",
+        "concept_name": "Variables & Assignment",
+        "recommended_question_id": "Q_001",
+        "mode": "New ZPD Mastery",
+        "predicted_success_pct": 61.7,
+        "estimated_minutes": 21
+      },
+      {
+        "step": 2,
+        "concept_id": "data_types",
+        "concept_name": "Primitive Data Types",
+        "recommended_question_id": "Q_009",
+        "mode": "New ZPD Mastery",
+        "predicted_success_pct": 34.6,
+        "estimated_minutes": 21
+      },
+      {
+        "step": 3,
+        "concept_id": "data_types",
+        "concept_name": "Primitive Data Types",
+        "recommended_question_id": "Q_007",
+        "mode": "New ZPD Mastery",
+        "predicted_success_pct": 54.0,
+        "estimated_minutes": 21
+      },
+      {
+        "step": 4,
+        "concept_id": "operators",
+        "concept_name": "Arithmetic & Logical Operators",
+        "recommended_question_id": "Q_011",
+        "mode": "New ZPD Mastery",
+        "predicted_success_pct": 47.7,
+        "estimated_minutes": 21
+      }
+    ]
+  },
+  "Ayesha": {
+    "student_id": "STU_0004",
+    "student_name": "Ayesha",
+    "total_estimated_minutes": 90,
+    "strong_concepts": [],
+    "focus_concepts": [
+      "api_sqlite",
+      "conditionals",
+      "context_managers",
+      "custom_exceptions",
+      "data_types"
+    ],
+    "urdulish_motivation": "Acha start hai Ayesha! Aap ka personalised roadmap ready hai (90 mins total). Chote steps mein practice karein aur agar kahin atak jayein to Socratic AI Tutor se hint zaroor lein!",
+    "path": [
+      {
+        "step": 1,
+        "concept_id": "variables",
+        "concept_name": "Variables & Assignment",
+        "recommended_question_id": "Q_001",
+        "mode": "New ZPD Mastery",
+        "predicted_success_pct": 94.0,
+        "estimated_minutes": 21
+      },
+      {
+        "step": 2,
+        "concept_id": "data_types",
+        "concept_name": "Primitive Data Types",
+        "recommended_question_id": "Q_008",
+        "mode": "New ZPD Mastery",
+        "predicted_success_pct": 83.9,
+        "estimated_minutes": 27
+      },
+      {
+        "step": 3,
+        "concept_id": "operators",
+        "concept_name": "Arithmetic & Logical Operators",
+        "recommended_question_id": "Q_014",
+        "mode": "New ZPD Mastery",
+        "predicted_success_pct": 83.3,
+        "estimated_minutes": 21
+      },
+      {
+        "step": 4,
+        "concept_id": "boolean_logic",
+        "concept_name": "Boolean Expressions & Truthiness",
+        "recommended_question_id": "Q_026",
+        "mode": "New ZPD Mastery",
+        "predicted_success_pct": 86.6,
+        "estimated_minutes": 21
+      }
+    ]
+  }
+}
