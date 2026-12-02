@@ -1,0 +1,39 @@
+{
+  "total_syslogs_parsed": 2000,
+  "unique_ground_truth_templates": 6,
+  "drain3_clusters_discovered": 6,
+  "template_grouping_accuracy_pct": 100.0,
+  "regex_field_extraction_coverage_pct": 70.6,
+  "sample_templates": [
+    {
+      "cluster_id": 1,
+      "size": 647,
+      "template": "nginx-api[88]: 200 OK POST /v1/payments/transfer <*> <*>"
+    },
+    {
+      "cluster_id": 2,
+      "size": 609,
+      "template": "<*> Accepted publickey for <*> from <*> port <*> ssh2"
+    },
+    {
+      "cluster_id": 3,
+      "size": 588,
+      "template": "systemd[1]: Started healthcheck service for host <*> <*>"
+    },
+    {
+      "cluster_id": 4,
+      "size": 52,
+      "template": "<*> Failed password for invalid user admin from <*> port <*> ssh2"
+    },
+    {
+      "cluster_id": 5,
+      "size": 50,
+      "template": "sudo: <*> : TTY=pts/0 ; <*> ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow"
+    },
+    {
+      "cluster_id": 6,
+      "size": 54,
+      "template": "postgres[991]: ERROR: permission denied for table customer_kyc_pan by user <*> from <*>"
+    }
+  ]
+}

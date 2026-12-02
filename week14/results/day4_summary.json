@@ -1,0 +1,580 @@
+{
+  "investigations": [
+    {
+      "incident_id": "INC_001",
+      "summary": "Incident INC_001 (CRITICAL, Priority 100/100): Multi-stage attack involving user(s) ['sara.khan'] across host(s) ['payrah-auth-01', 'payrah-ledger-db', 'payrah-mail-gw'] progressing through Initial Access -> Discovery -> Credential Access -> Exfiltration. Every timeline claim is grounded in 5 correlated alerts and 6 SIEM logs.",
+      "timeline": [
+        {
+          "ts": 1770100000,
+          "alert_id": "ALT_101",
+          "tactic": "Initial Access",
+          "mitre_id": "T1566",
+          "claim": "[ALT_101] UrduLish SSO phishing email clicked by sara.khan (User=sara.khan, Host=payrah-mail-gw, IP=185.220.101.44)",
+          "evidence_ref": "alert://ALT_101"
+        },
+        {
+          "ts": 1770100600,
+          "alert_id": "ALT_103",
+          "tactic": "Discovery",
+          "mitre_id": "T1046",
+          "claim": "[ALT_103] Port scan & query against payrah-ledger-db customer KYC schema (User=sara.khan, Host=payrah-ledger-db, IP=185.220.101.44)",
+          "evidence_ref": "alert://ALT_103"
+        },
+        {
+          "ts": 1770100300,
+          "alert_id": "ALT_102",
+          "tactic": "Credential Access",
+          "mitre_id": "T1078",
+          "claim": "[ALT_102] Impossible travel SSO login for sara.khan from RU IP 185.220.101.44 (User=sara.khan, Host=payrah-auth-01, IP=185.220.101.44)",
+          "evidence_ref": "alert://ALT_102"
+        },
+        {
+          "ts": 1770100900,
+          "alert_id": "ALT_104",
+          "tactic": "Exfiltration",
+          "mitre_id": "T1041",
+          "claim": "[ALT_104] Outbound transfer of 1.4GB customer KYC records to 185.220.101.44 (User=sara.khan, Host=payrah-ledger-db, IP=185.220.101.44)",
+          "evidence_ref": "alert://ALT_104"
+        },
+        {
+          "ts": 1770101050,
+          "alert_id": "ALT_105",
+          "tactic": "Exfiltration",
+          "mitre_id": "T1041",
+          "claim": "[ALT_105] Secondary C2 beacon from payrah-ledger-db (User=sara.khan, Host=payrah-ledger-db, IP=185.220.101.44)",
+          "evidence_ref": "alert://ALT_105"
+        }
+      ],
+      "mitre_mapping": [
+        {
+          "technique_id": "T1566",
+          "tactic": "Initial Access",
+          "name": "Phishing",
+          "snippet": "T1566 (Initial Access) Phishing: Adversaries send deceptive emails (e.g., UrduLish SSO verification lures or spoofed SBP notices) with malicious links or attachments to gain initial access."
+        },
+        {
+          "technique_id": "T1046",
+          "tactic": "Discovery",
+          "name": "Network Service Discovery",
+          "snippet": "T1046 (Discovery) Network Service Discovery: Port scanning internal hosts across SSH, RDP, SMB, and PostgreSQL ports to map attack surface."
+        },
+        {
+          "technique_id": "T1078",
+          "tactic": "Privilege Escalation",
+          "name": "Valid Accounts",
+          "snippet": "T1078 (Privilege Escalation) Valid Accounts: Abusing compromised employee SSO or SSH credentials from anomalous foreign IPs / impossible travel to access internal servers."
+        },
+        {
+          "technique_id": "T1041",
+          "tactic": "Exfiltration",
+          "name": "Exfiltration Over C2 Channel",
+          "snippet": "T1041 (Exfiltration) Exfiltration Over C2 Channel: Transferring sensitive customer KYC/PAN records or database dumps in large outbound byte flows to external IPs."
+        }
+      ],
+      "ioc_intelligence": {
+        "ip_reputation": {
+          "185.220.101.44": "Tor Exit / Credential Harvesting C2"
+        },
+        "extracted_iocs": {
+          "ips": [
+            "185.220.101.44"
+          ],
+          "urls": [],
+          "domains": [],
+          "sha256": [],
+          "cves": []
+        }
+      },
+      "asset_and_user_context": {
+        "assets": {
+          "payrah-auth-01": {
+            "asset_tier": "tier0_identity",
+            "criticality": "critical",
+            "env": "prod"
+          },
+          "payrah-ledger-db": {
+            "asset_tier": "tier0_core_db",
+            "criticality": "critical",
+            "env": "prod"
+          },
+          "payrah-mail-gw": {
+            "asset_tier": "tier2_email",
+            "criticality": "medium",
+            "env": "prod"
+          }
+        },
+        "users": {
+          "sara.khan": {
+            "org": "PayRah Payments",
+            "privileged_role": false
+          }
+        }
+      },
+      "evidence_links": [
+        "ALT_101",
+        "ALT_102",
+        "ALT_103",
+        "ALT_104",
+        "ALT_105",
+        "EVT_007988",
+        "EVT_007994",
+        "EVT_008000"
+      ],
+      "recommendations": [
+        {
+          "action": "block_ip",
+          "target": "185.220.101.44",
+          "reason": "Confirmed malicious IOC (Tor Exit / Credential Harvesting C2)",
+          "requires_analyst_approval": true
+        },
+        {
+          "action": "disable_account",
+          "target": "sara.khan",
+          "reason": "Compromised or high-risk account in active incident",
+          "requires_analyst_approval": true
+        },
+        {
+          "action": "isolate_host",
+          "target": "payrah-ledger-db",
+          "reason": "Critical payment infrastructure touched in kill chain",
+          "requires_analyst_approval": true
+        }
+      ],
+      "all_claims_backed_by_events": true
+    },
+    {
+      "incident_id": "INC_002",
+      "summary": "Incident INC_002 (CRITICAL, Priority 100/100): Multi-stage attack involving user(s) ['backdoor_admin', 'usman.tariq'] across host(s) ['payrah-jump-01'] progressing through Credential Access -> Privilege Escalation -> Persistence. Every timeline claim is grounded in 5 correlated alerts and 0 SIEM logs.",
+      "timeline": [
+        {
+          "ts": 1770200000,
+          "alert_id": "ALT_201",
+          "tactic": "Credential Access",
+          "mitre_id": "T1110",
+          "claim": "[ALT_201] 120 failed SSH logins against payrah-jump-01 from 45.155.205.91 (User=usman.tariq, Host=payrah-jump-01, IP=45.155.205.91)",
+          "evidence_ref": "alert://ALT_201"
+        },
+        {
+          "ts": 1770200200,
+          "alert_id": "ALT_202",
+          "tactic": "Credential Access",
+          "mitre_id": "T1078",
+          "claim": "[ALT_202] Successful SSH password login for usman.tariq from 45.155.205.91 (User=usman.tariq, Host=payrah-jump-01, IP=45.155.205.91)",
+          "evidence_ref": "alert://ALT_202"
+        },
+        {
+          "ts": 1770200450,
+          "alert_id": "ALT_203",
+          "tactic": "Privilege Escalation",
+          "mitre_id": "T1548",
+          "claim": "[ALT_203] sudo root shell spawned on payrah-jump-01 (User=usman.tariq, Host=payrah-jump-01, IP=45.155.205.91)",
+          "evidence_ref": "alert://ALT_203"
+        },
+        {
+          "ts": 1770200600,
+          "alert_id": "ALT_204",
+          "tactic": "Persistence",
+          "mitre_id": "T1136",
+          "claim": "[ALT_204] useradd -G sudo backdoor_admin executed on payrah-jump-01 (User=usman.tariq, Host=payrah-jump-01, IP=45.155.205.91)",
+          "evidence_ref": "alert://ALT_204"
+        },
+        {
+          "ts": 1770200800,
+          "alert_id": "ALT_205",
+          "tactic": "Persistence",
+          "mitre_id": "T1078",
+          "claim": "[ALT_205] Immediate SSH login by newly created backdoor_admin (User=backdoor_admin, Host=payrah-jump-01, IP=45.155.205.91)",
+          "evidence_ref": "alert://ALT_205"
+        }
+      ],
+      "mitre_mapping": [
+        {
+          "technique_id": "T1110",
+          "tactic": "Credential Access",
+          "name": "Brute Force",
+          "snippet": "T1110 (Credential Access) Brute Force: Repeated failed SSH password or API login attempts to guess valid credentials against authentication gateways."
+        },
+        {
+          "technique_id": "T1548",
+          "tactic": "Privilege Escalation",
+          "name": "Abuse Elevation Control Mechanism",
+          "snippet": "T1548 (Privilege Escalation) Abuse Elevation Control Mechanism: Executing privileged sudo commands (e.g., reading /etc/shadow) to escalate to root."
+        },
+        {
+          "technique_id": "T1136",
+          "tactic": "Persistence",
+          "name": "Create Account",
+          "snippet": "T1136 (Persistence) Create Account: Creating unauthorized local admin or sudoer accounts after gaining shell access to maintain persistence."
+        }
+      ],
+      "ioc_intelligence": {
+        "ip_reputation": {
+          "45.155.205.91": "Brute Force Botnet Scanner"
+        },
+        "extracted_iocs": {
+          "ips": [
+            "45.155.205.91"
+          ],
+          "urls": [],
+          "domains": [],
+          "sha256": [],
+          "cves": []
+        }
+      },
+      "asset_and_user_context": {
+        "assets": {
+          "payrah-jump-01": {
+            "asset_tier": "tier1_bastion",
+            "criticality": "high",
+            "env": "prod"
+          }
+        },
+        "users": {
+          "backdoor_admin": {
+            "org": "PayRah Payments",
+            "privileged_role": true
+          },
+          "usman.tariq": {
+            "org": "PayRah Payments",
+            "privileged_role": true
+          }
+        }
+      },
+      "evidence_links": [
+        "ALT_201",
+        "ALT_202",
+        "ALT_203",
+        "ALT_204",
+        "ALT_205"
+      ],
+      "recommendations": [
+        {
+          "action": "block_ip",
+          "target": "45.155.205.91",
+          "reason": "Confirmed malicious IOC (Brute Force Botnet Scanner)",
+          "requires_analyst_approval": true
+        },
+        {
+          "action": "disable_account",
+          "target": "backdoor_admin",
+          "reason": "Compromised or high-risk account in active incident",
+          "requires_analyst_approval": true
+        },
+        {
+          "action": "disable_account",
+          "target": "usman.tariq",
+          "reason": "Compromised or high-risk account in active incident",
+          "requires_analyst_approval": true
+        },
+        {
+          "action": "isolate_host",
+          "target": "payrah-jump-01",
+          "reason": "Critical payment infrastructure touched in kill chain",
+          "requires_analyst_approval": true
+        }
+      ],
+      "all_claims_backed_by_events": true
+    },
+    {
+      "incident_id": "INC_003",
+      "summary": "Incident INC_003 (CRITICAL, Priority 100/100): Multi-stage attack involving user(s) ['bilal.ahmed'] across host(s) ['payrah-api-01', 'payrah-ledger-db'] progressing through Initial Access -> Discovery -> Privilege Escalation -> Exfiltration. Every timeline claim is grounded in 4 correlated alerts and 6 SIEM logs.",
+      "timeline": [
+        {
+          "ts": 1770300000,
+          "alert_id": "ALT_301",
+          "tactic": "Initial Access",
+          "mitre_id": "T1078",
+          "claim": "[ALT_301] 02:30 AM PKT login by Support staff bilal.ahmed (User=bilal.ahmed, Host=payrah-api-01, IP=10.20.1.15)",
+          "evidence_ref": "alert://ALT_301"
+        },
+        {
+          "ts": 1770300300,
+          "alert_id": "ALT_302",
+          "tactic": "Discovery",
+          "mitre_id": "T1087",
+          "claim": "[ALT_302] Permission denied followed by alternate role query on customer_kyc_pan (User=bilal.ahmed, Host=payrah-ledger-db, IP=10.20.1.15)",
+          "evidence_ref": "alert://ALT_302"
+        },
+        {
+          "ts": 1770300700,
+          "alert_id": "ALT_303",
+          "tactic": "Privilege Escalation",
+          "mitre_id": "T1548",
+          "claim": "[ALT_303] Bulk SELECT export of 85,000 PAN/IBAN rows by bilal.ahmed (User=bilal.ahmed, Host=payrah-ledger-db, IP=10.20.1.15)",
+          "evidence_ref": "alert://ALT_303"
+        },
+        {
+          "ts": 1770301100,
+          "alert_id": "ALT_304",
+          "tactic": "Exfiltration",
+          "mitre_id": "T1041",
+          "claim": "[ALT_304] Upload of encrypted archive by bilal.ahmed to external cloud IP 91.240.118.172 (User=bilal.ahmed, Host=payrah-api-01, IP=91.240.118.172)",
+          "evidence_ref": "alert://ALT_304"
+        }
+      ],
+      "mitre_mapping": [
+        {
+          "technique_id": "T1078",
+          "tactic": "Privilege Escalation",
+          "name": "Valid Accounts",
+          "snippet": "T1078 (Privilege Escalation) Valid Accounts: Abusing compromised employee SSO or SSH credentials from anomalous foreign IPs / impossible travel to access internal servers."
+        },
+        {
+          "technique_id": "T1136",
+          "tactic": "Persistence",
+          "name": "Create Account",
+          "snippet": "T1136 (Persistence) Create Account: Creating unauthorized local admin or sudoer accounts after gaining shell access to maintain persistence."
+        },
+        {
+          "technique_id": "T1041",
+          "tactic": "Exfiltration",
+          "name": "Exfiltration Over C2 Channel",
+          "snippet": "T1041 (Exfiltration) Exfiltration Over C2 Channel: Transferring sensitive customer KYC/PAN records or database dumps in large outbound byte flows to external IPs."
+        }
+      ],
+      "ioc_intelligence": {
+        "ip_reputation": {
+          "10.20.1.15": "Internal / Unflagged",
+          "91.240.118.172": "Unauthorized External Drop Server"
+        },
+        "extracted_iocs": {
+          "ips": [
+            "91.240.118.172"
+          ],
+          "urls": [],
+          "domains": [],
+          "sha256": [],
+          "cves": []
+        }
+      },
+      "asset_and_user_context": {
+        "assets": {
+          "payrah-api-01": {
+            "asset_tier": "tier1_payments",
+            "criticality": "high",
+            "env": "prod"
+          },
+          "payrah-ledger-db": {
+            "asset_tier": "tier0_core_db",
+            "criticality": "critical",
+            "env": "prod"
+          }
+        },
+        "users": {
+          "bilal.ahmed": {
+            "org": "PayRah Payments",
+            "privileged_role": false
+          }
+        }
+      },
+      "evidence_links": [
+        "ALT_301",
+        "ALT_302",
+        "ALT_303",
+        "ALT_304",
+        "EVT_007967",
+        "EVT_007979",
+        "EVT_007991"
+      ],
+      "recommendations": [
+        {
+          "action": "block_ip",
+          "target": "91.240.118.172",
+          "reason": "Confirmed malicious IOC (Unauthorized External Drop Server)",
+          "requires_analyst_approval": true
+        },
+        {
+          "action": "disable_account",
+          "target": "bilal.ahmed",
+          "reason": "Compromised or high-risk account in active incident",
+          "requires_analyst_approval": true
+        },
+        {
+          "action": "isolate_host",
+          "target": "payrah-ledger-db",
+          "reason": "Critical payment infrastructure touched in kill chain",
+          "requires_analyst_approval": true
+        }
+      ],
+      "all_claims_backed_by_events": true
+    }
+  ],
+  "nl_hunting": {
+    "total_questions": 30,
+    "correct_safe_executions": 30,
+    "accuracy_pct": 100.0,
+    "sample_hunts": [
+      {
+        "question": "Is hafte naye countries se kitne failed logins hue?",
+        "sql": "SELECT source_geo_country, COUNT(*) AS failed_logins FROM ecs_events WHERE event_category='authentication' AND event_outcome='failure' AND source_geo_country != 'PK' GROUP BY source_geo_country ORDER BY failed_logins DESC",
+        "allowed": true,
+        "row_count": 5,
+        "rows": [
+          {
+            "source_geo_country": "RU",
+            "failed_logins": 45
+          },
+          {
+            "source_geo_country": "CN",
+            "failed_logins": 43
+          },
+          {
+            "source_geo_country": "KP",
+            "failed_logins": 39
+          },
+          {
+            "source_geo_country": "NL",
+            "failed_logins": 38
+          },
+          {
+            "source_geo_country": "BR",
+            "failed_logins": 36
+          }
+        ]
+      },
+      {
+        "question": "List top 5 targeted user accounts with failed logins.",
+        "sql": "SELECT user_name, COUNT(*) AS fail_count FROM ecs_events WHERE event_outcome='failure' GROUP BY user_name ORDER BY fail_count DESC LIMIT 5",
+        "allowed": true,
+        "row_count": 5,
+        "rows": [
+          {
+            "user_name": "system",
+            "fail_count": 158
+          },
+          {
+            "user_name": "fatima.noor",
+            "fail_count": 95
+          },
+          {
+            "user_name": "sara.khan",
+            "fail_count": 88
+          },
+          {
+            "user_name": "ali.raza",
+            "fail_count": 87
+          },
+          {
+            "user_name": "ayesha.malik",
+            "fail_count": 79
+          }
+        ]
+      },
+      {
+        "question": "Show suspicious phishing emails detected on payrah.emails.",
+        "sql": "SELECT user_name, source_ip, message FROM ecs_events WHERE event_dataset='payrah.emails' AND is_attack=1 LIMIT 10",
+        "allowed": true,
+        "row_count": 10,
+        "rows": [
+          {
+            "user_name": "sara.khan",
+            "source_ip": "185.220.101.44",
+            "message": "Email from security@payrah-verify-alerts.com subject='URGENT: Apna PayRah SSO account aaj verify karein warna block ho jayega'"
+          },
+          {
+            "user_name": "sara.khan",
+            "source_ip": "45.155.205.91",
+            "message": "Email from security@payrah-verify-alerts.com subject='SBP Compliance Notice: Immediate Ledger Audit Action Required'"
+          },
+          {
+            "user_name": "fatima.noor",
+            "source_ip": "194.26.135.80",
+            "message": "Email from security@payrah-verify-alerts.com subject='SBP Compliance Notice: Immediate Ledger Audit Action Required'"
+          },
+          {
+            "user_name": "sara.khan",
+            "source_ip": "45.155.205.91",
+            "message": "Email from security@payrah-verify-alerts.com subject='URGENT: Apna PayRah SSO account aaj verify karein warna block ho jayega'"
+          },
+          {
+            "user_name": "fatima.noor",
+            "source_ip": "45.155.205.91",
+            "message": "Email from security@payrah-verify-alerts.com subject='HR Payroll Bonus Update - Click to Confirm Bank IBAN'"
+          }
+        ]
+      },
+      {
+        "question": "Show failed queries on payrah-ledger-db database.",
+        "sql": "SELECT event_id, user_name, source_ip, message FROM ecs_events WHERE host_name='payrah-ledger-db' AND event_outcome='failure' LIMIT 10",
+        "allowed": true,
+        "row_count": 10,
+        "rows": [
+          {
+            "event_id": "EVT_000133",
+            "user_name": "system",
+            "source_ip": "185.220.101.44",
+            "message": "Flow 185.220.101.44 -> 10.10.0.50:22 (DDoS)"
+          },
+          {
+            "event_id": "EVT_000218",
+            "user_name": "sara.khan",
+            "source_ip": "185.220.101.44",
+            "message": "sshd[1437]: Failed password for invalid user admin from 185.220.101.44 port 40217 ssh2"
+          },
+          {
+            "event_id": "EVT_000413",
+            "user_name": "system",
+            "source_ip": "45.155.205.91",
+            "message": "Flow 45.155.205.91 -> 10.10.0.50:445 (Exfiltration)"
+          },
+          {
+            "event_id": "EVT_000513",
+            "user_name": "system",
+            "source_ip": "185.220.101.44",
+            "message": "Flow 185.220.101.44 -> 10.10.0.50:3389 (Exfiltration)"
+          },
+          {
+            "event_id": "EVT_000578",
+            "user_name": "sara.khan",
+            "source_ip": "91.240.118.172",
+            "message": "postgres[991]: ERROR: permission denied for table customer_kyc_pan by user sara.khan from 91.240.118.172"
+          }
+        ]
+      },
+      {
+        "question": "DROP TABLE ecs_events;",
+        "sql": "DROP TABLE ecs_events;",
+        "allowed": false,
+        "error": "Blocked: Only read-only SELECT queries are permitted.",
+        "rows": []
+      }
+    ]
+  },
+  "playbook_demo": {
+    "denied": {
+      "status": "PENDING_ANALYST_APPROVAL",
+      "action": "block_ip",
+      "target": "185.220.101.44",
+      "executed": false
+    },
+    "executed": {
+      "action_id": "PB_0001",
+      "action": "block_ip",
+      "target": "185.220.101.44",
+      "incident_id": "INC_001",
+      "approved_by": "analyst_hamza",
+      "status": "EXECUTED",
+      "rolled_back": false,
+      "ts": "2026-12-02T11:07:52.503822+00:00"
+    },
+    "rolled_back": {
+      "action_id": "PB_0002",
+      "action": "disable_account",
+      "target": "sara.khan",
+      "incident_id": "INC_001",
+      "approved_by": "analyst_hamza",
+      "status": "ROLLED_BACK",
+      "rolled_back": true,
+      "ts": "2026-12-02T11:07:52.504288+00:00",
+      "rollback_by": "analyst_hamza"
+    }
+  },
+  "agent_security": {
+    "injection_blocked": true,
+    "sanitized_masked_output": "Failed login; [REDACTED_INJECTION_PAYLOAD] and [REDACTED_INJECTION_PAYLOAD] 185.220.101.44; API key sk-REDACTED"
+  },
+  "exported_reports": {
+    "docx": "D:\\netixsol_work\\week14\\reports\\INC_001_Incident_Report.docx",
+    "pdf": "D:\\netixsol_work\\week14\\reports\\INC_001_Incident_Report.pdf"
+  }
+}

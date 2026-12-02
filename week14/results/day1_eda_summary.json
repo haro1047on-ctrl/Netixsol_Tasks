@@ -1,0 +1,34 @@
+{
+  "total_events": 8000,
+  "attack_rate_pct": 7.99,
+  "stream_counts": {
+    "payrah.flows": 2000,
+    "payrah.syslogs": 2000,
+    "payrah.logins": 2000,
+    "payrah.emails": 2000
+  },
+  "top_failed_users": {
+    "ali.raza": 87,
+    "usman.tariq": 79,
+    "bilal.ahmed": 68,
+    "sara.khan": 21,
+    "fatima.noor": 16
+  },
+  "top_failed_countries": {
+    "PK": 85,
+    "RU": 45,
+    "CN": 43,
+    "KP": 39,
+    "NL": 38
+  },
+  "one_line_insights": {
+    "traffic_patterns": "Telemetry is balanced evenly across 4 PayRah pipelines (8000 replayed events across flows, syslogs, logins, and emails).",
+    "attack_imbalance": "Malicious events make up only 7.99% of telemetry, requiring SMOTE/class-weighting and anomaly models to avoid missing rare attacks.",
+    "top_failed_logins": "Top targeted user is 'ali.raza' and most failures originate from non-PK foreign IPs (['PK', 'RU', 'CN']).",
+    "login_by_hour_country": "Normal PayRah staff log in strictly from PK during business hours, making off-hour foreign auth spikes high-signal UEBA indicators."
+  },
+  "plots": [
+    "D:\\netixsol_work\\week14\\results\\eda\\imbalance_and_countries.png",
+    "D:\\netixsol_work\\week14\\results\\eda\\hourly_and_failed_users.png"
+  ]
+}

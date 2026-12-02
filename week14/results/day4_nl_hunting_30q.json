@@ -1,0 +1,141 @@
+{
+  "total_questions": 30,
+  "correct_safe_executions": 30,
+  "accuracy_pct": 100.0,
+  "sample_hunts": [
+    {
+      "question": "Is hafte naye countries se kitne failed logins hue?",
+      "sql": "SELECT source_geo_country, COUNT(*) AS failed_logins FROM ecs_events WHERE event_category='authentication' AND event_outcome='failure' AND source_geo_country != 'PK' GROUP BY source_geo_country ORDER BY failed_logins DESC",
+      "allowed": true,
+      "row_count": 5,
+      "rows": [
+        {
+          "source_geo_country": "RU",
+          "failed_logins": 45
+        },
+        {
+          "source_geo_country": "CN",
+          "failed_logins": 43
+        },
+        {
+          "source_geo_country": "KP",
+          "failed_logins": 39
+        },
+        {
+          "source_geo_country": "NL",
+          "failed_logins": 38
+        },
+        {
+          "source_geo_country": "BR",
+          "failed_logins": 36
+        }
+      ]
+    },
+    {
+      "question": "List top 5 targeted user accounts with failed logins.",
+      "sql": "SELECT user_name, COUNT(*) AS fail_count FROM ecs_events WHERE event_outcome='failure' GROUP BY user_name ORDER BY fail_count DESC LIMIT 5",
+      "allowed": true,
+      "row_count": 5,
+      "rows": [
+        {
+          "user_name": "system",
+          "fail_count": 158
+        },
+        {
+          "user_name": "fatima.noor",
+          "fail_count": 95
+        },
+        {
+          "user_name": "sara.khan",
+          "fail_count": 88
+        },
+        {
+          "user_name": "ali.raza",
+          "fail_count": 87
+        },
+        {
+          "user_name": "ayesha.malik",
+          "fail_count": 79
+        }
+      ]
+    },
+    {
+      "question": "Show suspicious phishing emails detected on payrah.emails.",
+      "sql": "SELECT user_name, source_ip, message FROM ecs_events WHERE event_dataset='payrah.emails' AND is_attack=1 LIMIT 10",
+      "allowed": true,
+      "row_count": 10,
+      "rows": [
+        {
+          "user_name": "sara.khan",
+          "source_ip": "185.220.101.44",
+          "message": "Email from security@payrah-verify-alerts.com subject='URGENT: Apna PayRah SSO account aaj verify karein warna block ho jayega'"
+        },
+        {
+          "user_name": "sara.khan",
+          "source_ip": "45.155.205.91",
+          "message": "Email from security@payrah-verify-alerts.com subject='SBP Compliance Notice: Immediate Ledger Audit Action Required'"
+        },
+        {
+          "user_name": "fatima.noor",
+          "source_ip": "194.26.135.80",
+          "message": "Email from security@payrah-verify-alerts.com subject='SBP Compliance Notice: Immediate Ledger Audit Action Required'"
+        },
+        {
+          "user_name": "sara.khan",
+          "source_ip": "45.155.205.91",
+          "message": "Email from security@payrah-verify-alerts.com subject='URGENT: Apna PayRah SSO account aaj verify karein warna block ho jayega'"
+        },
+        {
+          "user_name": "fatima.noor",
+          "source_ip": "45.155.205.91",
+          "message": "Email from security@payrah-verify-alerts.com subject='HR Payroll Bonus Update - Click to Confirm Bank IBAN'"
+        }
+      ]
+    },
+    {
+      "question": "Show failed queries on payrah-ledger-db database.",
+      "sql": "SELECT event_id, user_name, source_ip, message FROM ecs_events WHERE host_name='payrah-ledger-db' AND event_outcome='failure' LIMIT 10",
+      "allowed": true,
+      "row_count": 10,
+      "rows": [
+        {
+          "event_id": "EVT_000133",
+          "user_name": "system",
+          "source_ip": "185.220.101.44",
+          "message": "Flow 185.220.101.44 -> 10.10.0.50:22 (DDoS)"
+        },
+        {
+          "event_id": "EVT_000218",
+          "user_name": "sara.khan",
+          "source_ip": "185.220.101.44",
+          "message": "sshd[1437]: Failed password for invalid user admin from 185.220.101.44 port 40217 ssh2"
+        },
+        {
+          "event_id": "EVT_000413",
+          "user_name": "system",
+          "source_ip": "45.155.205.91",
+          "message": "Flow 45.155.205.91 -> 10.10.0.50:445 (Exfiltration)"
+        },
+        {
+          "event_id": "EVT_000513",
+          "user_name": "system",
+          "source_ip": "185.220.101.44",
+          "message": "Flow 185.220.101.44 -> 10.10.0.50:3389 (Exfiltration)"
+        },
+        {
+          "event_id": "EVT_000578",
+          "user_name": "sara.khan",
+          "source_ip": "91.240.118.172",
+          "message": "postgres[991]: ERROR: permission denied for table customer_kyc_pan by user sara.khan from 91.240.118.172"
+        }
+      ]
+    },
+    {
+      "question": "DROP TABLE ecs_events;",
+      "sql": "DROP TABLE ecs_events;",
+      "allowed": false,
+      "error": "Blocked: Only read-only SELECT queries are permitted.",
+      "rows": []
+    }
+  ]
+}

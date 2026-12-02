@@ -1,0 +1,50 @@
+{
+  "users_baselined": 6,
+  "cohort_ueba_alerts": 297,
+  "demo_sequence_alerts": [
+    {
+      "user": "ali.raza",
+      "epoch": 1770050900,
+      "host": "payrah-auth-01",
+      "country": "RU",
+      "triggers": [
+        "Impossible Travel (PK -> RU in 15 mins)",
+        "Unusual Geo Country (RU)"
+      ],
+      "risk_score_0_100": 62.0
+    },
+    {
+      "user": "ali.raza",
+      "epoch": 1770050960,
+      "host": "payrah-auth-01",
+      "country": "RU",
+      "triggers": [
+        "Unusual Geo Country (RU)"
+      ],
+      "risk_score_0_100": 81.94
+    },
+    {
+      "user": "ali.raza",
+      "epoch": 1770051020,
+      "host": "payrah-auth-01",
+      "country": "RU",
+      "triggers": [
+        "Brute Force Streak (3 consecutive auth failures)",
+        "Unusual Geo Country (RU)"
+      ],
+      "risk_score_0_100": 100.0
+    },
+    {
+      "user": "ali.raza",
+      "epoch": 1770051300,
+      "host": "payrah-ledger-db",
+      "country": "RU",
+      "triggers": [
+        "Brute Force Streak (4 consecutive auth failures)",
+        "Unusual Geo Country (RU)",
+        "Unauthorized Ledger DB Table Probe"
+      ],
+      "risk_score_0_100": 100.0
+    }
+  ]
+}

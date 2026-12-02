@@ -1,0 +1,256 @@
+{
+  "supervised": {
+    "models": [
+      {
+        "model": "RandomForest (balanced)",
+        "macro_f1": 0.851,
+        "binary_roc_auc": 1.0,
+        "false_positive_rate": 0.0,
+        "est_fp_per_day_at_2k_alerts": 0.0,
+        "per_class_metrics": {
+          "BENIGN": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "BruteForce": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "DDoS": {
+            "precision": 0.5833,
+            "recall": 0.7778,
+            "f1": 0.6667
+          },
+          "Exfiltration": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "PortScan": {
+            "precision": 0.7143,
+            "recall": 0.5,
+            "f1": 0.5882
+          }
+        }
+      },
+      {
+        "model": "XGBoost (weighted)",
+        "macro_f1": 0.8733,
+        "binary_roc_auc": 1.0,
+        "false_positive_rate": 0.0,
+        "est_fp_per_day_at_2k_alerts": 0.0,
+        "per_class_metrics": {
+          "BENIGN": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "BruteForce": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "DDoS": {
+            "precision": 0.6364,
+            "recall": 0.7778,
+            "f1": 0.7
+          },
+          "Exfiltration": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "PortScan": {
+            "precision": 0.75,
+            "recall": 0.6,
+            "f1": 0.6667
+          }
+        }
+      },
+      {
+        "model": "LightGBM (balanced)",
+        "macro_f1": 0.7935,
+        "binary_roc_auc": 1.0,
+        "false_positive_rate": 0.0,
+        "est_fp_per_day_at_2k_alerts": 0.0,
+        "per_class_metrics": {
+          "BENIGN": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "BruteForce": {
+            "precision": 1.0,
+            "recall": 0.8889,
+            "f1": 0.9412
+          },
+          "DDoS": {
+            "precision": 0.5,
+            "recall": 0.5556,
+            "f1": 0.5263
+          },
+          "Exfiltration": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "PortScan": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5
+          }
+        }
+      }
+    ],
+    "lightgbm_shap_importance": {
+      "packets_per_sec": 0.6534,
+      "bytes_out": 0.3562,
+      "bytes_ratio": 0.2971,
+      "flow_duration_ms": 0.2262,
+      "syn_flag_cnt": 0.218,
+      "bytes_in": 0.07,
+      "dst_port": 0.068,
+      "is_privileged_port": 0.0064
+    }
+  },
+  "unsupervised": {
+    "models": [
+      {
+        "model": "Isolation Forest (Normal-Only)",
+        "roc_auc": 0.8809,
+        "f1_score": 0.5105,
+        "attack_recall": 0.3861,
+        "false_positive_rate": 0.0434
+      },
+      {
+        "model": "One-Class SVM (Normal-Only)",
+        "roc_auc": 1.0,
+        "f1_score": 0.8876,
+        "attack_recall": 1.0,
+        "false_positive_rate": 0.0868
+      },
+      {
+        "model": "PyTorch Autoencoder (Normal-Only)",
+        "roc_auc": 1.0,
+        "f1_score": 0.9723,
+        "attack_recall": 1.0,
+        "false_positive_rate": 0.0195
+      }
+    ],
+    "unseen_exfiltration_recall": {
+      "IsolationForest": 1.0,
+      "OneClassSVM": 1.0,
+      "Autoencoder": 1.0
+    }
+  },
+  "log_anomaly": {
+    "template_counts_isolation_forest": {
+      "window_size": 10,
+      "roc_auc": 0.5609,
+      "f1_score": 0.087
+    },
+    "deeplog_lstm": {
+      "sequence_window": 4,
+      "top_k_normal": 2,
+      "roc_auc": 1.0,
+      "f1_score": 0.3353
+    }
+  },
+  "ueba": {
+    "users_baselined": 6,
+    "cohort_ueba_alerts": 297,
+    "demo_sequence_alerts": [
+      {
+        "user": "ali.raza",
+        "epoch": 1770050900,
+        "host": "payrah-auth-01",
+        "country": "RU",
+        "triggers": [
+          "Impossible Travel (PK -> RU in 15 mins)",
+          "Unusual Geo Country (RU)"
+        ],
+        "risk_score_0_100": 62.0
+      },
+      {
+        "user": "ali.raza",
+        "epoch": 1770050960,
+        "host": "payrah-auth-01",
+        "country": "RU",
+        "triggers": [
+          "Unusual Geo Country (RU)"
+        ],
+        "risk_score_0_100": 81.94
+      },
+      {
+        "user": "ali.raza",
+        "epoch": 1770051020,
+        "host": "payrah-auth-01",
+        "country": "RU",
+        "triggers": [
+          "Brute Force Streak (3 consecutive auth failures)",
+          "Unusual Geo Country (RU)"
+        ],
+        "risk_score_0_100": 100.0
+      },
+      {
+        "user": "ali.raza",
+        "epoch": 1770051300,
+        "host": "payrah-ledger-db",
+        "country": "RU",
+        "triggers": [
+          "Brute Force Streak (4 consecutive auth failures)",
+          "Unusual Geo Country (RU)",
+          "Unauthorized Ledger DB Table Probe"
+        ],
+        "risk_score_0_100": 100.0
+      }
+    ]
+  },
+  "alert_reduction": {
+    "sigma_rules_count": 3,
+    "raw_sigma_alerts": 1371,
+    "raw_sigma_false_positives": 732,
+    "ml_ueba_triaged_alerts": 297,
+    "low_value_alert_reduction_pct": 78.34,
+    "target_70_pct_met": true,
+    "sample_scored_alerts": [
+      {
+        "event_id": "EVT_000015",
+        "severity": "HIGH",
+        "score": 90,
+        "plain_language_reason": "Untrusted GeoIP (CN - elevated); Critical asset (payrah-auth-01)",
+        "is_attack": 1
+      },
+      {
+        "event_id": "EVT_000067",
+        "severity": "HIGH",
+        "score": 90,
+        "plain_language_reason": "Untrusted GeoIP (NL - tor_exit_watch); Critical asset (payrah-auth-01)",
+        "is_attack": 1
+      },
+      {
+        "event_id": "EVT_000082",
+        "severity": "HIGH",
+        "score": 90,
+        "plain_language_reason": "Untrusted GeoIP (NL - tor_exit_watch); Critical asset (payrah-auth-01)",
+        "is_attack": 1
+      },
+      {
+        "event_id": "EVT_000117",
+        "severity": "HIGH",
+        "score": 90,
+        "plain_language_reason": "Untrusted GeoIP (RU - elevated); Critical asset (payrah-auth-01)",
+        "is_attack": 1
+      },
+      {
+        "event_id": "EVT_000122",
+        "severity": "CRITICAL",
+        "score": 120,
+        "plain_language_reason": "Untrusted GeoIP (KP - high_risk); Critical asset (payrah-auth-01); Privileged/sensitive resource access attempt",
+        "is_attack": 1
+      }
+    ]
+  }
+}

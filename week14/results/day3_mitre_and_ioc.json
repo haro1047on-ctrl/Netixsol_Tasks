@@ -1,0 +1,54 @@
+{
+  "mitre_techniques_indexed": 8,
+  "ioc_extraction": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 11,
+    "fp": 0,
+    "fn": 0
+  },
+  "sample_mitre_mappings": {
+    "phishing_alert": [
+      {
+        "technique_id": "T1566",
+        "tactic": "Initial Access",
+        "name": "Phishing",
+        "snippet": "T1566 (Initial Access) Phishing: Adversaries send deceptive emails (e.g., UrduLish SSO verification lures or spoofed SBP notices) with malicious links or attachments to gain initial access."
+      },
+      {
+        "technique_id": "T1078",
+        "tactic": "Privilege Escalation",
+        "name": "Valid Accounts",
+        "snippet": "T1078 (Privilege Escalation) Valid Accounts: Abusing compromised employee SSO or SSH credentials from anomalous foreign IPs / impossible travel to access internal servers."
+      }
+    ],
+    "brute_force_alert": [
+      {
+        "technique_id": "T1110",
+        "tactic": "Credential Access",
+        "name": "Brute Force",
+        "snippet": "T1110 (Credential Access) Brute Force: Repeated failed SSH password or API login attempts to guess valid credentials against authentication gateways."
+      },
+      {
+        "technique_id": "T1078",
+        "tactic": "Privilege Escalation",
+        "name": "Valid Accounts",
+        "snippet": "T1078 (Privilege Escalation) Valid Accounts: Abusing compromised employee SSO or SSH credentials from anomalous foreign IPs / impossible travel to access internal servers."
+      }
+    ],
+    "exfiltration_alert": [
+      {
+        "technique_id": "T1041",
+        "tactic": "Exfiltration",
+        "name": "Exfiltration Over C2 Channel",
+        "snippet": "T1041 (Exfiltration) Exfiltration Over C2 Channel: Transferring sensitive customer KYC/PAN records or database dumps in large outbound byte flows to external IPs."
+      },
+      {
+        "technique_id": "T1498",
+        "tactic": "Impact",
+        "name": "Network Denial of Service",
+        "snippet": "T1498 (Impact) Network Denial of Service: Flooding payment API endpoints with high packets-per-second SYN floods to degrade service availability."
+      }
+    ]
+  }
+}

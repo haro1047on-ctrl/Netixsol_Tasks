@@ -1,0 +1,45 @@
+{
+  "sigma_rules_count": 3,
+  "raw_sigma_alerts": 1371,
+  "raw_sigma_false_positives": 732,
+  "ml_ueba_triaged_alerts": 297,
+  "low_value_alert_reduction_pct": 78.34,
+  "target_70_pct_met": true,
+  "sample_scored_alerts": [
+    {
+      "event_id": "EVT_000015",
+      "severity": "HIGH",
+      "score": 90,
+      "plain_language_reason": "Untrusted GeoIP (CN - elevated); Critical asset (payrah-auth-01)",
+      "is_attack": 1
+    },
+    {
+      "event_id": "EVT_000067",
+      "severity": "HIGH",
+      "score": 90,
+      "plain_language_reason": "Untrusted GeoIP (NL - tor_exit_watch); Critical asset (payrah-auth-01)",
+      "is_attack": 1
+    },
+    {
+      "event_id": "EVT_000082",
+      "severity": "HIGH",
+      "score": 90,
+      "plain_language_reason": "Untrusted GeoIP (NL - tor_exit_watch); Critical asset (payrah-auth-01)",
+      "is_attack": 1
+    },
+    {
+      "event_id": "EVT_000117",
+      "severity": "HIGH",
+      "score": 90,
+      "plain_language_reason": "Untrusted GeoIP (RU - elevated); Critical asset (payrah-auth-01)",
+      "is_attack": 1
+    },
+    {
+      "event_id": "EVT_000122",
+      "severity": "CRITICAL",
+      "score": 120,
+      "plain_language_reason": "Untrusted GeoIP (KP - high_risk); Critical asset (payrah-auth-01); Privileged/sensitive resource access attempt",
+      "is_attack": 1
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "template_counts_isolation_forest": {
+    "window_size": 10,
+    "roc_auc": 0.5609,
+    "f1_score": 0.087
+  },
+  "deeplog_lstm": {
+    "sequence_window": 4,
+    "top_k_normal": 2,
+    "roc_auc": 1.0,
+    "f1_score": 0.3353
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "title": "PayRah AI SOC Copilot — Operations & Drift Monitoring",
+  "uid": "payrah-soc-v1",
+  "panels": [
+    {"id": 1, "title": "MTTD (Minutes)", "type": "stat", "targets": [{"expr": "payrah_soc_mttd_minutes"}]},
+    {"id": 2, "title": "MTTR (Minutes)", "type": "stat", "targets": [{"expr": "payrah_soc_mttr_minutes"}]},
+    {"id": 3, "title": "Low-Value Alert Reduction %", "type": "gauge", "targets": [{"expr": "payrah_soc_alert_reduction_pct"}]},
+    {"id": 4, "title": "Feature Concept Drift Alert (PSI > 0.25)", "type": "stat", "targets": [{"expr": "payrah_soc_drift_psi_alert"}]}
+  ]
+}

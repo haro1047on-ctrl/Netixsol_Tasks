@@ -1,0 +1,22 @@
+name: PayRah SOC Copilot CI
+
+on:
+  push:
+    paths:
+      - "week14/**"
+  pull_request:
+    paths:
+      - "week14/**"
+
+jobs:
+  test-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install Dependencies
+        run: pip install -r week14/requirements.txt
+      - name: Run Week 14 Test Suite
+        run: python -m pytest week14/tests/test_week14_all.py -v

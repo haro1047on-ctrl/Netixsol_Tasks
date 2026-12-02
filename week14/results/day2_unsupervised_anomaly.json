@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "model": "Isolation Forest (Normal-Only)",
+      "roc_auc": 0.8809,
+      "f1_score": 0.5105,
+      "attack_recall": 0.3861,
+      "false_positive_rate": 0.0434
+    },
+    {
+      "model": "One-Class SVM (Normal-Only)",
+      "roc_auc": 1.0,
+      "f1_score": 0.8876,
+      "attack_recall": 1.0,
+      "false_positive_rate": 0.0868
+    },
+    {
+      "model": "PyTorch Autoencoder (Normal-Only)",
+      "roc_auc": 1.0,
+      "f1_score": 0.9723,
+      "attack_recall": 1.0,
+      "false_positive_rate": 0.0195
+    }
+  ],
+  "unseen_exfiltration_recall": {
+    "IsolationForest": 1.0,
+    "OneClassSVM": 1.0,
+    "Autoencoder": 1.0
+  }
+}

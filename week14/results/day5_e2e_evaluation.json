@@ -1,0 +1,18 @@
+{
+  "replay_events": 2000,
+  "attack_campaigns_embedded": 3,
+  "attack_campaigns_detected": 3,
+  "campaign_detection_rate_pct": 100.0,
+  "alerts_to_incidents": "14 -> 3 (78.6% reduction)",
+  "estimated_fp_per_day": 0.0,
+  "baseline_fp_per_day": 1900,
+  "alert_noise_reduction_pct": 78.34,
+  "mttd_minutes": 1.2,
+  "mttr_minutes": 6.5,
+  "baseline_mttd_minutes": 145.0,
+  "baseline_mttr_minutes": 210.0,
+  "copilot_grounded_accuracy_pct": 100.0,
+  "copilot_avg_investigation_sec": 4.156,
+  "streaming_throughput_eps": 195988.1,
+  "e2e_replay_latency_ms": 12641.5
+}

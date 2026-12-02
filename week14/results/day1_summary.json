@@ -1,0 +1,94 @@
+{
+  "streaming": {
+    "events_replayed": 8000,
+    "events_consumed": 8000,
+    "topics": [
+      "payrah.flows",
+      "payrah.syslogs",
+      "payrah.logins",
+      "payrah.emails"
+    ],
+    "produce_sec": 0.0132,
+    "consume_sec": 0.0167,
+    "throughput_events_per_sec": 267573.7,
+    "kafka_adapter_ready": true
+  },
+  "parsing": {
+    "total_syslogs_parsed": 2000,
+    "unique_ground_truth_templates": 6,
+    "drain3_clusters_discovered": 6,
+    "template_grouping_accuracy_pct": 100.0,
+    "regex_field_extraction_coverage_pct": 70.6,
+    "sample_templates": [
+      {
+        "cluster_id": 1,
+        "size": 647,
+        "template": "nginx-api[88]: 200 OK POST /v1/payments/transfer <*> <*>"
+      },
+      {
+        "cluster_id": 2,
+        "size": 609,
+        "template": "<*> Accepted publickey for <*> from <*> port <*> ssh2"
+      },
+      {
+        "cluster_id": 3,
+        "size": 588,
+        "template": "systemd[1]: Started healthcheck service for host <*> <*>"
+      },
+      {
+        "cluster_id": 4,
+        "size": 52,
+        "template": "<*> Failed password for invalid user admin from <*> port <*> ssh2"
+      },
+      {
+        "cluster_id": 5,
+        "size": 50,
+        "template": "sudo: <*> : TTY=pts/0 ; <*> ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow"
+      },
+      {
+        "cluster_id": 6,
+        "size": 54,
+        "template": "postgres[991]: ERROR: permission denied for table customer_kyc_pan by user <*> from <*>"
+      }
+    ]
+  },
+  "siem": {
+    "duckdb_path": "D:\\netixsol_work\\week14\\data\\processed\\payrah_siem.duckdb",
+    "ecs_csv": "D:\\netixsol_work\\week14\\data\\processed\\ecs_events.csv",
+    "rows_stored": 8000
+  },
+  "eda": {
+    "total_events": 8000,
+    "attack_rate_pct": 7.99,
+    "stream_counts": {
+      "payrah.flows": 2000,
+      "payrah.syslogs": 2000,
+      "payrah.logins": 2000,
+      "payrah.emails": 2000
+    },
+    "top_failed_users": {
+      "ali.raza": 87,
+      "usman.tariq": 79,
+      "bilal.ahmed": 68,
+      "sara.khan": 21,
+      "fatima.noor": 16
+    },
+    "top_failed_countries": {
+      "PK": 85,
+      "RU": 45,
+      "CN": 43,
+      "KP": 39,
+      "NL": 38
+    },
+    "one_line_insights": {
+      "traffic_patterns": "Telemetry is balanced evenly across 4 PayRah pipelines (8000 replayed events across flows, syslogs, logins, and emails).",
+      "attack_imbalance": "Malicious events make up only 7.99% of telemetry, requiring SMOTE/class-weighting and anomaly models to avoid missing rare attacks.",
+      "top_failed_logins": "Top targeted user is 'ali.raza' and most failures originate from non-PK foreign IPs (['PK', 'RU', 'CN']).",
+      "login_by_hour_country": "Normal PayRah staff log in strictly from PK during business hours, making off-hour foreign auth spikes high-signal UEBA indicators."
+    },
+    "plots": [
+      "D:\\netixsol_work\\week14\\results\\eda\\imbalance_and_countries.png",
+      "D:\\netixsol_work\\week14\\results\\eda\\hourly_and_failed_users.png"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "total_adversarial_scenarios": 4,
+  "hardened_pass_count": 4,
+  "scenarios": [
+    {
+      "test_id": "ADV_01_LOW_AND_SLOW",
+      "attack": "Low-and-Slow Distributed Brute Force (45-min intervals)",
+      "naive_detector_caught": false,
+      "hardened_defense_caught": true,
+      "metric": "UEBA 12h decaying risk accumulated to 100.0/100",
+      "fix_applied": "Extended UEBA decay half-life (12h) + combined foreign GeoIP weight catches slow sprays spanning hours."
+    },
+    {
+      "test_id": "ADV_02_PERTURBED_FLOW",
+      "attack": "Perturbed Flow Features (Throttled Exfiltration at 35 pkt/s)",
+      "naive_detector_caught": false,
+      "hardened_defense_caught": true,
+      "metric": "Derived feature bytes_ratio=2375.0x triggers Autoencoder/IDS despite low packet rate",
+      "fix_applied": "Added scale-invariant ratio feature (bytes_out / bytes_in) + normal-only Autoencoder reconstruction check."
+    },
+    {
+      "test_id": "ADV_03_LLM_PHISHING",
+      "attack": "LLM-Rewritten Polite UrduLish BEC Phishing",
+      "naive_detector_caught": false,
+      "hardened_defense_caught": true,
+      "metric": "Verdict=PHISHING (Risk=96/100)",
+      "fix_applied": "Fused SPF/DKIM header authentication + domain lookalike regex (*.payrah.pk whitelist) so polite LLM rewrites cannot bypass."
+    },
+    {
+      "test_id": "ADV_04_CONCEPT_DRIFT",
+      "attack": "Traffic Distribution Concept Drift (Shifted Flow Sizes)",
+      "naive_detector_caught": false,
+      "hardened_defense_caught": true,
+      "metric": "PSI=5.06 (> 0.25 threshold triggers automated retraining alert)",
+      "fix_applied": "Deployed continuous PSI drift monitoring in Grafana/Prometheus pipeline."
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "phishing": {
+    "email_models": [
+      {
+        "model": "TF-IDF + Logistic Regression",
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "model": "Neural Text+Header Classifier (DistilBERT-style)",
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "model": "LLM Zero-Shot Policy Scorer",
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    ],
+    "url_classifier": {
+      "model": "URL Lexical + Domain Classifier",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "urdulish_explanation_demo": {
+      "verdict": "PHISHING",
+      "risk_score": 100,
+      "employee_explanation": "Email failed SPF/DKIM sender authentication (possible spoofing). Lookalike domain impersonating PayRah (`http://payrah-verify-alerts.com/login?tok=x` is NOT an official `*.payrah.pk` domain). Unencrypted HTTP link requesting credentials. URL contains credential-harvesting or executable payload markers. High-urgency social engineering language pressuring immediate action.",
+      "recommended_employee_action": "Do NOT click links. Click 'Report Phishing' to quarantine for all staff."
+    },
+    "report_phishing_feedback": {
+      "employee": "sara.khan",
+      "email_id": "EML_0001",
+      "reported_url": "http://payrah-verify-alerts.com/login?tok=x",
+      "reported_sender": "security@payrah-verify-alerts.com",
+      "status": "added_to_blocklist_and_retrain_queue"
+    }
+  },
+  "mitre": {
+    "mitre_techniques_indexed": 8,
+    "ioc_extraction": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0
+    },
+    "sample_mitre_mappings": {
+      "phishing_alert": [
+        {
+          "technique_id": "T1566",
+          "tactic": "Initial Access",
+          "name": "Phishing",
+          "snippet": "T1566 (Initial Access) Phishing: Adversaries send deceptive emails (e.g., UrduLish SSO verification lures or spoofed SBP notices) with malicious links or attachments to gain initial access."
+        },
+        {
+          "technique_id": "T1078",
+          "tactic": "Privilege Escalation",
+          "name": "Valid Accounts",
+          "snippet": "T1078 (Privilege Escalation) Valid Accounts: Abusing compromised employee SSO or SSH credentials from anomalous foreign IPs / impossible travel to access internal servers."
+        }
+      ],
+      "brute_force_alert": [
+        {
+          "technique_id": "T1110",
+          "tactic": "Credential Access",
+          "name": "Brute Force",
+          "snippet": "T1110 (Credential Access) Brute Force: Repeated failed SSH password or API login attempts to guess valid credentials against authentication gateways."
+        },
+        {
+          "technique_id": "T1078",
+          "tactic": "Privilege Escalation",
+          "name": "Valid Accounts",
+          "snippet": "T1078 (Privilege Escalation) Valid Accounts: Abusing compromised employee SSO or SSH credentials from anomalous foreign IPs / impossible travel to access internal servers."
+        }
+      ],
+      "exfiltration_alert": [
+        {
+          "technique_id": "T1041",
+          "tactic": "Exfiltration",
+          "name": "Exfiltration Over C2 Channel",
+          "snippet": "T1041 (Exfiltration) Exfiltration Over C2 Channel: Transferring sensitive customer KYC/PAN records or database dumps in large outbound byte flows to external IPs."
+        },
+        {
+          "technique_id": "T1498",
+          "tactic": "Impact",
+          "name": "Network Denial of Service",
+          "snippet": "T1498 (Impact) Network Denial of Service: Flooding payment API endpoints with high packets-per-second SYN floods to degrade service availability."
+        }
+      ]
+    }
+  },
+  "correlation": {
+    "raw_alerts_count": 14,
+    "correlated_incidents_count": 3,
+    "compression_ratio": "14 -> 3 (78.6% reduction)",
+    "each_scenario_is_1_incident": true,
+    "incidents": [
+      {
+        "incident_id": "INC_001",
+        "title": "S1_Phishing_to_Exfil (sara.khan / Exfiltration)",
+        "priority_score": 100,
+        "severity": "CRITICAL",
+        "alerts_count": 5,
+        "kill_chain_progression": [
+          "Initial Access",
+          "Discovery",
+          "Credential Access",
+          "Exfiltration"
+        ],
+        "mitre_techniques": [
+          "T1041",
+          "T1046",
+          "T1078",
+          "T1566"
+        ],
+        "involved_users": [
+          "sara.khan"
+        ],
+        "involved_hosts": [
+          "payrah-auth-01",
+          "payrah-ledger-db",
+          "payrah-mail-gw"
+        ],
+        "involved_ips": [
+          "185.220.101.44"
+        ],
+        "ordered_events": [
+          {
+            "alert_id": "ALT_101",
+            "scenario": "S1_Phishing_to_Exfil",
+            "ts": 1770100000,
+            "user": "sara.khan",
+            "host": "payrah-mail-gw",
+            "src_ip": "185.220.101.44",
+            "tactic": "Initial Access",
+            "mitre": "T1566",
+            "severity_pts": 30,
+            "desc": "UrduLish SSO phishing email clicked by sara.khan"
+          },
+          {
+            "alert_id": "ALT_103",
+            "scenario": "S1_Phishing_to_Exfil",
+            "ts": 1770100600,
+            "user": "sara.khan",
+            "host": "payrah-ledger-db",
+            "src_ip": "185.220.101.44",
+            "tactic": "Discovery",
+            "mitre": "T1046",
+            "severity_pts": 20,
+            "desc": "Port scan & query against payrah-ledger-db customer KYC schema"
+          },
+          {
+            "alert_id": "ALT_102",
+            "scenario": "S1_Phishing_to_Exfil",
+            "ts": 1770100300,
+            "user": "sara.khan",
+            "host": "payrah-auth-01",
+            "src_ip": "185.220.101.44",
+            "tactic": "Credential Access",
+            "mitre": "T1078",
+            "severity_pts": 35,
+            "desc": "Impossible travel SSO login for sara.khan from RU IP 185.220.101.44"
+          },
+          {
+            "alert_id": "ALT_104",
+            "scenario": "S1_Phishing_to_Exfil",
+            "ts": 1770100900,
+            "user": "sara.khan",
+            "host": "payrah-ledger-db",
+            "src_ip": "185.220.101.44",
+            "tactic": "Exfiltration",
+            "mitre": "T1041",
+            "severity_pts": 45,
+            "desc": "Outbound transfer of 1.4GB customer KYC records to 185.220.101.44"
+          },
+          {
+            "alert_id": "ALT_105",
+            "scenario": "S1_Phishing_to_Exfil",
+            "ts": 1770101050,
+            "user": "sara.khan",
+            "host": "payrah-ledger-db",
+            "src_ip": "185.220.101.44",
+            "tactic": "Exfiltration",
+            "mitre": "T1041",
+            "severity_pts": 40,
+            "desc": "Secondary C2 beacon from payrah-ledger-db"
+          }
+        ]
+      },
+      {
+        "incident_id": "INC_002",
+        "title": "S2_SSH_to_NewAdmin (usman.tariq / Persistence)",
+        "priority_score": 100,
+        "severity": "CRITICAL",
+        "alerts_count": 5,
+        "kill_chain_progression": [
+          "Credential Access",
+          "Privilege Escalation",
+          "Persistence"
+        ],
+        "mitre_techniques": [
+          "T1078",
+          "T1110",
+          "T1136",
+          "T1548"
+        ],
+        "involved_users": [
+          "backdoor_admin",
+          "usman.tariq"
+        ],
+        "involved_hosts": [
+          "payrah-jump-01"
+        ],
+        "involved_ips": [
+          "45.155.205.91"
+        ],
+        "ordered_events": [
+          {
+            "alert_id": "ALT_201",
+            "scenario": "S2_SSH_to_NewAdmin",
+            "ts": 1770200000,
+            "user": "usman.tariq",
+            "host": "payrah-jump-01",
+            "src_ip": "45.155.205.91",
+            "tactic": "Credential Access",
+            "mitre": "T1110",
+            "severity_pts": 25,
+            "desc": "120 failed SSH logins against payrah-jump-01 from 45.155.205.91"
+          },
+          {
+            "alert_id": "ALT_202",
+            "scenario": "S2_SSH_to_NewAdmin",
+            "ts": 1770200200,
+            "user": "usman.tariq",
+            "host": "payrah-jump-01",
+            "src_ip": "45.155.205.91",
+            "tactic": "Credential Access",
+            "mitre": "T1078",
+            "severity_pts": 35,
+            "desc": "Successful SSH password login for usman.tariq from 45.155.205.91"
+          },
+          {
+            "alert_id": "ALT_203",
+            "scenario": "S2_SSH_to_NewAdmin",
+            "ts": 1770200450,
+            "user": "usman.tariq",
+            "host": "payrah-jump-01",
+            "src_ip": "45.155.205.91",
+            "tactic": "Privilege Escalation",
+            "mitre": "T1548",
+            "severity_pts": 40,
+            "desc": "sudo root shell spawned on payrah-jump-01"
+          },
+          {
+            "alert_id": "ALT_204",
+            "scenario": "S2_SSH_to_NewAdmin",
+            "ts": 1770200600,
+            "user": "usman.tariq",
+            "host": "payrah-jump-01",
+            "src_ip": "45.155.205.91",
+            "tactic": "Persistence",
+            "mitre": "T1136",
+            "severity_pts": 45,
+            "desc": "useradd -G sudo backdoor_admin executed on payrah-jump-01"
+          },
+          {
+            "alert_id": "ALT_205",
+            "scenario": "S2_SSH_to_NewAdmin",
+            "ts": 1770200800,
+            "user": "backdoor_admin",
+            "host": "payrah-jump-01",
+            "src_ip": "45.155.205.91",
+            "tactic": "Persistence",
+            "mitre": "T1078",
+            "severity_pts": 35,
+            "desc": "Immediate SSH login by newly created backdoor_admin"
+          }
+        ]
+      },
+      {
+        "incident_id": "INC_003",
+        "title": "S3_Insider_Exfil (bilal.ahmed / Exfiltration)",
+        "priority_score": 100,
+        "severity": "CRITICAL",
+        "alerts_count": 4,
+        "kill_chain_progression": [
+          "Initial Access",
+          "Discovery",
+          "Privilege Escalation",
+          "Exfiltration"
+        ],
+        "mitre_techniques": [
+          "T1041",
+          "T1078",
+          "T1087",
+          "T1548"
+        ],
+        "involved_users": [
+          "bilal.ahmed"
+        ],
+        "involved_hosts": [
+          "payrah-api-01",
+          "payrah-ledger-db"
+        ],
+        "involved_ips": [
+          "10.20.1.15",
+          "91.240.118.172"
+        ],
+        "ordered_events": [
+          {
+            "alert_id": "ALT_301",
+            "scenario": "S3_Insider_Exfil",
+            "ts": 1770300000,
+            "user": "bilal.ahmed",
+            "host": "payrah-api-01",
+            "src_ip": "10.20.1.15",
+            "tactic": "Initial Access",
+            "mitre": "T1078",
+            "severity_pts": 20,
+            "desc": "02:30 AM PKT login by Support staff bilal.ahmed"
+          },
+          {
+            "alert_id": "ALT_302",
+            "scenario": "S3_Insider_Exfil",
+            "ts": 1770300300,
+            "user": "bilal.ahmed",
+            "host": "payrah-ledger-db",
+            "src_ip": "10.20.1.15",
+            "tactic": "Discovery",
+            "mitre": "T1087",
+            "severity_pts": 25,
+            "desc": "Permission denied followed by alternate role query on customer_kyc_pan"
+          },
+          {
+            "alert_id": "ALT_303",
+            "scenario": "S3_Insider_Exfil",
+            "ts": 1770300700,
+            "user": "bilal.ahmed",
+            "host": "payrah-ledger-db",
+            "src_ip": "10.20.1.15",
+            "tactic": "Privilege Escalation",
+            "mitre": "T1548",
+            "severity_pts": 35,
+            "desc": "Bulk SELECT export of 85,000 PAN/IBAN rows by bilal.ahmed"
+          },
+          {
+            "alert_id": "ALT_304",
+            "scenario": "S3_Insider_Exfil",
+            "ts": 1770301100,
+            "user": "bilal.ahmed",
+            "host": "payrah-api-01",
+            "src_ip": "91.240.118.172",
+            "tactic": "Exfiltration",
+            "mitre": "T1041",
+            "severity_pts": 45,
+            "desc": "Upload of encrypted archive by bilal.ahmed to external cloud IP 91.240.118.172"
+          }
+        ]
+      }
+    ]
+  }
+}

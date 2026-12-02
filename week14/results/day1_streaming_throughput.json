@@ -1,0 +1,14 @@
+{
+  "events_replayed": 2000,
+  "events_consumed": 2000,
+  "topics": [
+    "payrah.flows",
+    "payrah.syslogs",
+    "payrah.logins",
+    "payrah.emails"
+  ],
+  "produce_sec": 0.0059,
+  "consume_sec": 0.0043,
+  "throughput_events_per_sec": 195988.1,
+  "kafka_adapter_ready": true
+}

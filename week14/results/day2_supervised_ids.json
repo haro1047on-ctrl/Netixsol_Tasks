@@ -1,0 +1,116 @@
+{
+  "models": [
+    {
+      "model": "RandomForest (balanced)",
+      "macro_f1": 0.851,
+      "binary_roc_auc": 1.0,
+      "false_positive_rate": 0.0,
+      "est_fp_per_day_at_2k_alerts": 0.0,
+      "per_class_metrics": {
+        "BENIGN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "BruteForce": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "DDoS": {
+          "precision": 0.5833,
+          "recall": 0.7778,
+          "f1": 0.6667
+        },
+        "Exfiltration": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "PortScan": {
+          "precision": 0.7143,
+          "recall": 0.5,
+          "f1": 0.5882
+        }
+      }
+    },
+    {
+      "model": "XGBoost (weighted)",
+      "macro_f1": 0.8733,
+      "binary_roc_auc": 1.0,
+      "false_positive_rate": 0.0,
+      "est_fp_per_day_at_2k_alerts": 0.0,
+      "per_class_metrics": {
+        "BENIGN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "BruteForce": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "DDoS": {
+          "precision": 0.6364,
+          "recall": 0.7778,
+          "f1": 0.7
+        },
+        "Exfiltration": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "PortScan": {
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.6667
+        }
+      }
+    },
+    {
+      "model": "LightGBM (balanced)",
+      "macro_f1": 0.7935,
+      "binary_roc_auc": 1.0,
+      "false_positive_rate": 0.0,
+      "est_fp_per_day_at_2k_alerts": 0.0,
+      "per_class_metrics": {
+        "BENIGN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "BruteForce": {
+          "precision": 1.0,
+          "recall": 0.8889,
+          "f1": 0.9412
+        },
+        "DDoS": {
+          "precision": 0.5,
+          "recall": 0.5556,
+          "f1": 0.5263
+        },
+        "Exfiltration": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "PortScan": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        }
+      }
+    }
+  ],
+  "lightgbm_shap_importance": {
+    "packets_per_sec": 0.6534,
+    "bytes_out": 0.3562,
+    "bytes_ratio": 0.2971,
+    "flow_duration_ms": 0.2262,
+    "syn_flag_cnt": 0.218,
+    "bytes_in": 0.07,
+    "dst_port": 0.068,
+    "is_privileged_port": 0.0064
+  }
+}

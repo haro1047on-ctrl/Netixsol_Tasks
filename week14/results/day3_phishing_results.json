@@ -1,0 +1,45 @@
+{
+  "email_models": [
+    {
+      "model": "TF-IDF + Logistic Regression",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "model": "Neural Text+Header Classifier (DistilBERT-style)",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "model": "LLM Zero-Shot Policy Scorer",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  ],
+  "url_classifier": {
+    "model": "URL Lexical + Domain Classifier",
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "urdulish_explanation_demo": {
+    "verdict": "PHISHING",
+    "risk_score": 100,
+    "employee_explanation": "Email failed SPF/DKIM sender authentication (possible spoofing). Lookalike domain impersonating PayRah (`http://payrah-verify-alerts.com/login?tok=x` is NOT an official `*.payrah.pk` domain). Unencrypted HTTP link requesting credentials. URL contains credential-harvesting or executable payload markers. High-urgency social engineering language pressuring immediate action.",
+    "recommended_employee_action": "Do NOT click links. Click 'Report Phishing' to quarantine for all staff."
+  },
+  "report_phishing_feedback": {
+    "employee": "sara.khan",
+    "email_id": "EML_0001",
+    "reported_url": "http://payrah-verify-alerts.com/login?tok=x",
+    "reported_sender": "security@payrah-verify-alerts.com",
+    "status": "added_to_blocklist_and_retrain_queue"
+  }
+}
